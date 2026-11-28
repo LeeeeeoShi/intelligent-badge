@@ -1,0 +1,31 @@
+﻿Ref,Value,Footprint,X mm,Y mm,KiCad rotation,Assembly,Variant
+J1,HRO TYPE-C-31-M-12 / PC DATA,USBC,99,123.05,0,Top reflow signal pads; hand solder shell slots,Dock
+R1,5.1k,R0603,93.0,115.8,90,Top reflow,Dock
+R2,5.1k,R0603,105.0,115.8,90,Top reflow,Dock
+J2,6 x Same Sky CPG-05-TH-B,POGO_THT6,101,99,0,Hand solder / through-hole,Dock
+J4,KEYED 5V 2A INPUT,SUPPLY2,76,118,0,Hand solder / through-hole,Dock
+J3,5V ADDRESSABLE RGB / 8 PIXELS,STRIP3,81,88,0,Hand solder / through-hole,Dock
+J5,INTERNAL UPDI,UPDI3,90.9,101.2,90,Hand solder / through-hole,Dock
+F1,PTC 1.1A HOLD 1812,PTC1812,77,110,0,Top reflow,Dock
+Q1,AO3401A reverse polarity P-MOSFET,PCH_SOT23,83.0,106.5,0,Top reflow,Dock
+C1,470uF 10V / polarized,BULK_THT,123.8,117,0,Hand solder / through-hole,Dock
+C2,1uF,C0603,87.0,106.4,90,Top reflow,Dock
+U1,TPS2552DBVR,SOT23-6,88.0,110.0,0,Top reflow,Dock
+R4,100k,R0603,86.0,114.5,90,Top reflow,Dock
+R5,49.9k 1%,R0603,91.7,109.8,90,Top reflow,Dock
+C3,1uF,C0603,91.7,106.3,90,Top reflow,Dock
+C11,10nF,C0603,86.4,117.6,0,Top reflow,Dock
+U2,ATtiny1614-SNR,SOIC14,85.0,95,0,Top reflow,Dock
+R3,330R,R0603,79.1,94.5,90,Top reflow,Dock
+C4,100n,C0603,81,84.8,0,Top reflow,Dock
+C5,4.7u,C0805,86.4,84.8,0,Top reflow,Dock
+U4,AP2112K-3.3TRG1,SOT23-5,114,118,0,Top reflow,Dock
+C6,1uF,C0603,110.3,118.7,90,Top reflow,Dock
+C7,1uF,C0603,116.4,116.1,0,Top reflow,Dock
+U3,TS3USB221ARSER,RSE10,111.3,112.3,0,Top reflow,Dock
+C8,100n,C0603,116.0,111.0,90,Top reflow,Dock
+U5,USBLC6-2SC6,SOT23-6,107.0,103.7,90,Top reflow,Dock
+H1,M3 mounting hole,H1,70,83,0,Mounting hole,Dock
+H2,M3 mounting hole,H2,130,83,0,Mounting hole,Dock
+H3,M3 mounting hole,H3,70,123,0,Mounting hole,Dock
+H4,M3 mounting hole,H4,130,123,0,Mounting hole,Dock

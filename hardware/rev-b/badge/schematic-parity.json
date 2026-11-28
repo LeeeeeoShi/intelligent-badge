@@ -1,0 +1,382 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T17:06:25",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J1-CTP_VDD-Pad10))",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 114.15,
+                        "y": 93.7
+                    },
+                    "uuid": "4aadb150-345f-58b2-b4b0-0b1ed5155476"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J1-CTP_RST-Pad12))",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 114.15,
+                        "y": 92.7
+                    },
+                    "uuid": "9043d355-83dd-5301-aeb8-057cf88bad2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J1-CTP_INT-Pad13))",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 114.15,
+                        "y": 92.2
+                    },
+                    "uuid": "554fa9b3-01ea-5cb8-8ff1-c6b54a676e7b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J1-CTP_SDA-Pad14))",
+            "items": [
+                {
+                    "description": "Pad 14 [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 114.15,
+                        "y": 91.7
+                    },
+                    "uuid": "05552bf8-0fda-56ee-b62a-bc9cdbee6863"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J1-CTP_SCL-Pad15))",
+            "items": [
+                {
+                    "description": "Pad 15 [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 114.15,
+                        "y": 91.2
+                    },
+                    "uuid": "57327fc1-c0d9-5a33-a7be-070f5be7a028"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO3-Pad15))",
+            "items": [
+                {
+                    "description": "Pad 15 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 93.015,
+                        "y": 99.3
+                    },
+                    "uuid": "c20d39a2-3c6d-53ad-8a8f-41d05e91785d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO46-Pad16))",
+            "items": [
+                {
+                    "description": "Pad 16 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 94.285,
+                        "y": 99.3
+                    },
+                    "uuid": "cbe956e8-daf3-5eb0-99f4-18fa41a4b7c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO45-Pad26))",
+            "items": [
+                {
+                    "description": "Pad 26 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 106.985,
+                        "y": 99.3
+                    },
+                    "uuid": "ad56c059-3d32-5fdc-b8a9-9cc9d1e2e175"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO35-Pad28))",
+            "items": [
+                {
+                    "description": "Pad 28 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 96.78
+                    },
+                    "uuid": "85ce5a9f-ed53-54dc-9025-a45bba8be8cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO36-Pad29))",
+            "items": [
+                {
+                    "description": "Pad 29 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 95.51
+                    },
+                    "uuid": "3ef3135b-8857-557c-99b1-4dadb3922160"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO37-Pad30))",
+            "items": [
+                {
+                    "description": "Pad 30 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 94.24
+                    },
+                    "uuid": "d9a20b7b-ec31-5093-b1cb-f528fdadd870"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO39-Pad32))",
+            "items": [
+                {
+                    "description": "Pad 32 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 91.7
+                    },
+                    "uuid": "cdb2b145-04f4-5b15-bf49-da15bbc71480"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO40-Pad33))",
+            "items": [
+                {
+                    "description": "Pad 33 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 90.43
+                    },
+                    "uuid": "34cd9fed-2928-5117-878b-6c0c25f68859"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO41-Pad34))",
+            "items": [
+                {
+                    "description": "Pad 34 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 89.16
+                    },
+                    "uuid": "a13adcc1-b4d4-5ab0-a19c-f55cf2ccd701"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-IO42-Pad35))",
+            "items": [
+                {
+                    "description": "Pad 35 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 87.89
+                    },
+                    "uuid": "1c6ae38e-38c5-51ad-b257-97d866b8cc8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U2-INT2-Pad9))",
+            "items": [
+                {
+                    "description": "Pad 9 [<no net>] of U2 on F.Cu",
+                    "pos": {
+                        "x": 86.46,
+                        "y": 96.65
+                    },
+                    "uuid": "85e9eaf0-f880-5eba-af7a-97f7c0d78d66"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U2-NC-Pad10))",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of U2 on F.Cu",
+                    "pos": {
+                        "x": 86.46,
+                        "y": 96.15
+                    },
+                    "uuid": "b1d0544b-2573-5c6e-bc8c-bb248dbb2c0a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U2-NC-Pad11))",
+            "items": [
+                {
+                    "description": "Pad 11 [<no net>] of U2 on F.Cu",
+                    "pos": {
+                        "x": 86.46,
+                        "y": 95.65
+                    },
+                    "uuid": "949f70d7-d3ab-5cad-8dcc-3b7c485db882"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U4-PG-Pad5))",
+            "items": [
+                {
+                    "description": "Pad 5 [<no net>] of U4 on F.Cu",
+                    "pos": {
+                        "x": 85.23,
+                        "y": 110.5
+                    },
+                    "uuid": "d12eccbe-2871-5f5d-a698-8e7f53086cb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad5))",
+            "items": [
+                {
+                    "description": "Pad 5 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 111.25,
+                        "y": 115.35
+                    },
+                    "uuid": "95461ee8-ebd8-53f4-9734-16ccf310e50d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad6))",
+            "items": [
+                {
+                    "description": "Pad 6 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 111.25,
+                        "y": 114.85
+                    },
+                    "uuid": "f56cdffc-8dc1-5c0f-b999-7f9b14d7492a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad12))",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 109.05,
+                        "y": 113.15
+                    },
+                    "uuid": "d1aef830-e02d-535c-95f4-1aa65e5b816d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad13))",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 108.35,
+                        "y": 113.85
+                    },
+                    "uuid": "04142e7b-7d94-5bea-adb1-161a979509cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "intelligent-badge-rev-b.kicad_pcb",
+    "unconnected_items": [],
+    "violations": []
+}
