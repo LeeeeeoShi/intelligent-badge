@@ -9,6 +9,7 @@
 | [产品路线与打样计划](docs/mvp.md) | Lite、Pro、Ultra 的功能边界、开发顺序和验收 |
 | [Ultra 定制菜单](docs/ultra-custom.md) | 可定制的项目、首批套餐、报价和交付 |
 | [硬件选型与结构](docs/hardware.md) | 屏幕、主控、供电、传感器、外壳和 PCB |
+| [首版物料与接口](docs/hardware-bom.md) | 候选料号、单台用量、Lite / Pro 贴装差异和 GPIO 草案 |
 | [固件与代码结构](docs/software.md) | 软件目录、角色状态机、素材和语音链路 |
 | [物料与成本估算](docs/cost.md) | 样机预算、三档单台成本和小批核算 |
 | [项目沿革与资料来源](docs/background.md) | 早期电子怀表方案、角色交互商业计划、历史成本及进度记录 |

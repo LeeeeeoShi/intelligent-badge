@@ -33,7 +33,7 @@ tests/
 1. 图片或短视频是底层，实时雪花或流光是独立覆盖层，两者在一帧中合成。换一张图也能沿用当前动效，不需要手机给每张图重新制作特效。所有粒子限制在圆形有效区域内。
 2. 读取六轴 IMU，先把传感器的轴转换成屏幕坐标。用陀螺仪跟随短时转动，用加速度计校正重力方向。走路或甩手导致测得的加速度模长明显偏离重力时，暂时降低加速度计的校正权重。
 3. 取重力在屏幕平面内的分量作为粒子加速度。平放时投影接近零，粒子减速或缓慢漂浮。竖起并转动时，雪花继续往现实中的下方落，流光沿圆周朝较低的位置缓慢汇聚。调平放死区和响应时间，避免手抖造成方向反复跳动。
-4. 先在一张静态图上把效果调顺，再叠加视频。传感器先试约 104 Hz 采样，图片动效以至少 20 fps 为初期目标。媒体底层可以低帧率更新，粒子独立计时。熄屏停止渲染和陀螺仪采样。[ST 运行模式说明](https://www.st.com/resource/en/application_note/an5272-lsm6dsox-alwayson-3axis-accelerometer-and-3axis-gyroscope.pdf)、[NXP 倾斜测量说明](https://www.nxp.com/docs/en/application-note/AN3461.pdf)。
+4. 先在一张静态图上把效果调顺，再叠加视频。LSM6DS3TR-C 先试 104 Hz 采样，图片动效以至少 20 fps 为初期目标。媒体底层可以低帧率更新，粒子独立计时。熄屏停止渲染和陀螺仪采样。[ST LSM6DS3TR-C 规格](https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf)、[NXP 倾斜测量说明](https://www.nxp.com/docs/en/application-note/AN3461.pdf)。
 
 ## 手机传素材
 
