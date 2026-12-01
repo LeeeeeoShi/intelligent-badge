@@ -51,6 +51,17 @@ def front(width, length, thick, panel_offset, tail_width):
     return shell
 
 
+def amoled_front():
+    # Glass follows the drawing's oval envelope. Leave a tail opening at -Y.
+    seat_height = 1.15
+    ring = disk(AMOLED_GAUGE_DIAMETER, 0, seat_height + 0.85)
+    ring -= Pos(0, 0, -0.1) * extrude(Ellipse(57.396 / 2 + 0.40,
+                                             57.796 / 2 + 0.40), seat_height + 0.1)
+    ring -= block(25.0, 10.0, -0.1, seat_height - 0.25, y=-29.0)
+    ring -= disk(AMOLED_VISIBLE, -0.1, seat_height + 0.95)
+    return ring
+
+
 def rear():
     body = disk(DOCK_SEAT, 0, 4.0)
     body += taper(DOCK_SEAT, BODY_DIAMETER, 3.9, 6.2)
@@ -83,6 +94,7 @@ def main():
         "05-flex-clearance-gauge": cable_fit(),
         "06-amoled-60p3-bezel-gauge": disk(AMOLED_GAUGE_DIAMETER, 0, 1.2)
         - disk(AMOLED_VISIBLE, -0.1, 1.3),
+        "07-amoled-60p3-front-fit": amoled_front(),
     }
     report = {}
     for name, part in parts.items():

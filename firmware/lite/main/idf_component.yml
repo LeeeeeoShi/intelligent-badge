@@ -1,0 +1,3 @@
+dependencies:
+  idf: ">=5.5,<7"
+  viewesmart/esp_lcd_gc9b72: "1.0.0"

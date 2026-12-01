@@ -1,0 +1,35 @@
+dependencies:
+  espressif/cmake_utilities:
+    component_hash: 351350613ceafba240b761b4ea991e0f231ac7a9f59a9ee901f751bddc0bb18f
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.1'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 0.5.3
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+  viewesmart/esp_lcd_gc9b72:
+    component_hash: a89091254c2c77dfa1154346075098f9306ff75dc7db4e351d95c16a2ccab5c3
+    dependencies:
+    - name: espressif/cmake_utilities
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.*
+    - name: idf
+      require: private
+      version: '>=5.3'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.0
+direct_dependencies:
+- idf
+- viewesmart/esp_lcd_gc9b72
+manifest_hash: 2c3f942611ee64cbb7a47e59f5a4d1fe6c7935b90db07526dc720e9848d6fb3c
+target: esp32s3
+version: 3.0.0

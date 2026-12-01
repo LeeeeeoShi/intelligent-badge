@@ -14,6 +14,13 @@
 
 低音量测试音版本已在 ESP32 目标编译通过。S31 目标和耳机实物待验证。
 
+## Pro 有线 PCM 到蓝牙耳机
+
+1. 使用 ESP32-S3 DevKitC-1 和 ESP32-WROOM-32E DevKitC。各自 USB 供电，仅共 GND。将 S3 GPIO2／21／18 分别连 32E GPIO27／25／26。测点分别是 BCLK、WS、DATA。接法见[Rev C 电气接口](../electrical/interface.md#pro-两套可比较接法)。
+2. S3 端从 `pcm-transmit` 执行 `idf.py set-target esp32s3` 和烧录。它发送 44.1 kHz、16 位双声道 I²S，低幅度 441 Hz 测试音左右交替。
+3. 32E 端用 `python3 prepare_a2dp.py --idf "$IDF_PATH" --output /tmp/badge-a2dp-pcm --pcm-i2s`。进入输出目录，`idf.py set-target esp32`，在 `menuconfig` 填耳机广播名称，再烧板。选支持 44.1 kHz 联合立体声 SBC 的耳机。PCM 欠载时填充静音。先确认左右交替符合预期，再测重连及与屏幕并发。
+4. 微雪 28169 用[原厂 ESP-IDF 测试工程](https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.1/ESP-IDF)单独验证其 RGB 显示和触控。其扩展口分配与裸 S3 不同，台架的三根 I²S 线接裸 S3 开发板。
+
 ## 确认整机后记录
 
 | 编号 | 不能只看串口的项目 | 样本／通过条件 | 结果 |

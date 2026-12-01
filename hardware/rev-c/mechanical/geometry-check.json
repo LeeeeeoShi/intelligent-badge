@@ -53,6 +53,15 @@
     "volume_mm3": 607.37,
     "watertight": true
   },
+  "07-amoled-60p3-front-fit": {
+    "size_mm": [
+      60.3,
+      60.3,
+      2.0
+    ],
+    "volume_mm3": 614.3,
+    "watertight": true
+  },
   "bezel_mm": {
     "visible_aperture": 52.32,
     "standalone_gauge_radial": 2.99,

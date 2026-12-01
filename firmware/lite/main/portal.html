@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>智能吧唧 Lite</title>
+<style>
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101521; color: #e8edf9 }
+body { margin: 48px auto; padding: 0 24px; max-width: 420px }
+h1 { font-size: 32px; margin: 0 0 32px }
+label, button, progress { display: block; margin: 16px 0 }
+select, input, button { font: inherit; max-width: 100% }
+select, button { padding: 10px 14px; border: 1px solid #576483; border-radius: 12px; background: #243451; color: #fff }
+button:disabled { opacity: .45 }
+p { color: #b4c0d8; line-height: 1.5 }
+</style>
+<main>
+<h1>智能吧唧 Lite</h1>
+<form id="form">
+<label>保存位置
+<select id="slot">
+<option value="0">图片 1</option>
+<option value="1">图片 2</option>
+<option value="2">循环短片</option>
+</select></label>
+<label>选择素材 <input id="file" type="file" accept="image/*" required></label>
+<p>素材会居中裁切。短片取开头最多 3 秒并静音循环。</p>
+<button id="send">上传</button>
+</form>
+<button id="sync" type="button">同步手机时间</button>
+<p id="status" role="status" aria-live="polite">连接在吧唧上，素材从手机直接传到设备。</p>
+</main>
+<script>
+const width = 360;
+const frameBytes = width * width * 2;
+const maxFrames = 18;
+const clipFps = 6;
+const form = document.querySelector('#form');
+const slot = document.querySelector('#slot');
+const file = document.querySelector('#file');
+const send = document.querySelector('#send');
+const sync = document.querySelector('#sync');
+const status = document.querySelector('#status');
+const table = new Uint32Array(256);
+for (let i = 0; i < table.length; i++) {
+  let value = i;
+  for (let bit = 0; bit < 8; bit++) value = (value >>> 1) ^ (value & 1 ? 0xedb88320 : 0);
+  table[i] = value;
+}
+
+function encodeFrames(frames, fps) {
+  const bytes = new Uint8Array(16 + frames.length * frameBytes);
+  bytes.set([0x42, 0x44, 0x47, 0x31, frames.length, fps], 0);
+  const header = new DataView(bytes.buffer);
+  header.setUint32(8, bytes.length - 16, true);
+  let position = 16;
+  let crc = 0xffffffff;
+  for (const pixels of frames) {
+    for (let i = 0; i < pixels.length; i += 4) {
+      const high = (pixels[i] & 0xf8) | (pixels[i + 1] >>> 5);
+      const low = ((pixels[i + 1] & 0x1c) << 3) | (pixels[i + 2] >>> 3);
+      bytes[position++] = high;
+      bytes[position++] = low;
+      crc = (crc >>> 8) ^ table[(crc ^ high) & 255];
+      crc = (crc >>> 8) ^ table[(crc ^ low) & 255];
+    }
+  }
+  header.setUint32(12, (crc ^ 0xffffffff) >>> 0, true);
+  return bytes;
+}
+
+function cover(context, source, sourceWidth, sourceHeight) {
+  const crop = Math.min(sourceWidth, sourceHeight);
+  context.fillStyle = '#000';
+  context.fillRect(0, 0, width, width);
+  context.drawImage(source, (sourceWidth - crop) / 2, (sourceHeight - crop) / 2,
+    crop, crop, 0, 0, width, width);
+  return context.getImageData(0, 0, width, width).data;
+}
+
+function waitForMedia(element, event, start) {
+  return new Promise((resolve, reject) => {
+    function finish(error) {
+      clearTimeout(timeout);
+      element.removeEventListener(event, success);
+      element.removeEventListener('error', fail);
+      if (error) reject(error);
+      else resolve();
+    }
+    const success = () => finish();
+    const fail = () => finish(new Error('手机无法读取此素材格式'));
+    const timeout = setTimeout(fail, 8000);
+    element.addEventListener(event, success, {once: true});
+    element.addEventListener('error', fail, {once: true});
+    try { start(); } catch (error) { finish(error); }
+  });
+}
+
+async function prepare(blob, clip) {
+  const canvas = document.createElement('canvas');
+  canvas.width = canvas.height = width;
+  const context = canvas.getContext('2d', {willReadFrequently: true});
+  const url = URL.createObjectURL(blob);
+  const video = clip ? document.createElement('video') : null;
+  try {
+    if (!clip) {
+      const image = new Image();
+      await waitForMedia(image, 'load', () => { image.src = url; });
+      return encodeFrames([cover(context, image, image.naturalWidth, image.naturalHeight)], 0);
+    }
+    video.muted = true;
+    video.playsInline = true;
+    video.preload = 'auto';
+    await waitForMedia(video, 'loadedmetadata', () => { video.src = url; });
+    const count = Math.min(maxFrames, Math.floor(video.duration * clipFps));
+    if (!Number.isFinite(count) || count < 2 || !video.videoWidth || !video.videoHeight) {
+      throw new Error('选择至少 0.34 秒的视频');
+    }
+    const frames = [];
+    for (let n = 0; n < count; n++) {
+      const time = (n + 0.5) / clipFps;
+      await waitForMedia(video, 'seeked', () => { video.currentTime = time; });
+      frames.push(cover(context, video, video.videoWidth, video.videoHeight));
+    }
+    return encodeFrames(frames, clipFps);
+  } finally {
+    if (video) {
+      video.removeAttribute('src');
+      video.load();
+    }
+    URL.revokeObjectURL(url);
+  }
+}
+
+async function request(path, body) {
+  const response = await fetch(path, {
+    method: 'POST', headers: {'X-Badge': 'lite'}, body,
+  });
+  if (!response.ok) throw new Error('传输失败，请保持连接后重试');
+}
+
+slot.addEventListener('change', () => {
+  file.accept = slot.value === '2' ? 'video/*' : 'image/*';
+  file.value = '';
+});
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  const target = slot.value;
+  send.disabled = sync.disabled = slot.disabled = file.disabled = true;
+  status.textContent = '正在裁切并上传，请保持此页面打开。';
+  try {
+    const data = await prepare(file.files[0], target === '2');
+    await request('/upload?slot=' + target, data);
+    status.textContent = '已保存。连接自动关闭后，按吧唧按钮查看。';
+  } catch (error) {
+    status.textContent = error.message;
+  } finally {
+    send.disabled = sync.disabled = slot.disabled = file.disabled = false;
+  }
+});
+
+sync.addEventListener('click', async () => {
+  const now = new Date();
+  sync.disabled = send.disabled = true;
+  try {
+    await request('/time?epoch=' + Math.floor(now.getTime() / 1000) +
+      '&offset=' + (-now.getTimezoneOffset()));
+    status.textContent = '时间已同步。';
+  } catch (error) {
+    status.textContent = error.message;
+  } finally {
+    sync.disabled = send.disabled = false;
+  }
+});
+</script>
