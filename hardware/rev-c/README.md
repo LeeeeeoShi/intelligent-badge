@@ -9,7 +9,7 @@ Rev C 面向大圆屏窄边框。Lite 做图片、短视频、时钟和 IMU 动�
 | 给立信 Lite 屏接开发板 | [实际针脚和电压](electrical/interface.md) · [台架转接板 KiCad](electrical/lite-adapter/badge-lite-16p-lab.kicad_pcb) · [原理图](electrical/lite-adapter/badge-lite-16p-lab.kicad_sch) |
 | 烧录 Lite 样机 | [按键、动效和 Wi-Fi 传图固件](../../firmware/lite/README.md) |
 | 验证显示和耳机 | [两套台架和验收记录](bench/README.md) |
-| 做手机端联调 | [扫码页](../../companion/web/README.md) · [iPhone 工程版](../../companion/ios/README.md) |
+| 做手机端联调 | [Android 与 iOS](../../companion/README.md) · [扫码上手页](../../companion/web/README.md) |
 | 复核交付状态 | [Rev C 本地验证记录](verification.md) |
 
 ## 首轮装机与验证

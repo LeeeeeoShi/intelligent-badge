@@ -4,4 +4,4 @@
 
 网页通过 Canvas 在本机将图片居中裁成 360 × 360 并导出 JPEG。当前支持扫码参数和上手说明。后续在确定域名和 App ID 后配置 HTTPS Universal Links、App Store 链接及账号服务。当前目录可作为 Vercel 静态项目根目录，无构建步骤。
 
-设备端与手机联调单独进行。扫码网页当前不包含账号登录、设备配对、上传视频或 AI 服务端。iPhone App 的蓝牙上传依赖定版后的固件协议和实物。Pro 耳机配对在吧唧上发起。
+设备端传图、短片和校时使用 Android 或 iOS App，也可在连入 Lite 热点后打开吧唧自带网页。Pro 的耳机配对在吧唧上发起。 [手机 App](../README.md) · [Lite 固件](../../firmware/lite/README.md)
