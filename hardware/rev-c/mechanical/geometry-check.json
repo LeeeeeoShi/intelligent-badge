@@ -44,9 +44,19 @@
     "volume_mm3": 938.5,
     "watertight": true
   },
+  "06-amoled-60p3-bezel-gauge": {
+    "size_mm": [
+      60.3,
+      60.29,
+      1.2
+    ],
+    "volume_mm3": 607.37,
+    "watertight": true
+  },
   "bezel_mm": {
     "visible_aperture": 52.32,
     "standalone_gauge_radial": 2.99,
-    "whole_fit_shell_radial": 4.84
+    "whole_fit_shell_radial": 4.84,
+    "amoled_gauge_radial": 2.802
   }
 }

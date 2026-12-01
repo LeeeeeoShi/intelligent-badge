@@ -1,18 +1,18 @@
 # 量产圆屏、交互与耳机选型
 
-2026-12-01。适用于下一版 Lite / Pro 2.1 英寸级大屏共板方案。
+2026-12-01。适用于 Lite / Pro 2.1–2.2 英寸级大圆屏共板评估。
 
 ## 圆屏采购
 
-Lite 首询立信 LS021I02-QS-V1，2.1 英寸、360 × 360、原生 QSPI、非触控。Pro 首询雅克斯 2.1 英寸 360 × 360 触控产品线，要求供应商明确原生 QSPI 的实际出货料号、引脚和完整盖板外形。两档各询两片，外壳以大屏实物定型。[立信规格书](https://pdf.lessonsd.com/preview.php?id=56&lang=en) · [雅克斯触控产品页](https://www.yarxdisplay.com/zh/21-inch-tft-lcd-capacitive-touch-display-360-360-resolution-color-lcm-module-for-rotary-knob-screen-coffee-machines-smart-home-control-panel-product/)
+Lite 台架询立信 LS021I02-QS-V1，2.1 英寸、360 × 360、原生 QSPI、非触控，量产补询短下巴变体。Pro 和 Ultra 窄边首轮询 Tailor Pixels TOH022XRT-01C，2.2 英寸、480 × 480、有效区 Ø55.296 mm，ICNA3312 与 FT3269 触控。雅克斯 2.1 英寸 QSPI 触控继续作为低成本备选。两档台架各询两片，从[拿样清单](../hardware/rev-c/procurement/display-sourcing.md)跟踪供应渠道和规格。
 
 2.1 英寸方案的画面约 Ø52.92 mm，立信模组的排线侧最远点约距画面中心 29.62 mm。按厂商遮边建议 Ø52.32 mm 开窗，最大边框 3 mm 对应半径 29.16 mm。先查短下巴 LCD 的供货，另询 2.2 英寸级、有效区约 Ø55.30 mm 的 AMOLED 和不装触控的变体。以实际 QSPI 料号、盖板图和报价判定。从 [STEP／STL 与尺寸检查](../hardware/rev-c/mechanical/README.md) 看台架配合。 [立信原图](https://pdf.lessonsd.com/download.php?id=56) · [Tailor Pixels 2.2 英寸圆屏](https://tailorpixels.com/product/2-2-inch-round-touch-amoled-480x480-mipi-qspi-spi/)
 
 ## 屏、壳和主板怎么改
 
 1. 先拿实物再定前壳。按玻璃、触控盖板、尾排、外廓公差和装配应力做叠图，计算从通电画面至壳缘的最大距离。量产要求 ≤3 mm，实物未通过前用 Rev C 试装件调试。
-2. Lite 用非触控屏和共面透明盖片，Pro 用同系触控盖板。两款外观共用前壳外边界，屏和盖板用各自的定位件补偿厚度。前面从盖片背面遮住液晶非显示区，保持卡扣在背侧。定位肩、猫耳和耳机接口随新盖板边界复核。
-3. 共用主板把显示总线改为 QSPI，预留 CLK、CS、四条数据线、RESET、PWM 和可用的 TE 同步脚。实际 FPC 焊位按同一产品线的两档样品统一或选配。GC9B72NA 与 ST77916 各自验证初始化和推屏，保持上层 360 × 360 画布接口相同。Pro 接 I²C 触控、INT 和控制器要求的 RESET，核对与 IMU 地址、逻辑电平和上拉。Lite 省装触控及音频，按键仍能完成换图、切时钟和唤醒。保留单面回流，按模组实际背光供电和电流重算亮屏峰值。
+2. Lite 用非触控屏和透明盖片，Pro 用电容触控。装配尺寸按屏和盖板分档确定，优先共用后盖和底座定位接口。前面从盖片背面遮住非显示区，保持卡扣在背侧。定位肩、猫耳和耳机接口随实际盖板边界复核。
+3. 共用主板评估 QSPI，预留 CLK、CS、四条数据线、RESET 和 TE 同步脚。LCD 背光与 AMOLED 偏压按两种模组分别评估，多档共板时可选贴不同连接和供电。GC9B72NA 走 360 × 360，ICNA3312 走 480 × 480，上层照设备画布缩放。Pro 接 I²C 触控、INT 和 RESET，核对与 IMU 地址、逻辑电平和上拉。Lite 用实体键换图、切时钟和唤醒。保留单面回流，按实样电流重算亮屏峰值。
 4. 后盖的磁吸只用来固定手机、支架或背夹。优先给非导电后盖预留可更换的平齐磁吸件，带绝缘覆盖，避让六针、防呆舌及天线。已有底座继续用六触点充电和内部跳线维护，磁吸件装好后也应能正确入座。手机背面用实物配对验证极性、拉脱和抗转，贴金属支架时也测 Wi‑Fi。无论采用标准环还是分段结构，均先核对配合区和样机无线表现。[Apple 磁吸配件指南](https://developer.apple.com/accessories/Accessory-Design-Guidelines.pdf) · [ESP32-S3 天线布局](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html)
 
 ## 30 fps 和跟手验收

@@ -11,6 +11,8 @@ OUTPUT = Path(__file__).parent
 ACTIVE_DIAMETER = 52.92
 OPENING = ACTIVE_DIAMETER - 0.60
 GAUGE_DIAMETER = 58.30
+AMOLED_VISIBLE = 54.696
+AMOLED_GAUGE_DIAMETER = 60.30
 BODY_DIAMETER = 62.00
 DOCK_SEAT = 58.00
 BACK_HEIGHT = 14.50
@@ -79,6 +81,8 @@ def main():
         "03-pro-bare-front-fit": front(55.92, 57.58, 2.18, -0.83, 21.3),
         "04-dock-compatible-rear-fit": rear(),
         "05-flex-clearance-gauge": cable_fit(),
+        "06-amoled-60p3-bezel-gauge": disk(AMOLED_GAUGE_DIAMETER, 0, 1.2)
+        - disk(AMOLED_VISIBLE, -0.1, 1.3),
     }
     report = {}
     for name, part in parts.items():
@@ -100,6 +104,7 @@ def main():
         "visible_aperture": round(OPENING, 2),
         "standalone_gauge_radial": round((GAUGE_DIAMETER - OPENING) / 2, 2),
         "whole_fit_shell_radial": round((BODY_DIAMETER - OPENING) / 2, 2),
+        "amoled_gauge_radial": round((AMOLED_GAUGE_DIAMETER - AMOLED_VISIBLE) / 2, 3),
     }
     (OUTPUT / "geometry-check.json").write_text(json.dumps(report, indent=2) + "\n")
 
