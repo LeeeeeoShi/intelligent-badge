@@ -10,7 +10,7 @@ from kiutils.schematic import Schematic
 from shapely.affinity import rotate
 from shapely.geometry import LineString, Point, Polygon, box
 
-from generate import OUT, PROJECT, footprints, nets, outline, parse_ses, parts, xy_abs
+from generate import OUT, PROJECT, board_nets, footprints, nets, outline, parse_ses, parts, xy_abs
 
 board=Polygon(outline)
 
@@ -46,7 +46,7 @@ def audit(tracks,vias):
     sch=Schematic.from_file(str(OUT/(PROJECT+'.kicad_sch')))
     assert len(pcb.footprints)==len(parts)
     assert len(sch.schematicSymbols)==sum(bool(p.pins) for p in parts)
-    assert len(pcb.nets)-1 == len(nets)
+    assert len(pcb.nets)-1 == len(board_nets)
     copper=[]
     for ref,pad,number,n,shape in actual:
         on=tuple(ROUTABLE if pad.drill else ['B.Cu' if getattr(pad,'back',False) else 'F.Cu'])

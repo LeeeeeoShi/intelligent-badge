@@ -60,7 +60,7 @@ part('J4','Internal debug pads','HDR5',(93.8,99.7),pins('GND RX TX EN BOOT',
 
 imu = 'SA0 SDX SCX INT1 VDDIO GND GND VDD INT2 NC1 NC2 CS SCL SDA'
 part('U2','LSM6DS3TR-C','IMU',(84.9,94.8),pins(imu,[
-    GND,None,None,'IMU_INT',VDD,GND,GND,VDD,None,None,None,VDD,'IMU_SCL','IMU_SDA']),'imu')
+    GND,GND,GND,'IMU_INT',VDD,GND,GND,VDD,None,None,None,VDD,'IMU_SCL','IMU_SDA']),'imu')
 res('R4','4.7k',(88.8,95.4),VDD,'IMU_SDA','imu')
 res('R5','4.7k',(88.8,97.4),VDD,'IMU_SCL','imu')
 cap('C4','100n',(82.0,94.5),VDD,'imu',rot=90)
@@ -221,6 +221,15 @@ for part_ in parts:
     assert set(part_.pins) <= {pad.num for pad in footprints[part_.fp][2]},part_.ref
 
 nets = {n:i for i,n in enumerate(sorted({v for p in parts for _,v in p.pins.values() if v}),1)}
+no_connect_nets = {
+    (part.ref, number): f"unconnected-({part.ref}-{pin_name}-Pad{number})"
+    for part in parts
+    for number, (pin_name, net) in part.pins.items()
+    if net is None
+}
+board_nets = dict(nets)
+for serial, name in enumerate(sorted(no_connect_nets.values()), start=len(board_nets)+1):
+    board_nets[name] = serial
 disc = Point(100,100).buffer(26.4, quad_segs=40)
 board_shape = disc.intersection(box(73,73,118,127))
 outline = [(round(x,4),round(y,4)) for x,y in list(board_shape.exterior.coords)[:-1]]
@@ -266,7 +275,10 @@ def make_footprint(code,part_=None):
         if part_.pins:
             rows.append(f'  (path "/{uid("symbol",reference)}")')
     x1,y1,x2,y2=fp_body(code)
-    rows.extend([f'  (attr {"through_hole" if any(p.drill for p in footprints[code][2]) else "smd"})',
+    attributes = "through_hole" if any(p.drill for p in footprints[code][2]) else "smd"
+    if code=="MOUNT":
+        attributes += " board_only exclude_from_pos_files exclude_from_bom"
+    rows.extend([f'  (attr {attributes})',
                  f'  (fp_text reference {qs(reference)} (at 0 {fm(y1-0.65)} {angle}) (layer "{side}.Fab") (effects (font (size 0.9 0.9) (thickness 0.13)){mirror}) (tstamp {uid(reference,"fp-ref")}))',
                  f'  (fp_text value {qs(value)} (at 0 {fm(y2+.7)} {angle}) (layer "{side}.Fab") hide (effects (font (size 0.65 0.65) (thickness 0.1)){mirror}) (tstamp {uid(reference,"fp-value")}))',
                  f'  (fp_rect (start {fm(x1)} {fm(y1)}) (end {fm(x2)} {fm(y2)}) (layer "{side}.Fab") (width 0.1) (fill none) (tstamp {uid(reference,"fp-outline")}))'])
@@ -275,7 +287,9 @@ def make_footprint(code,part_=None):
                      f'  (fp_text user "ANTENNA" (at 0 -11.9) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))) (tstamp {uid(reference,"antenna-text")}))'])
     for index,p in enumerate(footprints[code][2]):
         name=signals.get(p.num)
-        netname=f' (net {nets[name]} {qs(name)})' if name else ''
+        if not name and part_:
+            name = no_connect_nets.get((part_.ref,p.num))
+        netname=f' (net {board_nets[name]} {qs(name)})' if name else ''
         layers='"*.Cu" "*.Mask"' if p.drill else f'"{side}.Cu" "{side}.Mask"'+(f' "{side}.Paste"' if p.paste else '')
         drill=' (drill '+' '.join(map(str,p.drill))+')' if p.drill else ''
         extra=' (roundrect_rratio 0.2)' if p.shape=='roundrect' else ''
@@ -297,7 +311,7 @@ def board_file(tracks=(), vias=()):
           '  (title_block (title "Intelligent Badge | Rev C Lite") (rev "Rev C P0 - engineering prototype"))',
           '  (layers (0 "F.Cu" signal) (1 "In1.Cu" power) (2 "In2.Cu" signal) (31 "B.Cu" signal) (32 "B.Adhes" user "B.Adhesive") (33 "F.Adhes" user "F.Adhesive") (34 "B.Paste" user) (35 "F.Paste" user) (36 "B.SilkS" user "B.Silkscreen") (37 "F.SilkS" user "F.Silkscreen") (38 "B.Mask" user) (39 "F.Mask" user) (40 "Dwgs.User" user "User.Drawings") (41 "Cmts.User" user "User.Comments") (44 "Edge.Cuts" user) (46 "B.CrtYd" user "B.Courtyard") (47 "F.CrtYd" user "F.Courtyard") (48 "B.Fab" user) (49 "F.Fab" user))',
           '  (setup (pad_to_mask_clearance 0))','  (net 0 "")']
-    rows.extend(f'  (net {no} {qs(name)})' for name,no in nets.items())
+    rows.extend(f'  (net {no} {qs(name)})' for name,no in board_nets.items())
     rows.extend(make_footprint(p.fp,p) for p in parts)
     for i,(a,b) in enumerate(zip(outline,outline[1:]+outline[:1])):
         rows.append(f'  (gr_line (start {fm(a[0])} {fm(a[1])}) (end {fm(b[0])} {fm(b[1])}) (layer "Edge.Cuts") (width 0.05) (tstamp {uid("outline",i)}))')

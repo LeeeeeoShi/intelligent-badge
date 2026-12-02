@@ -1,15 +1,15 @@
 {
   "footprints": 57,
   "nets": 43,
-  "tracks": 651,
-  "vias": 80,
+  "tracks": 668,
+  "vias": 81,
   "clearance_violations": [],
   "edge_violations": [],
   "drill_violations": [],
   "unconnected": {},
   "unconnected_groups": 0,
   "antenna_copper_intersections": [],
-  "source_format": "KiCad geometry audit before native DRC",
+  "source_format": "KiCad 10.0.8 native DRC and netlist parity",
   "rear_dock_centers_relative_mm": [
     [
       -7.5,
@@ -56,12 +56,15 @@
     "SW_L1": 3.34,
     "SW_L2": 3.34,
     "VFB": 8.99,
-    "LCD_CLK": 14.93,
-    "LCD_D0": 17.24,
-    "LCD_D1": 16.6,
-    "LCD_D2": 21.21,
-    "LCD_D3": 23.81,
+    "LCD_CLK": 15.1,
+    "LCD_D0": 17.74,
+    "LCD_D1": 16.64,
+    "LCD_D2": 22.54,
+    "LCD_D3": 12.75,
     "MAG_DM": 10.08,
     "MAG_DP": 15.0
-  }
+  },
+  "native_drc_violations": 0,
+  "native_erc_violations": 0,
+  "native_schematic_parity_issues": 0
 }
