@@ -9,6 +9,18 @@
 3. 加载 ESP-IDF 6.1.1，在本目录执行 `idf.py set-target esp32s3` 和 `idf.py build`。以实际串口替换 `PORT` 后用 `idf.py -p PORT flash monitor`。模组须有 16 MB Flash 和 8 MB Octal PSRAM。
 4. 刷入底包会写入启动器、分区表、OTA 初始化页和应用。对带有效数据的其他固件板先备份。日常传图只写素材分区。
 
+## Lite P0 主板固件
+
+P0 采用 GPIO18 驱动板上恒流背光。应用先保持 GPIO18 为低，屏初始化完成后才拉高。已生成独立的 P0 二进制。重新构建时使用独立配置路径，保留原开发板调试设置。
+
+```sh
+idf.py -B build-p0 -D SDKCONFIG=sdkconfig.p0 \
+  -D 'SDKCONFIG_DEFAULTS=sdkconfig.defaults;sdkconfig.defaults.p0' \
+  -D IDF_TARGET=esp32s3 build
+```
+
+P0 的屏逻辑、背光与电池先按 [首样验收](../../hardware/rev-c/p0-test.md) 分轨限流检查。开发板仍使用默认配置和独立背光电源。
+
 ## 正常操作
 
 可用 [Android 或 iOS App](../../companion/README.md)，也可直接在设备热点中打开网页。两者使用相同的素材槽。

@@ -6,9 +6,11 @@ Rev C 面向大圆屏窄边框。Lite 做图片、短视频、时钟和 IMU 动�
 | --- | --- |
 | 备样品、比较报价 | [首轮装机采购单](procurement/first-build.md) · [大圆屏拿样清单](procurement/display-sourcing.md) · [大屏采购工作簿](procurement/智能吧唧_RevC_采购BOM.xlsx) · [向供应商询样](procurement/rfq.md) |
 | 试装外壳 | [STEP、STL 与打印说明](mechanical/README.md) |
+| 装配 Lite P0 | [KiCad 主板、装配清单和电源](electrical/lite-mainboard/README.md) · [首样验收](p0-test.md) |
 | 给立信 Lite 屏接开发板 | [实际针脚和电压](electrical/interface.md) · [台架转接板 KiCad](electrical/lite-adapter/badge-lite-16p-lab.kicad_pcb) · [原理图](electrical/lite-adapter/badge-lite-16p-lab.kicad_sch) |
 | 烧录 Lite 样机 | [按键、动效和 Wi-Fi 传图固件](../../firmware/lite/README.md) |
 | 验证显示和耳机 | [两套台架和验收记录](bench/README.md) |
+| 打开 Pro 手机交互原型 | [模式、角色动作与对话](../../companion/pro-lab/README.md) |
 | 做手机端联调 | [Android 与 iOS](../../companion/README.md) · [扫码上手页](../../companion/web/README.md) |
 | 复核交付状态 | [Rev C 本地验证记录](verification.md) |
 
@@ -18,4 +20,4 @@ Rev C 面向大圆屏窄边框。Lite 做图片、短视频、时钟和 IMU 动�
 2. 当前 2.1 英寸 LCD 的排线侧外廓使原结构达不到整机 ≤3 mm。Pro／Ultra 先询 2.2 英寸 `TOH022XRT-01C`；按 Ø60.30 mm 新量规，同心名义边框 2.802 mm，盖板、尾排与偏心等实样验证。Lite 继续询非触控短下巴 LCD。底座对接保持六触点与防呆键位置，实物压程待测。
 3. Pro 触控先用国内有商品页及官方驱动的微雪 28169。耳机先用 S3 + 32E 台架，新联调固件走 I²S PCM 到 A2DP Source。2.2 英寸 AMOLED 窄边前框按公开玻璃尺寸推进试装。台架目标为画面 ≥30 fps、触控 P95 ≤80 ms、手机蓝牙关闭时耳机仍从吧唧接收音频。
 
-工程出口随实际样品冻结。量产共板、Gerber、装配钢网、可采购最终 BOM 和量产外壳将在屏、触控 FPC 和主控通过台架后定稿。首轮仅在 USB 限流台架验证，无实物测试结果。底座保留独立 5 V 和流光、受控触点充电及内部维护数据开关的架构。
+Lite P0 主板和装配壳可用于首样工程审查。底座沿用现有独立 5 V、流光、受控触点充电和内部维护数据开关。量产对接由屏、触控 FPC、电池、射频和样件的实测结果决定。

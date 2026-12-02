@@ -7,6 +7,8 @@
 | 文档 | 内容 |
 | --- | --- |
 | [Lite 样机固件](firmware/lite/README.md) | 点屏、按键、时钟、六轴动效、设备局域网传图和短片 |
+| [Lite P0 主板与装配](hardware/rev-c/electrical/lite-mainboard/README.md) | 四层 KiCad、装配 BOM、屏背光和底座接口 |
+| [Pro 交互原型](companion/pro-lab/README.md) | 图片、短片、角色动作、听写及可配置的模型对话 |
 | [Rev C 大屏工程样机](hardware/rev-c/README.md) | 采购 BOM、STEP／STL、KiCad 台架转接板、显示与耳机验证 |
 | [Android 和 iOS 手机 App](companion/README.md) · [扫码上手页](companion/web/README.md) | Lite 的圆屏素材预览、Wi-Fi 直传与校时 |
 | [产品路线与打样计划](docs/mvp.md) | Lite、Pro、Ultra 的功能边界、开发顺序和验收 |

@@ -4,7 +4,7 @@
 
 ## 安装测试 APK
 
-打开项目交付文件夹里的 `智能吧唧_Android_v0.1.0.apk`，按 Android 提示允许当前文件管理器安装应用。可用 ADB 时也可以执行 `adb install -r 智能吧唧_Android_v0.1.0.apk`。APK 为工程测试用签名。
+打开项目交付文件夹里的 `智能吧唧_Android_v0.2.0.apk`，按 Android 提示允许当前文件管理器安装应用。可用 ADB 时也可以执行 `adb install -r 智能吧唧_Android_v0.2.0.apk`。APK 为工程测试用签名。
 
 热点连接和上传流程见[手机 App 使用说明](../README.md)。
 

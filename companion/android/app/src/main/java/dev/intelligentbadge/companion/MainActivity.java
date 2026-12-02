@@ -30,6 +30,7 @@ import android.view.WindowInsets;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.ScrollView;
 import android.widget.Spinner;
 import android.widget.TextView;
@@ -60,9 +61,11 @@ public final class MainActivity extends Activity {
     private Button sync;
     private Button settings;
     private BadgePreview preview;
+    private ProgressBar uploadProgress;
     private BadgeLink link;
     private BadgeMedia.Prepared prepared;
     private boolean busy;
+    private boolean uploadFailed;
     private int selectedSlot;
 
     @Override
@@ -141,6 +144,7 @@ public final class MainActivity extends Activity {
                                                  int position, long id) {
                 if (isClip(position) != isClip(selectedSlot)) {
                     prepared = null;
+                    uploadFailed = false;
                     preview.show(null, isClip(position));
                     mediaStatus.setText(isClip(position) ? "使用视频开头最多 3 秒，静音循环。" : "");
                 }
@@ -158,14 +162,12 @@ public final class MainActivity extends Activity {
         pick.setOnClickListener(view -> chooseMedia());
         add(media, pick, 10);
         upload = button("上传到吧唧", true);
-        upload.setOnClickListener(view -> {
-            BadgeMedia.Prepared item = prepared;
-            if (item != null) {
-                int target = selectedSlot;
-                request("已保存到" + SLOTS[target], () -> link.upload(item.data, target));
-            }
-        });
+        upload.setOnClickListener(view -> uploadPrepared());
         add(media, upload, 8);
+        uploadProgress = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
+        uploadProgress.setVisibility(View.GONE);
+        uploadProgress.setMax(100);
+        add(media, uploadProgress, 4);
         mediaStatus = text(isClip(selectedSlot) ? "使用视频开头最多 3 秒，静音循环。" : "", 13, MUTED);
         mediaStatus.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         add(media, mediaStatus, 8);
@@ -218,6 +220,7 @@ public final class MainActivity extends Activity {
         if (code != PICK_MEDIA || result != RESULT_OK || output == null || output.getData() == null) return;
         boolean clip = isClip(selectedSlot);
         busy = true;
+        uploadFailed = false;
         prepared = null;
         preview.show(null, clip);
         mediaStatus.setText("正在裁切素材…");
@@ -239,6 +242,38 @@ public final class MainActivity extends Activity {
             } catch (IOException | RuntimeException error) {
                 complete(() -> mediaStatus.setText(error instanceof IOException && error.getMessage() != null
                         ? error.getMessage() : "无法读取此素材，请换一张图片或一个 MP4 短片。"));
+            }
+        });
+    }
+
+    private void uploadPrepared() {
+        BadgeMedia.Prepared item = prepared;
+        if (busy || item == null) return;
+        final int target = selectedSlot;
+        busy = true;
+        uploadFailed = false;
+        uploadProgress.setProgress(0);
+        uploadProgress.setVisibility(View.VISIBLE);
+        updateControls();
+        mediaStatus.setText("正在检查连接…");
+        worker.execute(() -> {
+            try {
+                link.upload(item.data, target, percent -> runOnUiThread(() -> {
+                    if (isDestroyed()) return;
+                    uploadProgress.setProgress(percent);
+                    mediaStatus.setText(percent == 100 ? getString(R.string.waiting_for_save)
+                            : getString(R.string.upload_percent, percent));
+                }));
+                complete(() -> {
+                    deviceStatus.setText(getString(R.string.saved_slot, SLOTS[target]));
+                    mediaStatus.setText(getString(R.string.saved_note));
+                });
+            } catch (IOException error) {
+                complete(() -> {
+                    uploadFailed = true;
+                    mediaStatus.setText(error instanceof BadgeLink.DeviceError ? error.getMessage()
+                            : getString(R.string.upload_interrupted));
+                });
             }
         });
     }
@@ -268,6 +303,7 @@ public final class MainActivity extends Activity {
         runOnUiThread(() -> {
             if (isDestroyed()) return;
             busy = false;
+            uploadProgress.setVisibility(View.GONE);
             update.run();
             updateControls();
         });
@@ -281,6 +317,7 @@ public final class MainActivity extends Activity {
         pick.setEnabled(!busy);
         pick.setText(isClip(selectedSlot) ? "选取视频" : "选取图片");
         upload.setEnabled(!busy && prepared != null);
+        upload.setText(uploadFailed ? R.string.retry_upload : R.string.upload_to_badge);
     }
 
     private static boolean isClip(int slot) {

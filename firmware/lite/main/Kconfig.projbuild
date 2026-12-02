@@ -1,0 +1,10 @@
+menu "Intelligent Badge Lite"
+
+config BADGE_P0_BACKLIGHT
+    bool "Enable Rev C P0 backlight through GPIO18"
+    default n
+    help
+        Enable only for the P0 mainboard. The output holds the on-board
+        regulated backlight sink disabled until the display has initialized.
+
+endmenu

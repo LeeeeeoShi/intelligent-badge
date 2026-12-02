@@ -19,6 +19,8 @@ struct CompanionView: View {
     @State private var processing = false
     @State private var busy = false
     @State private var connected = false
+    @State private var uploadProgress: Double?
+    @State private var uploadFailed = false
     @State private var mediaStatus = ""
     @State private var deviceStatus = "等待连接设备"
     private let link = BadgeLink()
@@ -52,6 +54,7 @@ struct CompanionView: View {
             prepared = nil
             processing = false
             mediaStatus = ""
+            uploadFailed = false
         }
     }
 
@@ -134,14 +137,17 @@ struct CompanionView: View {
             .disabled(busy || processing)
             Button {
                 guard let media = prepared else { return }
-                let destination = slot
-                runRequest("已保存到\(destination.title)") { try await link.upload(media.data, slot: destination) }
+                upload(media.data, to: slot)
             } label: {
-                Label("上传到吧唧", systemImage: "arrow.up.circle.fill")
+                Label(uploadFailed ? "重试上传" : "上传到吧唧", systemImage: "arrow.up.circle.fill")
                     .frame(maxWidth: .infinity, minHeight: 25)
             }
             .buttonStyle(.borderedProminent)
             .disabled(prepared == nil || busy || processing)
+            if let uploadProgress {
+                ProgressView(value: uploadProgress)
+                    .accessibilityLabel("发送进度")
+            }
             if !mediaStatus.isEmpty {
                 Text(mediaStatus).font(.footnote).foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
@@ -174,6 +180,7 @@ struct CompanionView: View {
     @MainActor
     private func prepare(_ item: PhotosPickerItem, slot: MediaSlot) async {
         processing = true
+        uploadFailed = false
         prepared = nil
         mediaStatus = "正在裁切素材…"
         defer { if !Task.isCancelled { processing = false } }
@@ -189,6 +196,42 @@ struct CompanionView: View {
             mediaStatus = "素材已准备好。"
         } catch {
             if !Task.isCancelled { mediaStatus = error.localizedDescription }
+        }
+    }
+
+    @MainActor
+    private func upload(_ data: Data, to destination: MediaSlot) {
+        guard !busy else { return }
+        busy = true
+        uploadProgress = 0
+        uploadFailed = false
+        mediaStatus = "正在检查连接…"
+        Task { @MainActor in
+            defer {
+                busy = false
+                uploadProgress = nil
+            }
+            do {
+                try await link.upload(data, slot: destination) { fraction in
+                    Task { @MainActor in
+                        guard let current = uploadProgress, fraction >= current else { return }
+                        uploadProgress = fraction
+                        mediaStatus = fraction >= 1 ? "素材已发送，等待吧唧校验并保存…"
+                            : "正在发送 \(Int(fraction * 100))%"
+                    }
+                }
+                connected = true
+                deviceStatus = "已保存到\(destination.title)"
+                mediaStatus = "素材已保存。退出热点后可在吧唧上查看。"
+            } catch {
+                uploadFailed = true
+                if let error = error as? BadgeError {
+                    mediaStatus = error.localizedDescription
+                } else {
+                    connected = false
+                    mediaStatus = "传输中断。素材仍在手机上，请重新连接吧唧后重试。"
+                }
+            }
         }
     }
 

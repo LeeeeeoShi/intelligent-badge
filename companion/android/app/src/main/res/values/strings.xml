@@ -1,6 +1,13 @@
 <resources>
     <string name="app_name">智能吧唧</string>
     <string name="device_connecting">正在与吧唧通信，请保持 Wi-Fi 连接…</string>
+    <string name="waiting_for_save">素材已发送，等待吧唧校验并保存…</string>
+    <string name="upload_percent">正在发送 %1$d%%</string>
+    <string name="saved_slot">已保存到%1$s</string>
+    <string name="saved_note">素材已保存。退出热点后可在吧唧上查看。</string>
+    <string name="upload_interrupted">传输中断。素材仍在手机上，请重新连接吧唧后重试。</string>
+    <string name="retry_upload">重试上传</string>
+    <string name="upload_to_badge">上传到吧唧</string>
     <style name="BadgeTheme" parent="android:style/Theme.Material.NoActionBar">
         <item name="android:fontFamily">sans</item>
         <item name="android:colorAccent">#B5C6FF</item>

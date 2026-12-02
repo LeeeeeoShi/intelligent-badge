@@ -8,6 +8,7 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.util.TimeZone;
+import java.util.function.IntConsumer;
 
 final class BadgeLink {
     static final class DeviceError extends IOException {
@@ -32,26 +33,26 @@ final class BadgeLink {
     }
 
     void check() throws IOException {
-        String page = new String(request("/", null), StandardCharsets.UTF_8);
+        String page = new String(request("/", null, null), StandardCharsets.UTF_8);
         if (!page.contains("<title>智能吧唧 Lite</title>") || !page.contains("/upload?slot=")) {
             throw new DeviceError("没有找到 Lite 样机。请确认手机已加入吧唧的 Wi-Fi。");
         }
     }
 
-    void upload(byte[] data, int slot) throws IOException {
+    void upload(byte[] data, int slot, IntConsumer progress) throws IOException {
         if (slot < 0 || slot > 2) throw new IllegalArgumentException("Invalid slot");
         check();
-        request("/upload?slot=" + slot, data);
+        request("/upload?slot=" + slot, data, progress);
     }
 
     void syncTime(long epochMillis, TimeZone zone) throws IOException {
         check();
         final long epoch = epochMillis / 1000;
         final int offset = zone.getOffset(epochMillis) / 60_000;
-        request("/time?epoch=" + epoch + "&offset=" + offset, new byte[0]);
+        request("/time?epoch=" + epoch + "&offset=" + offset, new byte[0], null);
     }
 
-    private byte[] request(String path, byte[] body) throws IOException {
+    private byte[] request(String path, byte[] body, IntConsumer progress) throws IOException {
         HttpURLConnection connection = factory.open(new URL(endpoint, path));
         try {
             connection.setInstanceFollowRedirects(false);
@@ -65,7 +66,17 @@ final class BadgeLink {
                 connection.setDoOutput(true);
                 connection.setFixedLengthStreamingMode(body.length);
                 try (OutputStream writer = connection.getOutputStream()) {
-                    writer.write(body);
+                    int reported = -5;
+                    for (int written = 0; written < body.length;) {
+                        final int count = Math.min(32768, body.length - written);
+                        writer.write(body, written, count);
+                        written += count;
+                        final int percent = (int) (100L * written / body.length);
+                        if (progress != null && (percent >= reported + 5 || written == body.length)) {
+                            reported = percent;
+                            progress.accept(percent);
+                        }
+                    }
                 }
             }
 

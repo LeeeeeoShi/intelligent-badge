@@ -1,6 +1,6 @@
 import Foundation
 
-final class BadgeLink: NSObject, URLSessionTaskDelegate, @unchecked Sendable {
+final class BadgeLink: Sendable {
     private let endpoint: URL
 
     init(endpoint: URL = URL(string: "http://192.168.4.1")!) {
@@ -17,10 +17,11 @@ final class BadgeLink: NSObject, URLSessionTaskDelegate, @unchecked Sendable {
         }
     }
 
-    func upload(_ packet: Data, slot: MediaSlot) async throws {
+    func upload(_ packet: Data, slot: MediaSlot,
+                progress: (@Sendable (Double) -> Void)? = nil) async throws {
         try await check()
         _ = try await request(path: "/upload?slot=\(slot.rawValue)", method: "POST",
-                              data: packet, timeout: 120)
+                              data: packet, timeout: 120, progress: progress)
     }
 
     func syncTime(_ date: Date = .now, zone: TimeZone = .current) async throws {
@@ -32,7 +33,8 @@ final class BadgeLink: NSObject, URLSessionTaskDelegate, @unchecked Sendable {
     }
 
     private func request(path: String, method: String = "GET", data: Data? = nil,
-                         timeout: TimeInterval) async throws -> Data {
+                         timeout: TimeInterval,
+                         progress: (@Sendable (Double) -> Void)? = nil) async throws -> Data {
         let url = URL(string: path, relativeTo: endpoint)!.absoluteURL
         var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData,
                                  timeoutInterval: timeout)
@@ -46,7 +48,8 @@ final class BadgeLink: NSObject, URLSessionTaskDelegate, @unchecked Sendable {
         configuration.allowsCellularAccess = false
         configuration.timeoutIntervalForResource = timeout + 5
         configuration.connectionProxyDictionary = [:]
-        let session = URLSession(configuration: configuration, delegate: self, delegateQueue: nil)
+        let delegate = TransferDelegate(progress: progress)
+        let session = URLSession(configuration: configuration, delegate: delegate, delegateQueue: nil)
         defer { session.finishTasksAndInvalidate() }
         let result: (Data, URLResponse)
         if let data {
@@ -57,6 +60,27 @@ final class BadgeLink: NSObject, URLSessionTaskDelegate, @unchecked Sendable {
         guard let http = result.1 as? HTTPURLResponse else { throw BadgeError.wrongDevice }
         guard http.statusCode == 200 else { throw BadgeError.rejected(http.statusCode) }
         return result.0
+    }
+
+}
+
+private final class TransferDelegate: NSObject, URLSessionTaskDelegate, @unchecked Sendable {
+    private let progress: (@Sendable (Double) -> Void)?
+    private var lastPercent = -5
+
+    init(progress: (@Sendable (Double) -> Void)?) {
+        self.progress = progress
+    }
+
+    func urlSession(_ session: URLSession, task: URLSessionTask, didSendBodyData bytesSent: Int64,
+                    totalBytesSent: Int64, totalBytesExpectedToSend: Int64) {
+        guard let progress, totalBytesExpectedToSend > 0 else { return }
+        let fraction = min(1, Double(totalBytesSent) / Double(totalBytesExpectedToSend))
+        let percent = Int(fraction * 100)
+        if percent >= lastPercent + 5 || percent == 100 {
+            lastPercent = percent
+            progress(fraction)
+        }
     }
 
     func urlSession(_ session: URLSession, task: URLSessionTask,

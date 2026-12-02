@@ -22,6 +22,7 @@ enum {
     GPIO_DATA2 = 14,
     GPIO_DATA3 = 15,
     GPIO_RESET = 16,
+    GPIO_BACKLIGHT = 18,
 };
 
 static const char *TAG = "badge-display";
@@ -79,6 +80,10 @@ static void wait_for_transfer(SemaphoreHandle_t completed)
 
 void badge_display_init(void)
 {
+#ifdef CONFIG_BADGE_P0_BACKLIGHT
+    ESP_ERROR_CHECK(gpio_set_level(GPIO_BACKLIGHT, 0));
+    ESP_ERROR_CHECK(gpio_set_direction(GPIO_BACKLIGHT, GPIO_MODE_OUTPUT));
+#endif
     completed = xSemaphoreCreateBinary();
     ESP_ERROR_CHECK(completed ? ESP_OK : ESP_ERR_NO_MEM);
     for (int index = 0; index < 2; index++) {
@@ -87,6 +92,9 @@ void badge_display_init(void)
         ESP_ERROR_CHECK(strips[index] ? ESP_OK : ESP_ERR_NO_MEM);
     }
     panel = initialize_panel(completed);
+#ifdef CONFIG_BADGE_P0_BACKLIGHT
+    ESP_ERROR_CHECK(gpio_set_level(GPIO_BACKLIGHT, 1));
+#endif
     ESP_LOGI(TAG, "GC9B72 requested write clock: %d Hz", LCD_CLOCK_HZ);
 }
 

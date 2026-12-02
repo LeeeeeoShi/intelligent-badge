@@ -18,6 +18,7 @@ DOCK_SEAT = 58.00
 BACK_HEIGHT = 14.50
 POGO_X = (-7.5, -4.5, -1.5, 1.5, 4.5, 7.5)
 POGO_Y = 20.50
+LITE_P0_PINS = ((-20.8, -6.5), (12.6, 21.0))
 TARGETS = ((-19.0, 5.5), (18.0, 12.5))
 CENTER_BOTTOM = (Align.CENTER, Align.CENTER, Align.MIN)
 
@@ -77,6 +78,24 @@ def rear():
     return body
 
 
+def lite_p0_rear():
+    shell = rear()
+    for x, y in LITE_P0_PINS:
+        shell += disk(1.50, 1.20, 2.45, x=x, y=y)
+    # Rectangular clearance for the wired side-key actuator.
+    shell -= block(6.8, 5.4, 3.25, 7.2, x=-30.0, y=-1.0)
+    return shell
+
+
+def lite_p0_front():
+    shell = front(55.91, 57.58, 2.07, -0.83, 9.3)
+    collar = disk(59.05, -0.85, 0.10) - disk(56.90, -0.91, 0.11)
+    # Side tabs locate the two pieces without impeding the FPC.
+    for x in (-29.0, 29.0):
+        shell += collar & block(5.0, 14.0, -0.86, 0.11, x=x)
+    return shell
+
+
 def cable_fit():
     # A press-free clearance coupon for the two suppliers' visible tail widths.
     part = block(43, 13, 0, 2.5)
@@ -95,6 +114,8 @@ def main():
         "06-amoled-60p3-bezel-gauge": disk(AMOLED_GAUGE_DIAMETER, 0, 1.2)
         - disk(AMOLED_VISIBLE, -0.1, 1.3),
         "07-amoled-60p3-front-fit": amoled_front(),
+        "08-lite-p0-rear": lite_p0_rear(),
+        "09-lite-p0-front": lite_p0_front(),
     }
     report = {}
     for name, part in parts.items():

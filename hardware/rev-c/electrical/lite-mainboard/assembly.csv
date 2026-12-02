@@ -1,0 +1,58 @@
+Reference,Value / Candidate,Footprint,Function,Side,Assembly
+U1,ESP32-S3-WROOM-1-N16R8,WROOM,core,Front,Top reflow
+R1,10k,R0603,core,Front,Top reflow
+C1,1u,C0603,core,Front,Top reflow
+R2,10k,R0603,core,Front,Top reflow
+C2,22u X5R,C0805,core,Front,Top reflow
+C3,100n,C0603,core,Front,Top reflow
+SW1,Wired side key (solder lands),SW,core,Front,Hand / internal
+R3,10k,R0603,core,Front,Top reflow
+J4,Internal debug pads,HDR5,core,Front,Hand / internal
+U2,LSM6DS3TR-C,IMU,imu,Front,Top reflow
+R4,4.7k,R0603,imu,Front,Top reflow
+R5,4.7k,R0603,imu,Front,Top reflow
+C4,100n,C0603,imu,Front,Top reflow
+C5,100n,C0603,imu,Front,Top reflow
+J1,"FH12-16S-0.5SH (0.5 mm, 16P)",FPC16,lcd,Front,Top reflow
+TP1,LCD TE test point,TEST1,lcd,Front,PCB only
+U5,TLV75528PDBVR,SOT23-5,lcd,Front,Top reflow
+C6,1u X7R,C0603,lcd,Front,Top reflow
+C13,1u X7R,C0603,lcd,Front,Top reflow
+R6,10k,R0603,lcd,Front,Top reflow
+R7,10k,R0603,lcd,Front,Top reflow
+U6,TLV9001IDBVR,SOT23-5,led,Front,Top reflow
+Q1,AO3400A,SOT23,led,Front,Top reflow
+R22,2.49R 1%,R0603,led,Front,Top reflow
+R23,15k 1%,R0603,led,Front,Top reflow
+R24,1k 1%,R0603,led,Front,Top reflow
+R25,100R,R0603,led,Front,Top reflow
+C14,100n,C0603,led,Front,Top reflow
+R26,100k,R0603,led,Front,Top reflow
+R27,100k,R0603,led,Front,Top reflow
+J2,Rear dock contact lands,MAG_BACK6,usb,Back,PCB only
+JP1,D- maintenance / OPEN,OPEN_SERVICE,usb,Front,Normally open
+JP2,D+ maintenance / OPEN,OPEN_SERVICE,usb,Front,Normally open
+R10,22R,R0603,usb,Front,Top reflow
+R11,22R,R0603,usb,Front,Top reflow
+U7,USBLC6-2SC6,SOT23-6,usb,Front,Top reflow
+U3,BQ24073RGTR,BQ24073,chg,Front,Top reflow
+J3,S3B-PH-K-S or B3B-PH-K-S capped harness,JST_PH3,chg,Front,Hand / internal
+R12,4.42k 1%,R0603,chg,Front,Top reflow
+R13,4.64k 1%,R0603,chg,Front,Top reflow
+R14,46.4k 1%,R0603,chg,Front,Top reflow
+R16,100k,R0603,chg,Front,Top reflow
+C7,4.7u X7R,C0805,chg,Front,Top reflow
+C8,10u X7R,C0805,chg,Front,Top reflow
+C9,10u X7R,C0805,chg,Front,Top reflow
+R18,220k 1%,R0603,chg,Front,Top reflow
+R19,220k 1%,R0603,chg,Front,Top reflow
+C10,100n,C0603,chg,Front,Top reflow
+U4,TPS63802DLAR,TPS63802,buck,Front,Top reflow
+L1,XGL3012-471 0.47uH,IND3,buck,Front,Top reflow
+R20,499k 0.1%,R0603,buck,Front,Top reflow
+R21,93.1k 0.1%,R0603,buck,Front,Top reflow
+C11,10u X7R,C0805,buck,Front,Top reflow
+C12,47u X5R,C0805,buck,Front,Top reflow
+C15,47u X5R,C0805,buck,Front,Top reflow
+H1,M1.6 Clearance,MOUNT,core,Front,PCB only
+H2,M1.6 Clearance,MOUNT,core,Front,PCB only

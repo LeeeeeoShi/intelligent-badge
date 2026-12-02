@@ -1,12 +1,12 @@
 # 智能吧唧六触点流光底座
 
-这是 Rev C 大屏版复用的底座参考。底座 PCB 为 68 × 48 mm、四层、板厚 1.0 mm，内层 L2 为接地层。底座外壳约 76 × 86 mm。新吧唧背面以 [Rev C 后壳试装件](../rev-c/mechanical/04-dock-compatible-rear-fit.stl)对应同一触点和防呆键。与新主板的充电、电流和维护要重新验收。
+这是 Rev C 大屏版复用的底座参考。底座 PCB 为 68 × 48 mm、四层、板厚 1.0 mm，内层 L2 为接地层。底座外壳约 76 × 86 mm。新吧唧背面以 [Rev C 后壳试装件](../rev-c/mechanical/04-dock-compatible-rear-fit.stl)对应同一触点和防呆键。与 [Rev C Lite P0 主板](../rev-c/electrical/lite-mainboard/README.md)共用六针和机械基准。对 P0 机身，充电器典型总输入为 334 mA，装上后按[首样验收](../rev-c/p0-test.md)复核。
 
 [底座 KiCad](dock/intelligent-badge-dock-rev-b.kicad_pcb) · [底座 Gerber](intelligent-badge-dock-rev-b-gerber.zip) · [灯带控制源码](dock-firmware/src/main.c)
 
 ## 使用与维护
 
-- 日常放入带防反向卡键的底座，底座检测到吧唧后开启 5 V 触点。吧唧的 BQ24073 保留 100 mA 输入档，设备开机时充电电流会进一步降低。灯带由底座的独立 5 V 输入供电。
+- 日常放入带防反向卡键的底座，底座检测到吧唧后开启 5 V 触点。Rev C Lite P0 由 BQ24073 独立管理电池，亮屏及 Wi-Fi 负载会挤占充电电流。灯带由底座的独立 5 V 输入供电。
 - 维护时拆开外壳并露出主板正面，断电短接 JP1 和 JP2。重新定位吧唧后，给底座供电，用数据线把底座的 PC DATA 口接电脑。需要强制进下载模式时，通过主板内部 J4 的 BOOT、EN 和 GND 进入 ESP32-S3 ROM 下载模式。完成后断电去掉短接，并测量 JP1、JP2 两对焊盘均恢复开路。
 - 主板上无面向用户的 USB 座。JP1、JP2 出厂处于开路，底座外露两根数据触点与 ESP32-S3 双线隔离。J4 是内部调试焊盘，用户素材传输继续走手机无线链路。
 - 底座 PC DATA 的 USB-C 不给灯带或吧唧充电。电脑的 5 V 只给 3.3 V LDO 和与数据串联的 TS3USB221A 供电，底座独立 5 V 与 PC 的 5 V 无直流连接，共用信号地。拔 PC 后 USB 开关断开。日常只接底座的 5 V 电源，维护同时接两根线。

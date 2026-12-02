@@ -62,6 +62,24 @@
     "volume_mm3": 614.3,
     "watertight": true
   },
+  "08-lite-p0-rear": {
+    "size_mm": [
+      62.0,
+      61.99,
+      14.5
+    ],
+    "volume_mm3": 6752.92,
+    "watertight": true
+  },
+  "09-lite-p0-front": {
+    "size_mm": [
+      62.0,
+      62.0,
+      4.22
+    ],
+    "volume_mm3": 1664.4,
+    "watertight": true
+  },
   "bezel_mm": {
     "visible_aperture": 52.32,
     "standalone_gauge_radial": 2.99,
