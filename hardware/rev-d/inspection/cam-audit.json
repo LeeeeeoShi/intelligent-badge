@@ -1,11 +1,11 @@
 {
   "F.Cu": {
     "file": "badge-s31-rev-d-F_Cu.gtl",
-    "objects": 1230,
+    "objects": 1573,
     "extent_mm": [
       [
         75.005,
-        -121.3375
+        -125.62
       ],
       [
         116.875,
@@ -15,7 +15,7 @@
   },
   "In1.Cu": {
     "file": "badge-s31-rev-d-In1_Cu.g1",
-    "objects": 123,
+    "objects": 148,
     "extent_mm": [
       [
         73.900595,
@@ -29,11 +29,11 @@
   },
   "In2.Cu": {
     "file": "badge-s31-rev-d-In2_Cu.g2",
-    "objects": 253,
+    "objects": 393,
     "extent_mm": [
       [
         75.23,
-        -121.3266
+        -125.495
       ],
       [
         116.875,
@@ -43,11 +43,11 @@
   },
   "B.Cu": {
     "file": "badge-s31-rev-d-B_Cu.gbl",
-    "objects": 239,
+    "objects": 371,
     "extent_mm": [
       [
         75.23,
-        -121.8732
+        -125.495
       ],
       [
         116.875,
@@ -57,11 +57,11 @@
   },
   "F.Mask": {
     "file": "badge-s31-rev-d-F_Mask.gts",
-    "objects": 311,
+    "objects": 363,
     "extent_mm": [
       [
         75.005,
-        -121.9
+        -125.62
       ],
       [
         116.875,
@@ -85,11 +85,11 @@
   },
   "F.Silk": {
     "file": "badge-s31-rev-d-F_Silkscreen.gto",
-    "objects": 548,
+    "objects": 604,
     "extent_mm": [
       [
         75.005,
-        -121.9
+        -125.62
       ],
       [
         116.875,
@@ -99,7 +99,7 @@
   },
   "B.Silk": {
     "file": "badge-s31-rev-d-B_Silkscreen.gbo",
-    "objects": 547,
+    "objects": 552,
     "extent_mm": [
       [
         78.3,
@@ -113,11 +113,11 @@
   },
   "F.Paste": {
     "file": "badge-s31-rev-d-F_Paste.gtp",
-    "objects": 293,
+    "objects": 349,
     "extent_mm": [
       [
         75.005,
-        -120.95
+        -125.62
       ],
       [
         116.82499999999999,
@@ -146,15 +146,15 @@
   },
   "PTH": {
     "file": "badge-s31-rev-d-PTH.drl",
-    "objects": 122,
+    "objects": 147,
     "extent_mm": [
       [
         75.38,
-        -121.177
+        -125.37
       ],
       [
         116.675,
-        -80.86
+        -80.85
       ]
     ]
   },

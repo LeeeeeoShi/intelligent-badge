@@ -1,11 +1,12 @@
-# 智能吧唧 Rev D P1 独立主板
+# 智能吧唧 Rev D P2 独立主板
 
-[KiCad 项目](badge-s31-rev-d.kicad_pro) · [原理图](badge-s31-rev-d.kicad_sch) · [PCB](badge-s31-rev-d.kicad_pcb) · [出板前检查](PREFLIGHT.md) · [物料表](manufacturing/BOM.csv) · [贴片坐标](manufacturing/CPL-SMT.csv) · [Gerber 评审包](manufacturing/Badge_RevD_P1_Gerber_DFM.zip)
+[KiCad 项目](badge-s31-rev-d.kicad_pro) · [原理图](badge-s31-rev-d.kicad_sch) · [PCB](badge-s31-rev-d.kicad_pcb) · [出板前检查](PREFLIGHT.md) · [物料表](manufacturing/BOM.csv) · [贴片坐标](manufacturing/CPL-SMT.csv) · [Gerber 评审包](manufacturing/Badge_RevD_P2_Gerber_DFM.zip)
 
-这是一份工程评审版。PCB、原理图、符号库与封装库在本目录可独立打开。生产文件供报价、DFM 和评审。放行条件见随附检查。
+这是一份工程评审版。PCB、原理图、符号库与封装库在本目录可独立打开。生产文件供报价、DFM 和评审。本版完成充电保护改版和 USB 布线调整，首板及板厂验证条件见随附检查。
 
 - ESP32-S31-WROOM-1-N16R16V 负责原生 USB、Wi-Fi 和经典蓝牙 A2DP Source。耳机直连硬件为标配，固件需要切换到 S31 并在目标耳机上测首配、音频、自动重连和媒体共存。[乐鑫 A2DP API](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s31/api-reference/bluetooth/esp_a2dp.html)
-- 机身 USB-C 与磁吸触点均支持 5 V 充电。两个 USB 数据焊桥出厂均开路。烧录前同时短接机内 JP1 和 JP2，按需在复位时拉低 IO61，完成后清除两处焊锡。J4 依次为 GND、TX、RX、BOOT、EN、3.17 V 参考。
+- 机身 USB-C 与磁吸触点均支持 5 V 充电。两个 USB 数据焊桥出厂均开路。烧录前同时短接机内 JP2 和 JP2，按需在复位时拉低 IO61，完成后清除两处焊锡。J4 依次为 GND、TX、RX、BOOT、EN、3.17 V 参考。
+- USB-C 与磁吸各自用 TPS259470ARPWR 实现过压关断、软启动和反接／回灌阻断。两板共用 33 种精确订货料号，合并去重共 45 种。重叠率按交集／并集计算，由 69.2% 提至 73.3%。
 - J3 为受保护的 1S 4.20 V 电芯连接。1 BAT+，2 GND，3 NTC。采用 GH 键位插座及合适的 10 kΩ NTC 线束。
 - 16 针立信 QSPI 圆屏，2.8 V VCC、3.17 V IOVCC，四并 LED 恒流典型约 79 mA。低电芯压差与满亮并发验证保留在上板计划。
 
