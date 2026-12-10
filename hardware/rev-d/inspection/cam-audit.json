@@ -1,0 +1,175 @@
+{
+  "F.Cu": {
+    "file": "badge-s31-rev-d-F_Cu.gtl",
+    "objects": 1230,
+    "extent_mm": [
+      [
+        75.005,
+        -121.3375
+      ],
+      [
+        116.875,
+        -78.5206
+      ]
+    ]
+  },
+  "In1.Cu": {
+    "file": "badge-s31-rev-d-In1_Cu.g1",
+    "objects": 123,
+    "extent_mm": [
+      [
+        73.900595,
+        -126.099403
+      ],
+      [
+        117.4595,
+        -73.900595
+      ]
+    ]
+  },
+  "In2.Cu": {
+    "file": "badge-s31-rev-d-In2_Cu.g2",
+    "objects": 253,
+    "extent_mm": [
+      [
+        75.23,
+        -121.3266
+      ],
+      [
+        116.875,
+        -80.7105
+      ]
+    ]
+  },
+  "B.Cu": {
+    "file": "badge-s31-rev-d-B_Cu.gbl",
+    "objects": 239,
+    "extent_mm": [
+      [
+        75.23,
+        -121.8732
+      ],
+      [
+        116.875,
+        -80.7105
+      ]
+    ]
+  },
+  "F.Mask": {
+    "file": "badge-s31-rev-d-F_Mask.gts",
+    "objects": 311,
+    "extent_mm": [
+      [
+        75.005,
+        -121.9
+      ],
+      [
+        116.875,
+        -79.0
+      ]
+    ]
+  },
+  "B.Mask": {
+    "file": "badge-s31-rev-d-B_Mask.gbs",
+    "objects": 14,
+    "extent_mm": [
+      [
+        78.3,
+        -121.9
+      ],
+      [
+        116.875,
+        -92.6
+      ]
+    ]
+  },
+  "F.Silk": {
+    "file": "badge-s31-rev-d-F_Silkscreen.gto",
+    "objects": 548,
+    "extent_mm": [
+      [
+        75.005,
+        -121.9
+      ],
+      [
+        116.875,
+        -79.0
+      ]
+    ]
+  },
+  "B.Silk": {
+    "file": "badge-s31-rev-d-B_Silkscreen.gbo",
+    "objects": 547,
+    "extent_mm": [
+      [
+        78.3,
+        -121.9
+      ],
+      [
+        116.875,
+        -92.6
+      ]
+    ]
+  },
+  "F.Paste": {
+    "file": "badge-s31-rev-d-F_Paste.gtp",
+    "objects": 293,
+    "extent_mm": [
+      [
+        75.005,
+        -120.95
+      ],
+      [
+        116.82499999999999,
+        -79.0
+      ]
+    ]
+  },
+  "B.Paste": {
+    "file": "badge-s31-rev-d-B_Paste.gbp",
+    "objects": 0,
+    "extent_mm": null
+  },
+  "Edge.Cuts": {
+    "file": "badge-s31-rev-d-Edge_Cuts.gm1",
+    "objects": 119,
+    "extent_mm": [
+      [
+        73.57499999999999,
+        -126.42500000000001
+      ],
+      [
+        117.78500000000001,
+        -73.57499999999999
+      ]
+    ]
+  },
+  "PTH": {
+    "file": "badge-s31-rev-d-PTH.drl",
+    "objects": 122,
+    "extent_mm": [
+      [
+        75.38,
+        -121.177
+      ],
+      [
+        116.675,
+        -80.86
+      ]
+    ]
+  },
+  "NPTH": {
+    "file": "badge-s31-rev-d-NPTH.drl",
+    "objects": 4,
+    "extent_mm": [
+      [
+        78.3,
+        -121.9
+      ],
+      [
+        113.5,
+        -92.6
+      ]
+    ]
+  }
+}

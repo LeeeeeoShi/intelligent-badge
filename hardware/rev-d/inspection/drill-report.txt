@@ -1,0 +1,27 @@
+Drill report for badge-s31-rev-d.kicad_pcb
+Created on 2026-12-11T00:24:11
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.Cu                    in1
+    L3 :  In2.Cu                    in2
+    L4 :  B.Cu                      back
+
+
+Drill file 'badge-s31-rev-d-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (118 holes))
+    T2  0.600mm  0.0236"  (4 holes)  (with 4 slots)
+
+    Total plated holes count 122
+
+
+Drill file 'badge-s31-rev-d-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  0.650mm  0.0256"  (2 holes))
+    T2  1.800mm  0.0709"  (2 holes))
+
+    Total unplated holes count 4
