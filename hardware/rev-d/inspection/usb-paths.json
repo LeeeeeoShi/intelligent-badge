@@ -71,17 +71,17 @@
         ]
       },
       "bridge_to_series": {
-        "mm": 33.164,
+        "mm": 33.182,
         "layers_mm": {
           "F.Cu": 3.84,
-          "In2.Cu": 29.323
+          "In2.Cu": 29.342
         },
         "widths_mm": {
           "F.Cu": [
             0.16
           ],
           "In2.Cu": [
-            0.18
+            0.15
           ]
         },
         "layer_changes": [
@@ -142,17 +142,17 @@
         "layer_changes": []
       },
       "bridge_to_series": {
-        "mm": 34.828,
+        "mm": 34.863,
         "layers_mm": {
           "F.Cu": 5.721,
-          "In2.Cu": 29.107
+          "In2.Cu": 29.143
         },
         "widths_mm": {
           "F.Cu": [
             0.16
           ],
           "In2.Cu": [
-            0.18
+            0.15
           ]
         },
         "layer_changes": [
@@ -189,11 +189,11 @@
     }
   },
   "complete_paths_mm": {
-    "ADM": 44.059,
-    "BDM": 42.086,
-    "ADP": 43.311,
-    "BDP": 44.311,
-    "A_delta_mm": 0.748,
-    "B_delta_mm": 2.225
+    "ADM": 44.077,
+    "BDM": 42.104,
+    "ADP": 43.346,
+    "BDP": 44.346,
+    "A_delta_mm": 0.731,
+    "B_delta_mm": 2.242
   }
 }

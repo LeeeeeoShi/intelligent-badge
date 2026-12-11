@@ -2,13 +2,13 @@
 <export version="E">
   <design>
     <source>./badge-s31-rev-d.kicad_sch</source>
-    <date>2026-12-11T06:53:59</date>
+    <date>2026-12-11T19:47:12</date>
     <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>Smart Badge | S31 Rev D</title>
         <company/>
-        <rev>P2 Engineering review</rev>
+        <rev>P3 Engineering review</rev>
         <date/>
         <source>badge-s31-rev-d.kicad_sch</source>
         <comment number="1" value=""/>
@@ -3739,11 +3739,11 @@
       <node ref="U1" pin="4" pinfunction="IO2_4" pintype="passive"/>
       <node ref="U6" pin="14" pinfunction="SDA_14" pintype="passive"/>
     </net>
-    <net code="46" name="SERVICE_DM" class="Default">
+    <net code="46" name="SERVICE_DM" class="USB L3 90 ohm,Default">
       <node ref="JP1" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R12" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="47" name="SERVICE_DP" class="Default">
+    <net code="47" name="SERVICE_DP" class="USB L3 90 ohm,Default">
       <node ref="JP2" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R13" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>

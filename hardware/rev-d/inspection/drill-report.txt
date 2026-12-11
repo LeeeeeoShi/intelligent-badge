@@ -1,5 +1,5 @@
 Drill report for badge-s31-rev-d.kicad_pcb
-Created on 2026-12-11T06:54:01
+Created on 2026-12-11T19:47:15
 
 Copper Layer Stackup:
     =============================================================
@@ -12,10 +12,10 @@ Copper Layer Stackup:
 Drill file 'badge-s31-rev-d-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.300mm  0.0118"  (143 holes))
+    T1  0.300mm  0.0118"  (151 holes))
     T2  0.600mm  0.0236"  (4 holes)  (with 4 slots)
 
-    Total plated holes count 147
+    Total plated holes count 155
 
 
 Drill file 'badge-s31-rev-d-NPTH.drl' contains

@@ -11,10 +11,10 @@
     "area_mm2": 1955.555
   },
   "track_width_mm": {
-    "0.18": 379,
-    "0.28": 356,
+    "0.18": 384,
+    "0.28": 354,
     "0.155": 181,
-    "0.16": 338,
+    "0.16": 445,
     "0.23": 18,
     "0.22": 78,
     "0.26": 73,
@@ -26,7 +26,8 @@
     "0.45": 1,
     "0.25": 6,
     "0.275": 1,
-    "0.225": 1
+    "0.225": 1,
+    "0.15": 44
   },
   "via_diameters_mm": [
     [
@@ -38,7 +39,7 @@
       0.3
     ]
   ],
-  "via_count": 143,
+  "via_count": 151,
   "edge_clearance_mm": {
     "min_track": 0.6837,
     "min_pad": 0.4391,
@@ -72,7 +73,7 @@
       "brush": 0.15
     },
     {
-      "text": "JP2",
+      "text": "JP3",
       "layer": "F.SilkS",
       "brush": 0.15
     },
@@ -112,17 +113,18 @@
       "brush": 0.15
     },
     {
-      "text": "JP1 + JP2 FLASH",
+      "text": "JP1 + JP3 FLASH",
       "layer": "B.SilkS",
       "brush": 0.15
     },
     {
-      "text": "SMART BADGE REV D P2",
+      "text": "SMART BADGE REV D P3",
       "layer": "B.SilkS",
       "brush": 0.15
     }
   ],
   "fills": [
+    "B.Cu",
     "In1.Cu"
   ],
   "edge_pads_refs": [
@@ -349,31 +351,31 @@
     },
     "SERVICE_DM/SERVICE_DP": {
       "dm": {
-        "length": 33.872,
+        "length": 33.891,
         "layers": [
           "F.Cu",
           "In2.Cu"
         ],
         "widths": [
-          0.16,
-          0.18
+          0.15,
+          0.16
         ],
         "vias": 2
       },
       "dp": {
-        "length": 35.522,
+        "length": 35.558,
         "layers": [
           "F.Cu",
           "In2.Cu"
         ],
         "widths": [
-          0.16,
-          0.18
+          0.15,
+          0.16
         ],
         "vias": 2
       },
-      "delta": 1.65,
-      "dm_within_0p6mm_of_dp_same_layer": 29.323
+      "delta": 1.667,
+      "dm_within_0p6mm_of_dp_same_layer": 29.342
     },
     "USB_DM_CPU/USB_DP_CPU": {
       "dm": {

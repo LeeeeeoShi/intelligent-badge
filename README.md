@@ -5,7 +5,7 @@
 首个样机以约 58 mm 外径为参考，采用 ESP32-S3、1.28 英寸圆屏、六轴 IMU 和侧键。Rev B 已完成共用主板和磁吸底座的工程设计，待实物打样验证。
 
 
-[智能吧唧 Rev D P1 工程与出板前检查](hardware/rev-d/README.md) 已整理 KiCad、BOM、贴片坐标及 Gerber 评审包。当前制造放行条件见独立检查单。
+[智能吧唧 Rev D P3 工程与出板前检查](hardware/rev-d/README.md) 含 KiCad、BOM、贴片坐标、Gerber 评审包、嘉立创 USB 阻抗核算及首板测试清单。
 
 | 文档 | 内容 |
 | --- | --- |

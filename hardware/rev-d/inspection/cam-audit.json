@@ -1,7 +1,7 @@
 {
   "F.Cu": {
     "file": "badge-s31-rev-d-F_Cu.gtl",
-    "objects": 1573,
+    "objects": 1637,
     "extent_mm": [
       [
         75.005,
@@ -15,7 +15,7 @@
   },
   "In1.Cu": {
     "file": "badge-s31-rev-d-In1_Cu.g1",
-    "objects": 148,
+    "objects": 156,
     "extent_mm": [
       [
         73.900595,
@@ -29,7 +29,7 @@
   },
   "In2.Cu": {
     "file": "badge-s31-rev-d-In2_Cu.g2",
-    "objects": 393,
+    "objects": 399,
     "extent_mm": [
       [
         75.23,
@@ -43,7 +43,7 @@
   },
   "B.Cu": {
     "file": "badge-s31-rev-d-B_Cu.gbl",
-    "objects": 371,
+    "objects": 481,
     "extent_mm": [
       [
         75.23,
@@ -51,7 +51,7 @@
       ],
       [
         116.875,
-        -80.7105
+        -80.32000000000001
       ]
     ]
   },
@@ -85,7 +85,7 @@
   },
   "F.Silk": {
     "file": "badge-s31-rev-d-F_Silkscreen.gto",
-    "objects": 604,
+    "objects": 607,
     "extent_mm": [
       [
         75.005,
@@ -99,7 +99,7 @@
   },
   "B.Silk": {
     "file": "badge-s31-rev-d-B_Silkscreen.gbo",
-    "objects": 552,
+    "objects": 558,
     "extent_mm": [
       [
         78.3,
@@ -146,7 +146,7 @@
   },
   "PTH": {
     "file": "badge-s31-rev-d-PTH.drl",
-    "objects": 147,
+    "objects": 155,
     "extent_mm": [
       [
         75.38,
