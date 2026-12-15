@@ -1,0 +1,13 @@
+{
+  "placed": [
+    {
+      "ref": "R91",
+      "xy": [
+        97.3,
+        112.75
+      ]
+    }
+  ],
+  "unplaced": [],
+  "scope": "Initial placement only; no new routing; full DRC required"
+}

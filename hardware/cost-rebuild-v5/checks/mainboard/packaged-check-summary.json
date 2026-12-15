@@ -1,6 +1,7 @@
 {
   "ERC": 0,
   "DRC_geometry_errors": 0,
-  "unconnected": 108,
+  "warnings": 95,
+  "unconnected": 109,
   "schematic_parity": 0
 }

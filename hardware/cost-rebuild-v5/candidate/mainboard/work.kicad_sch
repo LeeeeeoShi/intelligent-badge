@@ -2,6 +2,8 @@
 
 
 
+
+
   (version 20211123)
   (generator eeschema)
   (uuid cf1b8595-2e64-578e-aae2-bf549915e094)
@@ -1815,7 +1817,7 @@
   (global_label "GND" (shape passive) (at 466.09 153.67 0) (effects (font (size 0.94 0.94)) (justify left bottom)) (uuid de12b557-3bba-5001-b430-9b03c20eb379))
   (symbol (lib_id "BoardParts:R14") (at 388.62 168.91 0) (unit 1) (in_bom yes) (on_board yes) (uuid 65ede9de-3b4d-560d-887c-fbc0c53aeceb)
     (property "Reference" "R14" (id 0) (at 388.62 163.6 0) (effects (font (size 1 1))))
-    (property "Value" "100k" (id 1) (at 388.62 174.62 0) (effects (font (size 1 1))))
+    (property "Value" "10k 1%" (id 1) (at 388.62 174.62 0) (effects (font (size 1 1))))
     (property "Footprint" "BoardParts:R0603" (id 2) (at 388.62 168.91 0) (effects (font (size 1 1)) hide))
     (property "Datasheet" "" (id 3) (at 388.62 168.91 0) (effects (font (size 1 1)) hide))
     (pin "1" (uuid 22875c64-4b6c-5607-a6ed-cf6cf661fc6e))
@@ -1824,7 +1826,7 @@
     (property "MPN" "0603WAF1002T5E" (at 0 0 0) (effects (font (size 1 1)) hide))
   )
   (wire (pts (xy 383.54 168.91) (xy 379.73 168.91)) (stroke (width 0) (type default)) (uuid aee93695-5910-5db7-a8a5-395d6fca0298))
-  (global_label "VSYS" (shape passive) (at 379.73 168.91 180) (effects (font (size 0.94 0.94)) (justify left bottom)) (uuid 61781671-895f-5766-a8ea-5d791af3dd65))
+  (global_label "CHG_IN" (shape passive) (at 379.73 168.91 180) (effects (font (size 0.94 0.94)) (justify left bottom)) (uuid 61781671-895f-5766-a8ea-5d791af3dd65))
   (wire (pts (xy 393.7 168.91) (xy 397.51 168.91)) (stroke (width 0) (type default)) (uuid 554bf567-0b72-5989-b28e-a4d5fcccb1c1))
   (global_label "EN2" (shape passive) (at 397.51 168.91 0) (effects (font (size 0.94 0.94)) (justify left bottom)) (uuid 1301366a-4543-569c-8cdf-8dbf3bcad8b1))
   (symbol (lib_id "BoardParts:R15") (at 457.2 168.91 0) (unit 1) (in_bom yes) (on_board yes) (uuid 11b9ad1d-7531-598f-9974-87f3eb335054)
@@ -1834,8 +1836,8 @@
     (property "Datasheet" "" (id 3) (at 457.2 168.91 0) (effects (font (size 1 1)) hide))
     (pin "1" (uuid 810b091e-33a1-530b-a806-b62e19260071))
     (pin "2" (uuid b27d1f9e-2ad2-5436-b904-da4faa4f8e8b))
-    (property "LCSC" "C25803" (at 0 0 0) (effects (font (size 1 1)) hide))
-    (property "MPN" "0603WAF1003T5E" (at 0 0 0) (effects (font (size 1 1)) hide))
+    (property "LCSC" "C23162" (at 0 0 0) (effects (font (size 1 1)) hide))
+    (property "MPN" "0603WAF4701T5E" (at 0 0 0) (effects (font (size 1 1)) hide))
   )
   (wire (pts (xy 452.12 168.91) (xy 448.31 168.91)) (stroke (width 0) (type default)) (uuid 98e480f3-a5ce-5719-888d-6ba1474d12f8))
   (global_label "CE_CTRL" (shape passive) (at 448.31 168.91 180) (effects (font (size 0.94 0.94)) (justify left bottom)) (uuid c8df6f78-4831-5342-a1a0-8b4e6b2579ef))
@@ -2773,7 +2775,7 @@
     (path "/11c5cd9b-879c-5806-af51-df2f8263cb93" (reference "J2") (unit 1) (value "Dock contacts") (footprint "BoardParts:MAG6"))
     (path "/87c04689-dca5-5e86-be10-812878dbdec2" (reference "C4") (unit 1) (value "1u") (footprint "BoardParts:C0603"))
     (path "/ec150642-f83a-5bdf-a96a-b9e240c0f9cc" (reference "C5") (unit 1) (value "1u") (footprint "BoardParts:C0603"))
-    (path "/65ede9de-3b4d-560d-887c-fbc0c53aeceb" (reference "R14") (unit 1) (value "100k") (footprint "BoardParts:R0603"))
+    (path "/65ede9de-3b4d-560d-887c-fbc0c53aeceb" (reference "R14") (unit 1) (value "10k 1%") (footprint "BoardParts:R0603"))
     (path "/11b9ad1d-7531-598f-9974-87f3eb335054" (reference "R15") (unit 1) (value "4.7k 1%") (footprint "BoardParts:R0603"))
     (path "/e9703a34-d4fa-59e6-aeac-79bd6e5a2740" (reference "U4") (unit 1) (value "BQ24073RGTR") (footprint "BoardParts:BQ24073"))
     (path "/f40b3127-59c9-5449-addd-f76a5afb051e" (reference "J3") (unit 1) (value "SM03B-GHS-TB(LF)(SN)") (footprint "BoardParts:GH3"))
@@ -2851,6 +2853,7 @@
     (path "/5d5fea98-9e8b-4604-9d8e-6a23a433ea5a" (reference "R88") (unit 1) (value "100k") (footprint "BoardParts:R0603"))
     (path "/8f31df6f-e6ae-4c17-8142-4fd190aab91c" (reference "R90") (unit 1) (value "4.7k 1%") (footprint "BoardParts:R0603"))
     (path "/3fa0a020-9fde-4e8f-98c0-aaf303f8a2e1" (reference "Q5") (unit 1) (value "AO3401A") (footprint "BoardParts:SOT23"))
+    (path "/53d8c780-a651-488f-9c76-1e99c9d65454" (reference "R91") (unit 1) (value "10k 1%") (footprint "BoardParts:R0603"))
   )
   (symbol (lib_id "BoardParts:P14C3ND") (at 876.3 76.2 0) (unit 1) (in_bom yes) (on_board yes) (uuid 965816ae-008b-41e3-b562-5ae7a19cd10a)
   (property "Reference" "U12" (id 0) (at 876.3 63.2 0) (effects (font (size 1 1))))
@@ -3337,4 +3340,22 @@
   (global_label "VDD_3V17" (shape passive) (at 939.8 335.28 180) (effects (font (size 0.94 0.94)) (justify right bottom)) (uuid b2c6e513-832b-42e6-b69e-8957651236d4))
   (wire (pts (xy 962.66 332.74) (xy 965.2 332.74)) (stroke (width 0) (type default)) (uuid 6d94af5b-a568-46dd-b850-bd4431830f13))
   (global_label "BRIDGE_3V3" (shape passive) (at 965.2 332.74 0) (effects (font (size 0.94 0.94)) (justify left bottom)) (uuid 92a89450-6284-4f1d-be78-4602dee258cf))
+  (symbol (lib_id "BoardParts:R1") (at 1104.9 292.1 0) (unit 1) (in_bom yes) (on_board yes) (uuid 53d8c780-a651-488f-9c76-1e99c9d65454)
+  (property "Reference" "R91" (id 0) (at 1104.9 279.1 0) (effects (font (size 1 1))))
+  (property "Value" "10k 1%" (id 1) (at 1104.9 305.1 0) (effects (font (size 1 1))))
+  (property "Footprint" "BoardParts:R0603" (id 2) (at 1104.9 292.1 0) (effects (font (size 1 1)) hide))
+  (property "Datasheet" "" (id 3) (at 1104.9 292.1 0) (effects (font (size 1 1)) hide))
+  (pin "1" (uuid f8f8e6ac-0341-40e4-926b-183a630cf17d))
+  (pin "2" (uuid b38aca86-8215-4ff7-9a9d-f7729589c611))
+
+ (property "MPN" "0603WAF1002T5E" (at 0 0 0) (effects (font (size 1 1)) hide))
+
+ (property "LCSC" "C25804" (at 0 0 0) (effects (font (size 1 1)) hide))
+
+ (property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (effects (font (size 1 1)) hide))
+)
+  (wire (pts (xy 1099.82 292.1) (xy 1097.28 292.1)) (stroke (width 0) (type default)) (uuid abd4f0ce-a41b-4ab3-997d-948cbfed0086))
+  (global_label "EN2" (shape passive) (at 1097.28 292.1 180) (effects (font (size 0.94 0.94)) (justify right bottom)) (uuid 748cbe3b-bcf0-44bf-8dbc-48ebaff109ab))
+  (wire (pts (xy 1109.98 292.1) (xy 1112.52 292.1)) (stroke (width 0) (type default)) (uuid 1b3ef1e9-58e4-4d23-a4cb-acb481d44edd))
+  (global_label "GND" (shape passive) (at 1112.52 292.1 0) (effects (font (size 0.94 0.94)) (justify left bottom)) (uuid 334267e8-a45f-4c41-b5f3-df6f9d5a87fd))
 )
