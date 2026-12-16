@@ -11,7 +11,7 @@
   (generator eeschema)
   (uuid cf1b8595-2e64-578e-aae2-bf549915e094)
   (paper "A0")
-  (title_block (title "Smart Badge | S31 Rev D") (rev "P3 Engineering review"))
+  (title_block (title "Smart Badge | S31 Rev D") (rev "V5 WIP"))
   (lib_symbols (symbol "BoardParts:U1" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (id 0) (at 0 22.32 0) (effects (font (size 1 1))))
 (property "Value" "ESP32-WROVER-E-N16R8" (id 1) (at 0 -22.32 0) (effects (font (size 1 1))))

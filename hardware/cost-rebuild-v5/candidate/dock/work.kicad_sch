@@ -1,5 +1,5 @@
 (kicad_sch (version 20211123) (generator eeschema) (uuid ef946d0a-6d89-5bf8-b6c1-b7ce96ff656e)
-(paper "A4") (title_block (title "BADGE DOCK - CANDIDATE - NOT FOR FAB") (rev "WIP"))
+(paper "A4") (title_block (title "BADGE DOCK - CANDIDATE - NOT FOR FAB") (rev "V5 WIP"))
 (lib_symbols
 (symbol "BoardParts:J1" (pin_names (offset 0.65)) (in_bom yes) (on_board yes)
 (property "Reference" "J" (id 0) (at 0 14.2 0) (effects (font (size 1 1))))
