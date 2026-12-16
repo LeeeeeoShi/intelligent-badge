@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/shizhongxun/Desktop/二项式/outputs/01a25fcd-e266-7ee1-976e-33428aa6105d/KiCad_降本候选_不可打板/mcu-study/V5_合流工作_不可打板/badge-dock/work.kicad_sch</source>
+    <date>2026-12-16T19:11:07</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>BADGE DOCK - CANDIDATE - NOT FOR FAB</title>
+        <company/>
+        <rev>WIP</rev>
+        <date/>
+        <source>work.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n 50V</value>
+      <footprint>BoardParts:C0603</footprint>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">BoardParts:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardParts" part="C1" description=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="work"/>
+      <property name="Sheetfile" value="work.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b809242-a86b-5536-8483-d76d21efa697</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>SMF12CA</value>
+      <footprint>BoardParts:SOD123</footprint>
+      <fields>
+        <field name="Footprint">BoardParts:SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardParts" part="D1" description=""/>
+      <property name="Sheetname" value="work"/>
+      <property name="Sheetfile" value="work.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05006f25-6f15-53d1-86ca-894f9481a821</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>0467.750NRHF</value>
+      <footprint>BoardParts:FUSE0603</footprint>
+      <fields>
+        <field name="Footprint">BoardParts:FUSE0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardParts" part="F1" description=""/>
+      <property name="Sheetname" value="work"/>
+      <property name="Sheetfile" value="work.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c491719a-e0b6-5dd7-99c5-8b97d9dac4f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>HC-TYPE-C-16P-012B</value>
+      <footprint>BoardParts:HC_TYPE_C_16P_012B</footprint>
+      <fields>
+        <field name="LCSC">C55014000</field>
+        <field name="MPN">HC-TYPE-C-16P-012B</field>
+        <field name="Footprint">BoardParts:HC_TYPE_C_16P_012B</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardParts" part="J1" description=""/>
+      <property name="LCSC" value="C55014000"/>
+      <property name="MPN" value="HC-TYPE-C-16P-012B"/>
+      <property name="Sheetname" value="work"/>
+      <property name="Sheetfile" value="work.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8699df4-e5ba-5464-a489-2580996791f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="B9"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P1">
+      <value>CPG-05-TH-B</value>
+      <footprint>BoardParts:POGO_CPG05</footprint>
+      <fields>
+        <field name="Footprint">BoardParts:POGO_CPG05</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardParts" part="POGO" description=""/>
+      <property name="Sheetname" value="work"/>
+      <property name="Sheetfile" value="work.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2354a20-7523-5552-9fd0-7e363818c39d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P2">
+      <value>CPG-05-TH-B</value>
+      <footprint>BoardParts:POGO_CPG05</footprint>
+      <fields>
+        <field name="Footprint">BoardParts:POGO_CPG05</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardParts" part="POGO" description=""/>
+      <property name="Sheetname" value="work"/>
+      <property name="Sheetfile" value="work.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5553c31c-defc-5e1d-a72a-ba3797c593aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P3">
+      <value>CPG-05-TH-B</value>
+      <footprint>BoardParts:POGO_CPG05</footprint>
+      <fields>
+        <field name="Footprint">BoardParts:POGO_CPG05</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardParts" part="POGO" description=""/>
+      <property name="Sheetname" value="work"/>
+      <property name="Sheetfile" value="work.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aed0d102-ec38-5c1f-8033-1c5f6185d8e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5.1k</value>
+      <footprint>BoardParts:R0603</footprint>
+      <fields>
+        <field name="Footprint">BoardParts:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardParts" part="R1" description=""/>
+      <property name="Sheetname" value="work"/>
+      <property name="Sheetfile" value="work.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d62c1dde-e98e-55aa-83d7-fcbe5a20505c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5.1k</value>
+      <footprint>BoardParts:R0603</footprint>
+      <fields>
+        <field name="Footprint">BoardParts:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardParts" part="R1" description=""/>
+      <property name="Sheetname" value="work"/>
+      <property name="Sheetfile" value="work.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e1a8566-b359-52cf-bd8d-8e81755cae2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="BoardParts" part="C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1u</field>
+        <field name="Footprint">BoardParts:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardParts" part="D1">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SMF12CA</field>
+        <field name="Footprint">BoardParts:SOD123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardParts" part="F1">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">0467.750NRHF</field>
+        <field name="Footprint">BoardParts:FUSE0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardParts" part="J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB4105-GF-A</field>
+        <field name="Footprint">BoardParts:USB4105</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A8" name="SBU1" type="no_connect"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B8" name="SBU2" type="no_connect"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardParts" part="POGO">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CPG-05-TH-B</field>
+        <field name="Footprint">BoardParts:POGO_CPG05</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CONTACT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardParts" part="R1">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">BoardParts:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="BoardParts">
+      <uri>${KIPRJMOD}/BoardParts.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="DOCK_5V" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="P2" pin="1" pinfunction="CONTACT_1" pintype="passive"/>
+    </net>
+    <net code="4" name="GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="P1" pin="1" pinfunction="CONTACT_1" pintype="passive"/>
+      <node ref="P3" pin="1" pinfunction="CONTACT_1" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="5" name="USB_RAW" class="Default">
+      <node ref="D1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+    </net>
+    <net code="6" name="unconnected-(J1-D+-PadA6)" class="Default">
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="passive+no_connect"/>
+    </net>
+    <net code="7" name="unconnected-(J1-D+-PadB6)" class="Default">
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="passive+no_connect"/>
+    </net>
+    <net code="8" name="unconnected-(J1-D--PadA7)" class="Default">
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="passive+no_connect"/>
+    </net>
+    <net code="9" name="unconnected-(J1-D--PadB7)" class="Default">
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="passive+no_connect"/>
+    </net>
+    <net code="10" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="no_connect"/>
+    </net>
+    <net code="11" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

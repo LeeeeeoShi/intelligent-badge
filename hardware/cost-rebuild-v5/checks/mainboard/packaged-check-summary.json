@@ -1,7 +1,48 @@
 {
   "ERC": 0,
-  "DRC_geometry_errors": 0,
-  "warnings": 95,
-  "unconnected": 109,
-  "schematic_parity": 0
+  "DRC_errors": 0,
+  "opens": 6,
+  "parity": 0,
+  "warnings": {
+    "track_dangling": 2,
+    "via_dangling": 1,
+    "track_not_centered_on_via": 8,
+    "missing_courtyard": 32,
+    "silk_edge_clearance": 3,
+    "silk_overlap": 5,
+    "silk_over_copper": 24
+  },
+  "open_pairs": [
+    [
+      "Track [DOCK_FUSED] on F.Cu, length 0.6364 mm",
+      "Pad 1 [DOCK_FUSED] of C52 on F.Cu"
+    ],
+    [
+      "Pad 11 [SDA] of U1 on B.Cu",
+      "Track [SDA] on F.Cu, length 0.6517 mm"
+    ],
+    [
+      "Pad 2 [INPUT_OK_N] of R19 on F.Cu",
+      "Pad 7 [INPUT_OK_N] of U4 on F.Cu"
+    ],
+    [
+      "Track [INPUT_OK_N] on B.Cu, length 2.9500 mm",
+      "Pad 7 [INPUT_OK_N] of U4 on F.Cu"
+    ],
+    [
+      "Track [EN] on B.Cu, length 0.4031 mm",
+      "Pad 5 [EN] of J4 on F.Cu"
+    ],
+    [
+      "Pad 4 [BRIDGE_3V3] of U21 on B.Cu",
+      "Track [BRIDGE_3V3] on B.Cu, length 1.7000 mm"
+    ]
+  ],
+  "netlist_refs": 116,
+  "sha256": {
+    "work.kicad_sch": "7e0c004403cf56df5340688ae9a18b330f8288ee10316e175eabbc46b61e1bac",
+    "work.kicad_pro": "3714b2b766b10f24e673c4debe6ef0a67d64fe11639fc825a9cd081d75a45c51",
+    "work.kicad_pcb": "0014f737f7941147f4d64d0103f8da6fb2a1e99607b7e4198a3a8f1704c2ebe0"
+  },
+  "release": false
 }

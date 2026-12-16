@@ -1,6 +1,15 @@
 {
   "ERC": 0,
-  "DRC_geometry_errors": 0,
-  "unconnected": 0,
-  "schematic_parity": 0
+  "DRC_errors": 0,
+  "opens": 0,
+  "parity": 0,
+  "warnings": {},
+  "open_pairs": [],
+  "netlist_refs": 9,
+  "sha256": {
+    "work.kicad_sch": "e88cbfafe8bd2d0dbc5c096434e90c9894382dce2649749858e2b75a17b2f4e7",
+    "work.kicad_pro": "a2dd0b015742d37fc2200d0fbda4ffb110632eda5057273418871262c6be5316",
+    "work.kicad_pcb": "daf99eff2ba07121ef631c918ecb97fc31903ced7e6e39f2b9aad8de02a03d20"
+  },
+  "release": false
 }
