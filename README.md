@@ -1,11 +1,15 @@
 # 智能吧唧 · Intelligent Badge
 
+> **审计建议（2026-12-20）**：Rev B 暂停贴片和装配：U1 钢网错位，底座结构与 PCB 干涉。[查看证据、复核步骤和放行条件](AUDIT_REPORT.md)
+
 面向二次元收藏与日常佩戴的圆屏电子徽章。Lite 和 Pro 是两款以共板为目标的量产版。Lite 离线显示图片、短视频和时间，雪花或流光根据姿态实时变化。Pro 增加电容触控、AI 语音、蓝牙耳机直连和 Live2D 风格动态角色，上传一张人物图即可生成带动作的角色，展示时可选图片、短视频或动态角色。Ultra 基于 Pro 按订单定制。
+
 
 现行产品路线采用 2.1–2.2 英寸级窄边框 QSPI 圆屏，Lite 用非触控，Pro 用电容触控。两档的动态内容均以整机稳定 30 fps 为出样门槛，Pro 增测耳机直连、Wi-Fi 对话和触控并发。
 
 | 文档 | 内容 |
 | --- | --- |
+| [Rev B审计报告](AUDIT_REPORT.md) | 2026-12-20复核：Rev B暂停贴片/装配，详见审计报告 |
 | [Rev C 大屏工程样机](hardware/rev-c/README.md) | 采购 BOM、STEP／STL、KiCad 台架转接板、显示与耳机验证 |
 | [扫码网页](companion/web/README.md) · [iPhone 工程版](companion/ios/README.md) | 素材裁切、二维码与手机端联调 |
 | [产品路线与打样计划](docs/mvp.md) | Lite、Pro、Ultra 的功能边界、开发顺序和验收 |
