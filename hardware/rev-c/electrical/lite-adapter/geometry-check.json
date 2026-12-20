@@ -1,0 +1,5 @@
+{
+  "mapped_pins": 16,
+  "min_different_net_clearance_mm": 0.2,
+  "native_KiCad_DRC": "pending"
+}

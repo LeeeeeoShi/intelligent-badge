@@ -77,14 +77,7 @@ for px,py in ((7,8),(69,8),(7,81),(69,81)):
     cradle += cyl(px,py,8.8,5.2,SEAT-8.8)
     cradle -= cyl(px,py,8.5,2.3,9,40)
 
-back = cyl(*BADGE_CENTER,0,58.0,BADGE_BACK_THICKNESS)
-back += box(35.95,61.5,0,4.1,2.75,BADGE_BACK_THICKNESS)
-back = subtract(back,contacts(-.1,2.75,2.0))
-for px,py in MAGNETS:
-    back -= cyl(px,py,.38,8.3,1.2)
-back -= cyl(57.3,38.7,-.2,1.35,1.9,42)
-
-parts={'01-dock-floor':floor,'02-light-diffuser':diffuser,'03-dock-cradle':cradle,'04-badge-rear-fit':back}
+parts={'01-dock-floor':floor,'02-light-diffuser':diffuser,'03-dock-cradle':cradle}
 for name, solid in parts.items():
     assert not solid.is_empty() and str(solid.status()).endswith('NoError')
     x0,y0,z0,x1,y1,z1=solid.bounding_box()

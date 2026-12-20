@@ -1,0 +1,62 @@
+{
+  "01-58mm-bezel-gauge": {
+    "size_mm": [
+      58.3,
+      58.29,
+      1.2
+    ],
+    "volume_mm3": 623.46,
+    "watertight": true
+  },
+  "02-lite-front-fit": {
+    "size_mm": [
+      62.0,
+      62.0,
+      3.37
+    ],
+    "volume_mm3": 1638.51,
+    "watertight": true
+  },
+  "03-pro-bare-front-fit": {
+    "size_mm": [
+      62.0,
+      62.0,
+      3.48
+    ],
+    "volume_mm3": 1652.65,
+    "watertight": true
+  },
+  "04-dock-compatible-rear-fit": {
+    "size_mm": [
+      62.0,
+      61.99,
+      14.5
+    ],
+    "volume_mm3": 6782.46,
+    "watertight": true
+  },
+  "05-flex-clearance-gauge": {
+    "size_mm": [
+      43.0,
+      13.0,
+      2.5
+    ],
+    "volume_mm3": 938.5,
+    "watertight": true
+  },
+  "06-amoled-60p3-bezel-gauge": {
+    "size_mm": [
+      60.3,
+      60.29,
+      1.2
+    ],
+    "volume_mm3": 607.37,
+    "watertight": true
+  },
+  "bezel_mm": {
+    "visible_aperture": 52.32,
+    "standalone_gauge_radial": 2.99,
+    "whole_fit_shell_radial": 4.84,
+    "amoled_gauge_radial": 2.802
+  }
+}

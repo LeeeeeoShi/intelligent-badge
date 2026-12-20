@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>智能吧唧 · 设备上手</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-head">
+    <a href="./" class="mark" aria-label="智能吧唧首页"><span aria-hidden="true"></span> 智能吧唧</a>
+    <a href="#photo">制作素材</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heading">
+      <div class="intro">
+        <p class="model" id="model" hidden></p>
+        <h1 id="heading">给吧唧换一张图</h1>
+        <p id="model-description">准备一张适合大圆屏的图片。上传到吧唧后，离开手机也能继续显示。</p>
+        <p id="device" hidden></p>
+        <a class="action" href="#photo">开始制作</a>
+      </div>
+      <div class="display" aria-label="圆屏裁切预览">
+        <canvas id="preview" width="360" height="360" aria-label="360 × 360 圆屏裁切"></canvas>
+      </div>
+    </section>
+
+    <section id="photo" class="panel" aria-labelledby="photo-heading">
+      <div>
+        <h2 id="photo-heading">制作圆屏素材</h2>
+        <p>选一张照片，网页会居中裁切为 360 × 360。图片在本机处理。</p>
+      </div>
+      <div class="controls">
+        <label for="photo-file">选取图片</label>
+        <input type="file" id="photo-file" accept="image/*">
+        <button id="save-photo" disabled>保存 JPEG</button>
+      </div>
+      <p id="photo-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="setup-heading">
+      <h2 id="setup-heading">连接设备</h2>
+      <ol>
+        <li>按一下吧唧侧键唤醒，打开手机的蓝牙。</li>
+        <li>在手机 App 中选择吧唧，按设备上的提示确认绑定。</li>
+        <li>在 App 里上传图片。Pro 和 Ultra 在吧唧屏幕的设置菜单里配对蓝牙耳机。</li>
+      </ol>
+      <p class="availability">当前是上手与素材预览。设备连接将在手机 App 发布后开放。</p>
+    </section>
+  </main>
+
+  <script src="./setup.js" type="module"></script>
+</body>
+</html>

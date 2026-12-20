@@ -1,0 +1,20 @@
+# 智能吧唧 Rev C 大屏工程样机
+
+Rev C 面向大圆屏窄边框。Lite 做图片、短视频、时钟和 IMU 动效。Pro 在这些功能上加触控、AI 角色和本机蓝牙耳机直连。Ultra 采用通过验收的 Pro，按单选外壳、角色和配件。
+
+| 开始工作 | 文件 |
+| --- | --- |
+| 备样品、比较报价 | [大圆屏拿样清单](procurement/display-sourcing.md) · [大屏采购工作簿](procurement/智能吧唧_RevC_采购BOM.xlsx) · [向供应商询样](procurement/rfq.md) |
+| 试装外壳 | [STEP、STL 与打印说明](mechanical/README.md) |
+| 给立信 Lite 屏接开发板 | [实际针脚和电压](electrical/interface.md) · [台架转接板 KiCad](electrical/lite-adapter/badge-lite-16p-lab.kicad_pcb) · [原理图](electrical/lite-adapter/badge-lite-16p-lab.kicad_sch) |
+| 验证显示和耳机 | [两套台架和验收记录](bench/README.md) |
+| 做手机端联调 | [扫码页](../../companion/web/README.md) · [iPhone 工程版](../../companion/ios/README.md) |
+| 复核交付状态 | [Rev C 本地验证记录](verification.md) |
+
+## 当前下板输入
+
+1. 已核对立信 Lite 16 针模块的针脚、外廓和背光数据。台架转接板完成 16 针直连布线，几何脚本检查最小异网间距 0.20 mm。实际触点面、KiCad 原生 DRC、铜层填充与实板点亮待确认；这是台架板源件。
+2. 当前 2.1 英寸 LCD 的排线侧外廓使原结构达不到整机 ≤3 mm。Pro／Ultra 先询 2.2 英寸 `TOH022XRT-01C`；按 Ø60.30 mm 新量规，同心名义边框 2.802 mm，盖板、尾排与偏心等实样验证。Lite 继续询非触控短下巴 LCD。底座对接保持六触点与防呆键位置，实物压程待测。
+3. Pro 先在 S3 + 32E 台架上验证 A2DP，再使用同一批耳机验证 S31 单模组。S31 DeskNob 板级资料用于参考，供货需询。两路按耳机、触控、Wi-Fi、画面 ≥30 fps 的同一标准打分。机器用内置麦克风收音，不走手机耳机路由。
+
+工程出口随实际样品冻结。量产共板、Gerber、装配钢网、可采购最终 BOM 和量产外壳将在屏、触控 FPC 和主控通过台架后定稿。首轮仅在 USB 限流台架验证，无实物测试结果。底座保留独立 5 V 和流光、受控触点充电及内部维护数据开关的架构。
