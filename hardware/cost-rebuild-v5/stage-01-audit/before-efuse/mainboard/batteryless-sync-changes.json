@@ -1,0 +1,25 @@
+{
+  "board": "badge",
+  "added_or_replaced": [
+    "R91"
+  ],
+  "initial_geometric_positions": [
+    {
+      "ref": "R91",
+      "x": 94.8,
+      "y": 113.25
+    }
+  ],
+  "changed_pad_nets": [
+    [
+      "R14",
+      "1",
+      "VSYS",
+      "CHG_IN"
+    ]
+  ],
+  "removed_copper": {},
+  "retained_copper_count": 1544,
+  "manufacturing_release": false,
+  "removed_refs": []
+}

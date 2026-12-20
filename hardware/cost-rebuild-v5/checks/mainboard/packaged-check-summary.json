@@ -1,0 +1,17 @@
+{
+  "ERC": 0,
+  "DRC_errors": 0,
+  "opens": 0,
+  "parity": 0,
+  "warnings": {
+    "missing_courtyard": 32
+  },
+  "open_pairs": [],
+  "netlist_refs": 116,
+  "sha256": {
+    "work.kicad_sch": "04c43a6d14550790cfab9814637ecc133dc37872a58148a59cc63e7b34931adb",
+    "work.kicad_pro": "3714b2b766b10f24e673c4debe6ef0a67d64fe11639fc825a9cd081d75a45c51",
+    "work.kicad_pcb": "3c4eeb3e63d487cd42d520e37ef1cc8b3b7699d73cab0a43bcf04135de4a486f"
+  },
+  "release": false
+}

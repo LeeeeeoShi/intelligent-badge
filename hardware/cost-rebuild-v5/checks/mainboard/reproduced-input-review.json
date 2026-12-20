@@ -1,0 +1,103 @@
+[
+  {
+    "board": "badge",
+    "netlist_checks": "pass",
+    "manufacturing_release": false,
+    "usb_data_pair": [
+      {
+        "orientation": "A",
+        "JP1": 0,
+        "JP2": 0,
+        "complete": false,
+        "vbus_independent": true
+      },
+      {
+        "orientation": "A",
+        "JP1": 0,
+        "JP2": 1,
+        "complete": false,
+        "vbus_independent": true
+      },
+      {
+        "orientation": "A",
+        "JP1": 1,
+        "JP2": 0,
+        "complete": false,
+        "vbus_independent": true
+      },
+      {
+        "orientation": "A",
+        "JP1": 1,
+        "JP2": 1,
+        "complete": true,
+        "vbus_independent": true
+      },
+      {
+        "orientation": "B",
+        "JP1": 0,
+        "JP2": 0,
+        "complete": false,
+        "vbus_independent": true
+      },
+      {
+        "orientation": "B",
+        "JP1": 0,
+        "JP2": 1,
+        "complete": false,
+        "vbus_independent": true
+      },
+      {
+        "orientation": "B",
+        "JP1": 1,
+        "JP2": 0,
+        "complete": false,
+        "vbus_independent": true
+      },
+      {
+        "orientation": "B",
+        "JP1": 1,
+        "JP2": 1,
+        "complete": true,
+        "vbus_independent": true
+      }
+    ],
+    "ovp_rising_V": [
+      5.609876,
+      5.880455,
+      6.115673
+    ],
+    "main_forced_PWM_V": [
+      3.103076,
+      3.169903,
+      3.237174
+    ],
+    "display_PWM_V": null,
+    "assumptions": "±60 K from 25 °C, top resistors and 41.2k ±0.1%, 25 ppm/K, other divider bottoms ±1% 100 ppm/K. Display FB leakage ±20 nA is a 25 °C model only. No PFM upper bound, ripple, start-up or transient guarantee.",
+    "SGM_at_exact_95k3_A": [
+      0.704,
+      0.943,
+      1.172
+    ],
+    "typical_soft_start_5V_ms": 0.33065999999999995,
+    "BQ_programmed_input_mA": [
+      297.92572017382736,
+      345.0226244343891,
+      393.07098130627537
+    ],
+    "USB_budget_before_upstream_mA": 106.92901869372463,
+    "unresolved": [
+      "EN1 low and EN2 biased high regardless of USB state. No configured current/descriptor or suspend gating. Do not claim batteryless host flashing.",
+      "D7 max 0.33V at 700mA/25C gives 4.42V at 4.75V before further losses in that stress case, below 4.5V U12 spec. Recalculate for actual source, current, contacts and temperature.",
+      "Check common ground reversal, USB-only, magnetic-only and simultaneous sources for backfeed including cable shields, hotplug, storage and reverse leakage.",
+      "OVP delay 8us typical is not a guaranteed maximum. Verify downstream surge, TVS energy, eFuse SOA and OCP resistor tolerance.",
+      "No measured flash, full-temp, charge, headset or LCD performance. Verify effective MLCC capacitance."
+    ],
+    "sources": [
+      "https://www.ti.com/lit/ds/symlink/bq24073.pdf",
+      "https://www.ti.com/lit/ds/symlink/tps61023.pdf",
+      "https://www.ti.com/lit/ds/symlink/tps63802.pdf",
+      "https://assets.nexperia.com/documents/data-sheet/PMEG3010ER.pdf",
+      "https://www.sg-micro.com/rect/assets/d28a2a5b-771d-4020-a239-2d468731ed3d/SGM2521_SGM2521A_SGM2522_SGM2522A.pdf"
+    ]
+  }
+]
