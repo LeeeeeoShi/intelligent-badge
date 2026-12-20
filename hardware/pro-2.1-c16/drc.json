@@ -1,0 +1,1217 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T12:34:33",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "Pro21_c16.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 11 [BACKLIGHT] of U30 on B.Cu",
+                    "pos": {
+                        "x": 100.413342,
+                        "y": 118.375706
+                    },
+                    "uuid": "14a5d0b0-4f81-4f1f-b401-115c9d78cd4e"
+                },
+                {
+                    "description": "Pad 1 [BACKLIGHT] of R33 on B.Cu",
+                    "pos": {
+                        "x": 76.495842,
+                        "y": 91.445706
+                    },
+                    "uuid": "8312182c-87a1-4f0b-ad60-48f514a8375b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ACT_N] on F.Cu, length 2.8000 mm",
+                    "pos": {
+                        "x": 105.250842,
+                        "y": 96.650706
+                    },
+                    "uuid": "f45e7592-df13-4de4-bb0c-38f88a23d155"
+                },
+                {
+                    "description": "Pad 11 [ACT_N] of U24 on F.Cu",
+                    "pos": {
+                        "x": 115.300842,
+                        "y": 104.250706
+                    },
+                    "uuid": "b0b9b957-8c06-4b79-8738-5e2990c89fe8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 10 [ACT_N] of U21 on B.Cu",
+                    "pos": {
+                        "x": 110.213342,
+                        "y": 117.050706
+                    },
+                    "uuid": "98ed1e8d-825d-4eeb-9110-beeb7c7c3b5a"
+                },
+                {
+                    "description": "Pad 11 [ACT_N] of U24 on F.Cu",
+                    "pos": {
+                        "x": 115.300842,
+                        "y": 104.250706
+                    },
+                    "uuid": "b0b9b957-8c06-4b79-8738-5e2990c89fe8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 13 [LCD_SCL_2V8] of U27 on B.Cu",
+                    "pos": {
+                        "x": 80.750842,
+                        "y": 104.150706
+                    },
+                    "uuid": "fba63138-cf7d-426f-89c2-0392c0bed5c0"
+                },
+                {
+                    "description": "Pad 8 [LCD_SCL_2V8] of J5 on F.Cu",
+                    "pos": {
+                        "x": 95.500842,
+                        "y": 117.550706
+                    },
+                    "uuid": "a3a5e870-6514-4c91-b93a-731e28d7cbab"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [DOCK_G] on F.Cu, length 0.9800 mm",
+                    "pos": {
+                        "x": 103.730842,
+                        "y": 121.400706
+                    },
+                    "uuid": "2c12304c-d629-4dee-8893-887dc0f8c4e2"
+                },
+                {
+                    "description": "Pad 1 [DOCK_G] of R72 on F.Cu",
+                    "pos": {
+                        "x": 98.845842,
+                        "y": 110.195706
+                    },
+                    "uuid": "89c254e1-dc87-403a-8297-6e01f67a23dc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [CE_CTRL] of R15 on F.Cu",
+                    "pos": {
+                        "x": 94.345842,
+                        "y": 115.395706
+                    },
+                    "uuid": "70d8d1e0-45d9-488e-b20b-0d8379641840"
+                },
+                {
+                    "description": "Pad 4 [CE_CTRL] of U4 on F.Cu",
+                    "pos": {
+                        "x": 106.000842,
+                        "y": 120.250706
+                    },
+                    "uuid": "d89092b3-57c4-4f59-9619-f6ddd0a05708"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [EN2] on F.Cu, length 0.7500 mm",
+                    "pos": {
+                        "x": 97.400842,
+                        "y": 110.200706
+                    },
+                    "uuid": "442f4eca-c323-4567-a221-4f8bc8b349cb"
+                },
+                {
+                    "description": "Pad 5 [EN2] of U4 on F.Cu",
+                    "pos": {
+                        "x": 106.750842,
+                        "y": 121.000706
+                    },
+                    "uuid": "fda9f4c3-feec-4a2c-9a12-4f905e503083"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [USB_HOLD] on B.Cu, length 2.1920 mm",
+                    "pos": {
+                        "x": 96.900842,
+                        "y": 110.100706
+                    },
+                    "uuid": "2786ec3b-2ef0-4bcd-b784-67866f579995"
+                },
+                {
+                    "description": "Pad 6 [USB_HOLD] of U4 on F.Cu",
+                    "pos": {
+                        "x": 107.250842,
+                        "y": 121.000706
+                    },
+                    "uuid": "a352ace3-6be6-4022-9b01-a23dd3e97ce7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [INPUT_OK_N] of U30 on B.Cu",
+                    "pos": {
+                        "x": 94.688342,
+                        "y": 118.375706
+                    },
+                    "uuid": "e706e491-5687-4258-adef-f5f6416a19f8"
+                },
+                {
+                    "description": "Pad 7 [INPUT_OK_N] of U4 on F.Cu",
+                    "pos": {
+                        "x": 107.750842,
+                        "y": 121.000706
+                    },
+                    "uuid": "3dbdf997-8540-4c8b-bab3-fa143badebe5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [INPUT_OK_N] of R19 on F.Cu",
+                    "pos": {
+                        "x": 103.045842,
+                        "y": 105.995706
+                    },
+                    "uuid": "bd7d0d25-f5b3-4efd-881f-595e39b0f2f5"
+                },
+                {
+                    "description": "Pad 6 [INPUT_OK_N] of U30 on B.Cu",
+                    "pos": {
+                        "x": 94.688342,
+                        "y": 118.375706
+                    },
+                    "uuid": "e706e491-5687-4258-adef-f5f6416a19f8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [EN] on F.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 105.750842,
+                        "y": 96.650706
+                    },
+                    "uuid": "5bdb79d6-0983-4b3c-a388-57c9e605b329"
+                },
+                {
+                    "description": "Pad 3 [EN] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 79.340842,
+                        "y": 104.530706
+                    },
+                    "uuid": "f1d951dc-3e9e-4dbc-84e9-2d6d06ecbf94"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [VBUS_SENSE] on F.Cu, length 0.7637 mm",
+                    "pos": {
+                        "x": 116.300842,
+                        "y": 104.850706
+                    },
+                    "uuid": "7dc89b76-2add-4d87-bccf-814854b758b3"
+                },
+                {
+                    "description": "Pad 9 [VBUS_SENSE] of U21 on B.Cu",
+                    "pos": {
+                        "x": 110.213342,
+                        "y": 116.550706
+                    },
+                    "uuid": "af21de77-4cec-4f0b-b9d6-1b349c698881"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [BTN_MAIN] of SW1 on F.Cu",
+                    "pos": {
+                        "x": 76.770842,
+                        "y": 106.350706
+                    },
+                    "uuid": "bc054ef1-645d-43d1-9dfa-9b811655648c"
+                },
+                {
+                    "description": "Pad 4 [BTN_MAIN] of U30 on B.Cu",
+                    "pos": {
+                        "x": 94.688342,
+                        "y": 119.675706
+                    },
+                    "uuid": "e48395af-e28a-4594-a8e6-2bcf962b2333"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [TEMP_HOT_OK] of U14 on F.Cu",
+                    "pos": {
+                        "x": 78.125842,
+                        "y": 112.888206
+                    },
+                    "uuid": "9a141bde-0cd2-44f6-925d-6946f803517c"
+                },
+                {
+                    "description": "Pad 1 [TEMP_HOT_OK] of R83 on F.Cu",
+                    "pos": {
+                        "x": 86.495842,
+                        "y": 113.745706
+                    },
+                    "uuid": "12260854-4050-4489-9a81-1944e9c6752d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [TEMP_HOT_OK] of Q3 on B.Cu",
+                    "pos": {
+                        "x": 81.220842,
+                        "y": 97.670706
+                    },
+                    "uuid": "228803d5-404b-4266-8e26-fd928c427eff"
+                },
+                {
+                    "description": "Pad 1 [TEMP_HOT_OK] of U14 on F.Cu",
+                    "pos": {
+                        "x": 78.125842,
+                        "y": 112.888206
+                    },
+                    "uuid": "9a141bde-0cd2-44f6-925d-6946f803517c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [TEMP_COLD_OK] of U14 on F.Cu",
+                    "pos": {
+                        "x": 78.775842,
+                        "y": 110.613206
+                    },
+                    "uuid": "1c5ea300-7839-4d15-85ed-ef7f7b503c15"
+                },
+                {
+                    "description": "Track [TEMP_COLD_OK] on F.Cu, length 0.7778 mm",
+                    "pos": {
+                        "x": 86.700842,
+                        "y": 110.450706
+                    },
+                    "uuid": "506c32ea-8f4c-42a8-b7b0-a9a49e35bd3d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [LCD_CS] on F.Cu, length 3.4500 mm",
+                    "pos": {
+                        "x": 87.700842,
+                        "y": 100.750706
+                    },
+                    "uuid": "aaf1d7fc-a84f-40e5-a6b6-bdd048b10ddf"
+                },
+                {
+                    "description": "Pad 3 [LCD_CS] of U27 on B.Cu",
+                    "pos": {
+                        "x": 81.250842,
+                        "y": 106.450706
+                    },
+                    "uuid": "6058a714-b57e-496a-b362-09000bd7055a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [MOTOR_EN] of R100 on F.Cu",
+                    "pos": {
+                        "x": 84.895842,
+                        "y": 102.245706
+                    },
+                    "uuid": "90b63f04-84db-428f-af14-4c093f93024b"
+                },
+                {
+                    "description": "Pad 7 [MOTOR_EN] of U30 on B.Cu",
+                    "pos": {
+                        "x": 94.688342,
+                        "y": 117.725706
+                    },
+                    "uuid": "bc8ff0fd-d5d2-4601-9874-282d44b9a319"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SDA] on B.Cu, length 0.6500 mm",
+                    "pos": {
+                        "x": 100.400842,
+                        "y": 120.975706
+                    },
+                    "uuid": "ddaf4a6a-a924-4475-96cc-7c83f563f7d4"
+                },
+                {
+                    "description": "Pad 11 [SDA] of U1 on B.Cu",
+                    "pos": {
+                        "x": 97.205842,
+                        "y": 96.800706
+                    },
+                    "uuid": "7b674553-92c6-4ece-a4ee-123dd0c688f7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [LCD_IO0] of U26 on F.Cu",
+                    "pos": {
+                        "x": 86.050842,
+                        "y": 117.900706
+                    },
+                    "uuid": "ff3222d2-4a47-49d7-a98c-26e8fcfe2a74"
+                },
+                {
+                    "description": "Pad 37 [LCD_IO0] of U1 on B.Cu",
+                    "pos": {
+                        "x": 108.635842,
+                        "y": 79.300706
+                    },
+                    "uuid": "b75fe79d-5ecc-482c-a0b2-d61882ca1351"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [LCD_IO1] of U26 on F.Cu",
+                    "pos": {
+                        "x": 86.050842,
+                        "y": 118.400706
+                    },
+                    "uuid": "50996903-d56a-4fc0-a519-144caa7c7d02"
+                },
+                {
+                    "description": "Pad 31 [LCD_IO1] of U1 on B.Cu",
+                    "pos": {
+                        "x": 101.015842,
+                        "y": 79.300706
+                    },
+                    "uuid": "bbb6e8f7-f209-48d2-bb48-8e8a8966d800"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [LCD_IO2] of U26 on F.Cu",
+                    "pos": {
+                        "x": 86.050842,
+                        "y": 118.900706
+                    },
+                    "uuid": "45949490-4fce-4e70-bfe8-4881bbffa72d"
+                },
+                {
+                    "description": "Pad 36 [LCD_IO2] of U1 on B.Cu",
+                    "pos": {
+                        "x": 107.365842,
+                        "y": 79.300706
+                    },
+                    "uuid": "cce17978-d855-4d13-8330-859ff5701d85"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [LCD_IO3] of U26 on F.Cu",
+                    "pos": {
+                        "x": 86.050842,
+                        "y": 119.400706
+                    },
+                    "uuid": "25a43764-769a-4dfd-8af8-0f1355702089"
+                },
+                {
+                    "description": "Pad 33 [LCD_IO3] of U1 on B.Cu",
+                    "pos": {
+                        "x": 103.555842,
+                        "y": 79.300706
+                    },
+                    "uuid": "ed213a12-1e50-4c0b-af93-662a6cf32704"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [EXP_INT] of R98 on F.Cu",
+                    "pos": {
+                        "x": 93.545842,
+                        "y": 110.295706
+                    },
+                    "uuid": "7e85d4be-df38-48c7-8330-7b09198f0c5d"
+                },
+                {
+                    "description": "Pad 13 [EXP_INT] of U30 on B.Cu",
+                    "pos": {
+                        "x": 100.413342,
+                        "y": 119.675706
+                    },
+                    "uuid": "7b1015c3-fa9d-4c10-9873-8a3ceea61649"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [IMU_INT] of U6 on B.Cu",
+                    "pos": {
+                        "x": 81.250842,
+                        "y": 88.410706
+                    },
+                    "uuid": "68a0fe24-d8a0-4a5b-aa12-cd6ffa18c7b3"
+                },
+                {
+                    "description": "Pad 5 [IMU_INT] of U1 on B.Cu",
+                    "pos": {
+                        "x": 104.825842,
+                        "y": 96.800706
+                    },
+                    "uuid": "3144e0ea-8a3c-49de-9ad8-07a0d497bf0d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [LCD_SCK] of U27 on B.Cu",
+                    "pos": {
+                        "x": 80.750842,
+                        "y": 106.450706
+                    },
+                    "uuid": "c8925c54-2d15-4b39-9669-f30e477418b6"
+                },
+                {
+                    "description": "Pad 30 [LCD_SCK] of U1 on B.Cu",
+                    "pos": {
+                        "x": 99.745842,
+                        "y": 79.300706
+                    },
+                    "uuid": "ca3c51c7-0254-475c-a3d4-0e68df52f613"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [DTR_PC] of U25 on B.Cu",
+                    "pos": {
+                        "x": 95.400842,
+                        "y": 74.950706
+                    },
+                    "uuid": "dfc36e79-77a6-4e82-b1c7-d6fe26709c35"
+                },
+                {
+                    "description": "Pad 12 [DTR_PC] of U21 on B.Cu",
+                    "pos": {
+                        "x": 110.213342,
+                        "y": 118.050706
+                    },
+                    "uuid": "2502d553-b6af-4898-9ca7-bd89e052ee4c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [RTS_PC] of U25 on B.Cu",
+                    "pos": {
+                        "x": 95.400842,
+                        "y": 75.450706
+                    },
+                    "uuid": "366094ff-e1e2-4943-8601-e8dca3f861f8"
+                },
+                {
+                    "description": "Pad 13 [RTS_PC] of U21 on B.Cu",
+                    "pos": {
+                        "x": 109.500842,
+                        "y": 118.763206
+                    },
+                    "uuid": "bc0ba146-c6fa-422c-a6fb-bda4479c0fa3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 77.650624,
+                        "y": 114.944493
+                    },
+                    "uuid": "dcbd7b3b-8c63-4bcb-bcf1-6726432fffd1"
+                },
+                {
+                    "description": "Pad [<no net>] of ENC1 on B.Cu",
+                    "pos": {
+                        "x": 77.850842,
+                        "y": 115.175706
+                    },
+                    "uuid": "bb7e1ad8-c3a8-4ddf-b989-5605bbf12794"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 77.079089,
+                        "y": 114.054881
+                    },
+                    "uuid": "b1267b24-fb12-4831-b6ac-f5c3ffb2e3bf"
+                },
+                {
+                    "description": "Pad A [KEY_MAIN] of ENC1 on B.Cu",
+                    "pos": {
+                        "x": 77.850842,
+                        "y": 113.550706
+                    },
+                    "uuid": "788fce97-d053-4fd0-ab4e-1d8d94744cd8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 80.050842,
+                        "y": 103.050706
+                    },
+                    "uuid": "02a7f00a-cfd0-4ada-82b6-b7ba2aca4e56"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 96.250842,
+                        "y": 119.400706
+                    },
+                    "uuid": "15070b8d-e2aa-47ec-8840-23d9a0875b58"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 105.650842,
+                        "y": 122.650706
+                    },
+                    "uuid": "1d0ee7f5-d1d7-4c99-9957-af3ee783a95e"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 107.500842,
+                        "y": 119.500706
+                    },
+                    "uuid": "201aa160-71f8-4643-8cfc-e604cb80d67b"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U29",
+                    "pos": {
+                        "x": 79.030842,
+                        "y": 89.600706
+                    },
+                    "uuid": "2e295581-20c2-4a2b-93fd-a844de34ee83"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 115.250842,
+                        "y": 100.150706
+                    },
+                    "uuid": "38337f66-0e12-478d-b2b0-859b45d2c7fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 76.050842,
+                        "y": 104.550706
+                    },
+                    "uuid": "3c031f47-0054-4200-9688-f484e678637c"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U28",
+                    "pos": {
+                        "x": 115.250842,
+                        "y": 110.100706
+                    },
+                    "uuid": "5b8523c0-0fc0-4796-b574-f18b5588d9dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 79.2,
+                        "y": 93.5
+                    },
+                    "uuid": "72f99931-2f9b-4728-927d-b5875465b21e"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 115.090842,
+                        "y": 115.990706
+                    },
+                    "uuid": "af09f156-9484-4cc7-93c1-ea290cda982b"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 112.6,
+                        "y": 121.0
+                    },
+                    "uuid": "af456630-58e9-42e4-8954-339135779ad7"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q101",
+                    "pos": {
+                        "x": 79.340842,
+                        "y": 105.530706
+                    },
+                    "uuid": "b06393ab-6556-45c1-876b-fe6dfcc9f6bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 76.750842,
+                        "y": 93.750706
+                    },
+                    "uuid": "d253564f-a44f-4d21-ab09-266a69bc7f83"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 76.950842,
+                        "y": 97.850706
+                    },
+                    "uuid": "d63e8270-1fdb-45d7-97f5-83c1a2371a50"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 83.250842,
+                        "y": 117.650706
+                    },
+                    "uuid": "dd0ad82d-044a-4596-948d-a5d04a431de7"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 84.650842,
+                        "y": 119.850706
+                    },
+                    "uuid": "f4c33cb5-e1aa-4177-bb46-f482cc6b131a"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 79.950842,
+                        "y": 96.150706
+                    },
+                    "uuid": "05870409-5d9f-421a-acff-c4e09999e6da"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q5",
+                    "pos": {
+                        "x": 83.150842,
+                        "y": 83.850706
+                    },
+                    "uuid": "0ff0eedb-75db-4eca-9a6f-79f285846b84"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 76.350842,
+                        "y": 100.150706
+                    },
+                    "uuid": "10019451-5da3-4bfa-883c-a1ef5e4b286f"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q7",
+                    "pos": {
+                        "x": 102.690842,
+                        "y": 112.690706
+                    },
+                    "uuid": "1af86c8c-ebae-403e-8eb4-1e50ec3ae50f"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 115.250842,
+                        "y": 113.550706
+                    },
+                    "uuid": "36cd5d7d-ff57-4850-a6ef-3a23f06dc896"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 82.000842,
+                        "y": 87.150706
+                    },
+                    "uuid": "37bdf51d-d5e1-4adb-a882-ac20936e4983"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U8",
+                    "pos": {
+                        "x": 79.050842,
+                        "y": 87.750706
+                    },
+                    "uuid": "4561785b-3d00-4946-9b19-a3f9c0bfabcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 108.450842,
+                        "y": 120.450706
+                    },
+                    "uuid": "4f0cf9ba-b563-42cd-bf3c-5bb3a0601e90"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 103.850842,
+                        "y": 76.600706
+                    },
+                    "uuid": "56bdb47c-2f7d-4cea-9a05-e4988804bf83"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 108.850842,
+                        "y": 109.850706
+                    },
+                    "uuid": "6626fc6d-46ce-4646-883a-a16c655612a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q4",
+                    "pos": {
+                        "x": 84.910842,
+                        "y": 97.310706
+                    },
+                    "uuid": "714f2167-1f30-443a-93e4-44de8eb09497"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 96.650842,
+                        "y": 115.150706
+                    },
+                    "uuid": "7631a9e2-97ce-43f9-97ec-fcfc779d8fdd"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q102",
+                    "pos": {
+                        "x": 76.550842,
+                        "y": 105.500706
+                    },
+                    "uuid": "967b69ea-4abb-4c66-8973-bfece661cd09"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q6",
+                    "pos": {
+                        "x": 83.150842,
+                        "y": 93.350706
+                    },
+                    "uuid": "9b2efb7b-23b1-433a-860a-10d3059ada1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q8",
+                    "pos": {
+                        "x": 80.650842,
+                        "y": 101.850706
+                    },
+                    "uuid": "a7837480-44a6-499c-b3b2-78c21841ec3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 76.150842,
+                        "y": 94.250706
+                    },
+                    "uuid": "b9e68004-25e0-4276-af00-63dbbc0651f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 82.170842,
+                        "y": 98.670706
+                    },
+                    "uuid": "bcaa5472-06cf-4555-bd8e-1aeaeb711c84"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 103.500842,
+                        "y": 120.650706
+                    },
+                    "uuid": "e52d4a90-cfe6-40da-99af-4de2df5fb0a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        }
+    ]
+}

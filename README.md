@@ -10,6 +10,7 @@
 | 文档 | 内容 |
 | --- | --- |
 | [Rev B审计报告](AUDIT_REPORT.md) | 2026-12-20复核：Rev B暂停贴片/装配，详见审计报告 |
+| [Pro 2.1 极简版 C16进度](PROGRESS.md) · [C16工程与审计](hardware/pro-2.1-c16/README.md) | 最新4层1.0mm候选：28未连接、ERC0、DRC ENC1板边2+缺courtyard34，不可投产 |
 | [Rev C 大屏工程样机](hardware/rev-c/README.md) | 采购 BOM、STEP／STL、KiCad 台架转接板、显示与耳机验证 |
 | [扫码网页](companion/web/README.md) · [iPhone 工程版](companion/ios/README.md) | 素材裁切、二维码与手机端联调 |
 | [产品路线与打样计划](docs/mvp.md) | Lite、Pro、Ultra 的功能边界、开发顺序和验收 |
