@@ -1,0 +1,64 @@
+﻿类型,MPN,立创编号,封装,网表值,位号,单台,5台,20台,核查事项,料号入口未核价
+主板,CL10B105KA8NNNC,C29936,BoardParts:C0603,1u / 1u 10V,"C1,C4,C5,C15,C16,C54,C62,C65,C104",9,45,180,供货与价格待核 / 未核实时价,https://item.szlcsc.com/30690.html
+主板,CL21B106KOQNNNE,C95841,BoardParts:C0805,10u,"C2,C6,C7,C8,C10,C105",6,30,120,供货与价格待核,https://item.szlcsc.com/97045.html
+主板,CC0603KRX7R9BB104,C14663,BoardParts:C0603,100n / 100n 50V,"C3,C13,C14,C17,C50,C51,C52,C55,C57,C58,C59,C60,C61,C63,C101,C102,C103,C106,C107,C108",20,100,400,100nF 50V X7R 0603 ±10% 统一 / 供货与价格待核,https://item.szlcsc.com/15331.html
+主板,CL31A476MPHNNNE,C96123,BoardParts:C1206,CL31A476MPHNNNE,"C11,C12",2,10,40,供货与价格待核,https://item.szlcsc.com/97327.html
+主板,CL10C331JB8NNNC,C1664,BoardParts:C0603,330p 50V 5%,C56,1,5,20,供货与价格待核,https://item.szlcsc.com/2016.html
+主板,CL10A106KP8NNNC,C19702,BoardParts:C0603,10u 10V,C64,1,5,20,供货与价格待核,https://item.szlcsc.com/20411.html
+主板,SMF12CA,C1851360,BoardParts:LF_SMF_CA,SMF12CA,"D1,D2",2,10,40,未核实时价,https://item.szlcsc.com/1942173.html
+主板,B5819WS,C64886,BoardParts:SOD323_B5819,B5819WS,D4,1,5,20,换同规格小包装，验证马达续流和温升,https://item.szlcsc.com/65956.html
+主板,BZT52C6V2S,C2932767,BoardParts:GA_BZT52S,BZT52C6V2S,D6,1,5,20,同规格稳压管换厂，须验证热插拔波形,https://item.szlcsc.com/3278324.html
+主板,EC05E1220202,C202421,BoardParts:EC05E1220202_X535_SLOT_TRIAL,EC05E1220202,ENC1,1,5,20,封装错误，暂停采购,https://item.szlcsc.com/203601.html
+主板,0467.750NRHF,C206991,BoardParts:FUSE0603,0467.750NRHF,"F1,F2",2,10,40,供货与价格待核,https://item.szlcsc.com/208110.html
+主板,HC-TYPE-C-16P-012B,C55014000,BoardParts:HC_TYPE_C_16P_012B,HC-TYPE-C-16P-012B,J1,1,5,20,供货与价格待核,https://item.szlcsc.com/58598740.html
+主板,PG1.5-5.0-4P-2.54PH-4.0H,,BoardParts:MAG4P_F,PG1.5-5.0-4P-2.54PH-4.0H,J2,1,5,20,磁吸连接器图纸、针序、供货待核,
+主板,BM03B-SRSS-TB(LF)(SN),C160389,BoardParts:SH3,BM03B-SRSS-TB(LF)(SN),J3,1,5,20,未核实时价,https://item.szlcsc.com/171769.html
+主板,FH12-18S-0.5SH(55),C506792,BoardParts:FPC18,FH12-18S-0.5SH,J5,1,5,20,供货与价格待核,https://item.szlcsc.com/519948.html
+主板,BM02B-ACHSS-GAN-ETF(LF)(SN),C5118738,BoardParts:ACH2,BM02B-ACHSS-GAN-ETF(LF)(SN),"J6,J7",2,10,40,未核实时价,https://item.szlcsc.com/5697044.html
+主板,PTHS252010-R47M,C49333067,BoardParts:PTHS252010,PTHS252010-R47M,L1,1,5,20,供货与价格待核,https://item.szlcsc.com/51817473.html
+图外件,NTAG215 FPC tag,,,NTAG215 FPC NFC tag 13.56MHz 504B (with antenna),NFC1,1,5,20,标签含天线，供应商、尺寸与磁环共存待核,
+主板,PMF250XNE-VB,C52209291,BoardParts:SOT323_PMF,PMF250XNE-VB,"Q1,Q8",2,10,40,20V SOT323，Q1 须验证背光环路，Q8 须测启动、堵转和反压,https://item.szlcsc.com/55054516.html
+主板,AO3401A,C15127,BoardParts:SOT23,AO3401A,"Q2,Q5",2,10,40,供货与价格待核,https://item.szlcsc.com/15801.html
+主板,DMN26D0UT-7,C211407,BoardParts:SOT523_DMN,DMN26D0UT-7,"Q3,Q4",2,10,40,未核实时价,https://item.szlcsc.com/212341.html
+主板,AO3400A,C20917,BoardParts:SOT23,AO3400A,"Q6,Q7",2,10,40,供货与价格待核,https://item.szlcsc.com/21629.html
+主板,MMBT3904T-7-F,C239187,BoardParts:SOT523_NPN,MMBT3904T-7-F,"Q101,Q102",2,10,40,未核实时价,https://item.szlcsc.com/238259.html
+主板,0603WAF1002T5E,C25804,BoardParts:R0603,10k / 10k 1%,"R1,R2,R14,R19,R20,R27,R28,R31,R32,R75,R78,R79,R80,R85,R91,R97,R98,R101,R102,R104",20,100,400,供货与价格待核,https://item.szlcsc.com/26547.html
+主板,RC0603FR-075K1L,C105580,BoardParts:R0603,5K1,"R10,R11",2,10,40,供货与价格待核,https://item.szlcsc.com/106795.html
+主板,0603WAF4701T5E,C23162,BoardParts:R0603,4.7k 1% / 4K7,"R15,R25,R26",3,15,60,4.7k 0603 1% 100mW 统一 / 供货与价格待核,https://item.szlcsc.com/23889.html
+主板,0603WAF3001T5E,C4211,BoardParts:R0603,3.00k 1%,"R16,R35,R109",3,15,60,供货与价格待核 / 复位下拉加强，防止弱上拉导致马达或背光误启动，首板验证,https://item.szlcsc.com/4618.html
+主板,0603WAF4421T5E,C23043,BoardParts:R0603,4.42k 1%,R17,1,5,20,供货与价格待核,https://item.szlcsc.com/23770.html
+主板,0603WAF6812T5E,C25976,BoardParts:R0603,68.1k 1%,"R18,R96",2,10,40,供货与价格待核,https://item.szlcsc.com/26719.html
+主板,RT0603BRD07220KL,C861231,BoardParts:R0603,220k 0.1%,"R23,R95",2,10,40,供货与价格待核,https://item.szlcsc.com/921569.html
+主板,RT0603BRD0741K2L,C705776,BoardParts:R0603,41K2,R24,1,5,20,供货与价格待核,https://item.szlcsc.com/742296.html
+主板,0603WAF1003T5E,C25803,BoardParts:R0603,100k,"R33,R36,R72,R82,R83,R84,R86,R88,R90,R93,R94,R99",12,60,240,供货与价格待核 / 纠正采购字段，原网表 100k 不变,https://item.szlcsc.com/26546.html
+主板,0603WAF3901T5E,C23018,BoardParts:R0603,3.9k 1%,R34,1,5,20,未核实时价,https://item.szlcsc.com/23745.html
+主板,RC0603FR-07100RL,C105588,BoardParts:R0603,100R,"R37,R100",2,10,40,供货与价格待核 / 纠正采购字段，原网表 100Ω 不变,https://item.szlcsc.com/106804.html
+主板,RC0603FR-071R8L,C245933,BoardParts:R0603,1R8,R38,1,5,20,供货与价格待核,https://item.szlcsc.com/243434.html
+主板,0603WAF9532T5E,C23267,BoardParts:R0603,95.3k 1%,R70,1,5,20,供货与价格待核,https://item.szlcsc.com/23994.html
+主板,0603WAF2202T5E,C31850,BoardParts:R0603,22k 1%,R76,1,5,20,供货与价格待核,https://item.szlcsc.com/32812.html
+主板,0603WAF3902T5E,C23153,BoardParts:R0603,39k 1%,R77,1,5,20,供货与价格待核,https://item.szlcsc.com/23880.html
+主板,0603WAF8202T5E,C23254,BoardParts:R0603,82k 1%,R87,1,5,20,供货与价格待核,https://item.szlcsc.com/23981.html
+主板,0603WAF8201T5E,C25981,BoardParts:R0603,8.2k 1%,R103,1,5,20,供货与价格待核,https://item.szlcsc.com/26724.html
+主板,RT0603BRD0733KL,C705768,BoardParts:R0603,33k 0.1%,R105,1,5,20,供货与价格待核,https://item.szlcsc.com/742288.html
+主板,RT0603BRD078K2L,C861589,BoardParts:R0603,8.2k 0.1%,R106,1,5,20,供货与价格待核,https://item.szlcsc.com/921927.html
+主板,0603WAF3302T5E,C4216,BoardParts:R0603,33k 1%,R107,1,5,20,供货与价格待核,https://item.szlcsc.com/4623.html
+主板,0603WAF4702T5E,C25819,BoardParts:R0603,47k 1%,R108,1,5,20,供货与价格待核,https://item.szlcsc.com/26562.html
+主板,DM3AT-SF-PEJM5,C114218,BoardParts:MICROSD,microSD push-push socket DM3AT-SF-PEJM5,SD1,1,5,20,供货与价格待核,https://item.szlcsc.com/115458.html
+主板,EVQP7J01P,C2828254,BoardParts:EVQ,EVQP7J01P,SW1,1,5,20,供货与价格待核,https://item.szlcsc.com/2975899.html
+主板,ESP32-WROVER-E-N16R8,C529589,BoardParts:WROVER_E,ESP32-WROVER-E-N16R8,U1,1,5,20,供货与价格待核,https://item.szlcsc.com/549855.html
+主板,USBLC6-2SC6,C7519,BoardParts:SOT23-6,USBLC6-2SC6,U2,1,5,20,供货与价格待核,https://item.szlcsc.com/7996.html
+主板,MX5050S3028A2,C51892073,BoardParts:SOIC8_39,MX5050S3028A2,U3,1,5,20,供货与价格待核,https://item.szlcsc.com/54570895.html
+主板,BQ24073RGTR,C15220,BoardParts:BQ24073,BQ24073RGTR,U4,1,5,20,供货与价格待核,https://item.szlcsc.com/15894.html
+主板,TPS63802DLAR,C2845237,BoardParts:TPS63802,TPS63802DLAR,U5,1,5,20,供货与价格待核,https://item.szlcsc.com/3038903.html
+主板,QMI8658A,C3021082,BoardParts:IMU,QMI8658A,U6,1,5,20,同脚六轴，实测轴向和中断,https://item.szlcsc.com/3544058.html
+主板,TLV75528PDRVR,C2865214,BoardParts:TI_DRV0006A_TLV755,TLV75528PDRVR,U7,1,5,20,未核实时价,https://item.szlcsc.com/3069891.html
+主板,TLV9001IDBVR,C398363,BoardParts:SOT23-5,TLV9001IDBVR,U8,1,5,20,供货与价格待核,https://item.szlcsc.com/380593.html
+主板,SGM2521AYS8G/TR,C5153387,BoardParts:SGM2521A_SOIC8,SGM2521AYS8G/TR,U12,1,5,20,供货与价格待核,https://item.szlcsc.com/5780115.html
+主板,TLV7012DDFR,C2871502,BoardParts:TSOT23_8,TLV7012DDFR,U14,1,5,20,同脚推挽，验证温控和上电响应,https://item.szlcsc.com/3076179.html
+主板,CH343P,C2846043,BoardParts:QFN16_CH343P_3x3_P0.5_EP1.7_review,CH343P,U21,1,5,20,供货与价格待核,https://item.szlcsc.com/3039795.html
+主板,TPS7A2433DBVR,C2866134,BoardParts:SOT-23-5,TPS7A2433DBVR,U23,1,5,20,供货与价格待核,https://item.szlcsc.com/3070811.html
+主板,LM339LVDYYR,C19269772,BoardParts:TI_DYY0014A,LM339LVDYYR,U24,1,5,20,未核实时价,https://item.szlcsc.com/20536062.html
+主板,SN74AXC4T774BQBR,C2862903,BoardParts:TI_BQB0016A,SN74AXC4T774BQBR,"U25,U26,U27",3,15,60,未核实时价,https://item.szlcsc.com/3067580.html
+主板,MAX98357AETE+T,C910544,BoardParts:AMP,MAX98357AETE+T,U28,1,5,20,供货与价格待核,https://item.szlcsc.com/978950.html
+主板,SPH0655LM4H-1-8,C22376158,BoardParts:MIC,SPH0655LM4H-1-8,U29,1,5,20,供货与价格待核,https://item.szlcsc.com/23892901.html
+主板,"PCA9554APW,118",C86803,BoardParts:TSSOP-16_4.4x5mm_P0.65mm,"PCA9554APW,118",U30,1,5,20,TSSOP16 地址0x38，I2C不超过400kHz，复位重初始化,https://item.szlcsc.com/87980.html
