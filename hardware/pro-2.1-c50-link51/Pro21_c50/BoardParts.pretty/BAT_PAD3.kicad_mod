@@ -1,0 +1,129 @@
+(footprint "BAT_PAD3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "3-pad direct-solder battery pads: 1=BAT,2=GND,3=NTC. Large rectangular SMD pads 2.4x3.0mm at 4.0mm pitch, for battery wires. Parallel to J3 GH1.25 3P connector.")
+	(tags "battery solder pad BAT GND NTC")
+	(property "Reference" "REF**"
+		(at 0 -3.8 0)
+		(layer "F.SilkS")
+		(uuid "0207cc0c-0960-46bc-ac6a-db6ea9174d46")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "BAT_PAD3"
+		(at 0 3.8 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8421ae69-4714-4810-9d9f-e03e7e372179")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2fc3fc1-9d43-4252-b18b-6503071ac440")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a30a3e6-69db-4b53-8e04-25662b7331d2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -5.95 -2.35)
+		(end 5.95 2.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a9b3e265-be78-48fc-a733-d975d84ea906")
+	)
+	(fp_rect
+		(start -5.7 -2.1)
+		(end 5.7 2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "68e49ffe-b4a7-422f-9747-20c524e57a41")
+	)
+	(fp_text user "BAT"
+		(at -5.96 0 90)
+		(layer "F.SilkS")
+		(uuid "cb969ec4-b221-480f-bfcc-b8654f4cc32b")
+		(effects
+			(font
+				(size 0.82 0.74)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "GND"
+		(at -2 0 90)
+		(layer "F.SilkS")
+		(uuid "2ec5f998-1e82-4749-a563-baab32775d06")
+		(effects
+			(font
+				(size 0.82 0.74)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "NTC"
+		(at 2 0 90)
+		(layer "F.SilkS")
+		(uuid "053421bc-827f-4bf8-9970-98397b259771")
+		(effects
+			(font
+				(size 0.82 0.74)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4 0)
+		(size 2.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ba60ca00-4768-4393-95e4-0070e9d9908b")
+	)
+	(pad "2" smd rect
+		(at 0 0)
+		(size 2.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8c192542-b2dc-4362-82f9-6a20a5fb2e15")
+	)
+	(pad "3" smd rect
+		(at 4 0)
+		(size 2.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1af7a2bc-8759-44ad-9230-6aa365ee6e9c")
+	)
+	(embedded_fonts no)
+)
