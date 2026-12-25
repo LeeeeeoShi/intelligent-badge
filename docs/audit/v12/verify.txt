@@ -1,0 +1,4 @@
+Pro21_c50 571 nodes, ERC/DRC/open/parity = 0/0/0/0
+Link51 57 nodes, ERC/DRC/open/parity = 0/0/0/0
+PASS: board/library paste 20 same; provisional, not validated
+J2/J5 pads and nets OK. FPC projection overlaps [('J2', '4'), ('J2', '5'), ('J2', '6')] nominal tail above PCB 0.5 mm before solder. Mechanical review required.

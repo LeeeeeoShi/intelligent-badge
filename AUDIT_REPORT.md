@@ -1,5 +1,7 @@
 # 智能吧唧｜Rev B 主板、磁吸底座与软件审计
 
+> 本报告只覆盖 2026-12-20 的 Rev B。当前 Pro 2.1 V12 六针版请查阅[审计证据与复验步骤](docs/audit/v12/README.md)及[最新进度](PROGRESS.md)。
+
 **结论：暂停按当前包制钢网、贴片和装配。** 主板 U1 裸露焊盘的 9 个钢网窗口有 5 个完全错开，Pro、Lite 都受影响。按设计标高装配，底座下壳同时侵入裸 PCB 和上座。即使先做裸板，也应先决定孔位、螺柱和盘中孔工艺，避免返板。
 
 - 基线：2026-12-20，`main` [77612e4](https://github.com/LeeeeeoShi/intelligent-badge/tree/77612e4702a0cc3c13cc74fb71ea81fbf9f1a568)。范围：[Rev B 源工程](hardware/rev-b/)、[交付 ZIP](hardware/intelligent-badge-rev-b-delivery.zip)、装配/结构、底座固件和 [软件规划](docs/software.md)。其他分支在附录单列。
