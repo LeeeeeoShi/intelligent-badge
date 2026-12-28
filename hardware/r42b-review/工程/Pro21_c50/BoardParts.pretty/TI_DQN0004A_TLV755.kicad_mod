@@ -1,0 +1,6 @@
+(footprint "TI_DQN0004A_TLV755"(version 20240108)(generator "pcbnew")(layer "F.Cu")(descr "TI SBVS320D DQN0004A board layout, p42")(attr smd)(fp_rect(start -.5 -.5)(end .5 .5)(stroke(width .09)(type solid))(fill none)(layer "F.Fab"))(fp_rect(start -.86 -.76)(end .86 .76)(stroke(width .05)(type solid))(fill none)(layer "F.CrtYd"))(fp_circle(center -.52 -.58)(end -.44 -.58)(stroke(width .06)(type solid))(fill yes)(layer "F.Fab"))(pad "1" smd roundrect(at -0.43 -0.325)(size .36 .21)(roundrect_rratio 0)(chamfer_ratio .85714285)(chamfer bottom_right)(layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd roundrect(at -0.43 0.325)(size .36 .21)(roundrect_rratio 0)(chamfer_ratio .85714285)(chamfer top_right)(layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "3" smd roundrect(at 0.43 0.325)(size .36 .21)(roundrect_rratio 0)(chamfer_ratio .85714285)(chamfer top_left)(layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "4" smd roundrect(at 0.43 -0.325)(size .36 .21)(roundrect_rratio 0)(chamfer_ratio .85714285)(chamfer bottom_left)(layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "5" smd rect(at 0 0 45)(size .48 .48)(layers "F.Cu" "F.Mask" "F.Paste"))
+)

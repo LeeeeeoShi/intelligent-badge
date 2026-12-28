@@ -1,0 +1,14 @@
+Pro21_c50 7fb5999a4307 166 198 640
+BOM 167 pad mismatches 0 [] not matched 0 []
+dots 31 []
+apertures 641 holes 422 nearest ['PTH', 'U29.3', 79.030842, 90.535706, 0.85, 79.031, 90.536, 0.07470602497869017, 'U29', 'F']
+missing paste set() extra set()
+J5 Counter({(0.06, 0.35, 0.5455, 0.0826): 18, (0.075, 2.0246, 0.5769, 0.0874): 1, (0.075, 1.251, 0.5769, 0.0874): 1}) minAR (0.545454545454525, 'J5')
+TP 25 15
+Link51 313087a1e875 13 18 57
+BOM 13 pad mismatches 0 [] not matched 0 []
+dots 6 []
+apertures 46 holes 34 nearest ['VIA', 'd6e9c796-b041-4d04-83d4-30c057cb0f0b', 86.5, 81.175, 0.3, 86.5, 81.175, 0.17999999999999824, 'C1', 'F']
+missing paste set() extra set()
+J5 Counter() minAR (2.1176470588235516, 'C1')
+TP 3 0
