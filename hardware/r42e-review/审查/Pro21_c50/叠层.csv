@@ -1,0 +1,16 @@
+﻿名称,厚度mm
+F.Cu,0.035
+dielectric 1,0.102
+In1.Cu,0.0152
+dielectric 2,0.11
+In2.Cu,0.0152
+dielectric 3,0.102
+In3.Cu,0.0152
+dielectric 4,0.2108
+In4.Cu,0.0152
+dielectric 5,0.102
+In5.Cu,0.0152
+dielectric 6,0.11
+In6.Cu,0.0152
+dielectric 7,0.102
+B.Cu,0.035

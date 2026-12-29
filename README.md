@@ -1,13 +1,8 @@
-# 智能吧唧 Pro 2.1 · R42D 右手六针一体板
+# 智能吧唧 Pro 2.1 · R42E 硬件试排
 
-**2026-12-29 · D03 回流复核未通过，M03 暂停放行。** 主板 `ec69d0e6`，Link51 `313087a1`。禁止按本包投板、开钢网、采购或烧录。
+**2026-12-29 · HOLD，未放行。** [工程与复跑方法](hardware/r42e-review/README.md) · [复验和问题](hardware/r42e-review/复验记录.md) · [后续计划](hardware/r42e-review/下一步.csv) · [四层 D 版](hardware/r42d-review/README.md)
 
-[最新工程与复跑](hardware/r42d-review/README.md) · [复验记录](hardware/r42d-review/复验记录.md) · [回流差异](hardware/r42d-review/审查/D回流差异.csv) · [剩余问题与计划](hardware/r42d-review/下一步.csv) · [坐标核料包](hardware/r42d-review/坐标采购_REVIEW_ONLY.zip) · [上版存档](hardware/r42c-review/README.md)
-
-- SD1 改为 [Amphenol GTFH08131YHR 标准翻盖座](https://www.amphenol-cs.com/product/gtfh08131yhr.html)，移除定制加高件。仅改动 198 个封装中的 SD1，局部重布 23 个网络。右手连续拨轮、长键及六针位置不变。
-- 增加独立换卡检修盖，按低频维护换胶。整机模型厚度从 24.21 降到 **21.71 mm**。需实测取放、薄壁和密封。不得沿用 C 版封装、坐标或物料表。
-- 两板 ERC、三态 DRC、未连接和图板差异均为零。历史 58 路供电复算通过。D03 与上版同键比较有 162 组回流投影指标变差，另有 27 组层组合变化。复跑完成后返回 2，保留阻塞。
-- **先处理 SD_MOSI、SD_CS、SD_DAT2 和 C65 去耦回路。** 再用实叠层复核。J2 焊脚与屏尾极限余量 0.055 mm，电芯与折返余量 0.345 mm。板厂回参、供方图和 P01–P05 实测未齐。28 个测点中 15 个必须在托盘和电池装入前测量。
+主板 54140edc，Link51 313087a1。改为八层试排，器件位置仍沿用 D。两板数字一致性通过。原 162 组回流退化剩 BRIDGE_RTS 三组。下一步重排 R101/R102 和 SD1 去耦，核 27 路供电增量与板厂叠层。模型厚 18.76 mm，依赖尚未确版的 4.18 mm 电池包。禁止投板、付款、采购或烧录。
 
 ---
 
