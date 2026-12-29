@@ -1,0 +1,71 @@
+(footprint "MICROSD"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Amphenol GTFH08131YHR hinge microSD")
+(property "Reference" "REF**"
+		(at -0.075 -9.525 0)
+		(layer "F.SilkS")
+		(uuid "56ed3658-0efc-49a3-9c7b-35b775a1bda6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "microSD hinge GTFH08131YHR"
+		(at -0.075 9.575 0)
+		(layer "F.Fab")
+		(uuid "be25eb87-0c39-45fa-a6fa-b2efbf8e4f5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.amphenol-cs.com/product/gtfh08131yhr.html"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34f33102-d91f-4613-9c8c-37a1c30f0243")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a6a580bf-8426-43a2-bc67-0d0bd5b67484")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect (start -6.8 -7.9)(end 6.8 7.1)(stroke (width 0.05)(type solid))(fill no)(layer "F.Fab")(uuid "fb407023-3f1a-5b6c-9c57-e28a91455f5b"))
+(fp_rect (start -7.85 -8.15)(end 7.85 7.35)(stroke (width 0.05)(type solid))(fill no)(layer "F.CrtYd")(uuid "d2a9188c-3622-5a60-a4c8-e65292ff4d93"))
+(pad "1" smd rect(at 3.200000 1.550000)(size 0.8 1.5)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "2c9c304f-7b5c-5e93-a800-07306b503a17"))
+(pad "2" smd rect(at 2.100000 1.550000)(size 0.8 1.5)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "a62e4ea1-ff89-573f-ae69-27b37e5252e0"))
+(pad "3" smd rect(at 1.000000 1.550000)(size 0.8 1.5)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "119bf1e7-32a6-5b60-8650-d76b381f998b"))
+(pad "4" smd rect(at -0.100000 1.550000)(size 0.8 1.5)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "6c03890d-47a3-5c61-8398-fc32b434418e"))
+(pad "5" smd rect(at -1.200000 1.550000)(size 0.8 1.5)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "830d1405-bf95-57e5-bd93-33d880c08943"))
+(pad "6" smd rect(at -2.300000 1.550000)(size 0.8 1.5)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "7e47d819-b720-5ffb-ac79-5d1f2340a908"))
+(pad "7" smd rect(at -3.400000 1.550000)(size 0.8 1.5)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "8d6b9a86-4826-5a9a-8218-6b818a2543b5"))
+(pad "8" smd rect(at -4.500000 1.550000)(size 0.8 1.5)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "1cac10aa-deb3-5b67-ae4a-eb8f9bc780fe"))
+(pad "SH" smd rect(at -6.875000 -4.150000)(size 1.45 2)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "76d17bbb-ed8c-5cb2-a851-49774b45c86b"))
+(pad "SH" smd rect(at -6.875000 4.150000)(size 1.45 2)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "1433b337-c98e-590a-9e5e-93f67613e6f6"))
+(pad "SH" smd rect(at 6.875000 -4.150000)(size 1.45 2)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "793c2a6e-a828-5914-bff5-61bc3e2e154a"))
+(pad "SH" smd rect(at 6.875000 4.150000)(size 1.45 2)(layers "F.Cu" "F.Mask" "F.Paste")(uuid "3b81a99b-7b3c-57fc-b663-d6f0ea09b136"))
+(model "${KIPRJMOD}/BoardParts.3dshapes/SD1_GTFH08131YHR_BOUND.step"(offset(xyz 0 0 0))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))
