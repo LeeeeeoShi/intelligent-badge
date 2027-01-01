@@ -1,3 +1,23 @@
+# 智能吧唧 Pro 2.1 · R5 AI11 双板审图
+
+**主板 AI11 + Link51　·　HOLD，存在阻塞，须整改。** 当前只供审图，未授权投产、上电或烧录。
+
+[下载嘉立创专业版原生工程和检查包](hardware/r5-ai11-review/R5-AI11-review-HOLD.zip) · [49 页审图 PDF](hardware/r5-ai11-review/R5-AI11-review.pdf) · [文件校验值](hardware/r5-ai11-review/SHA256SUMS)
+
+- **先看改动**　[AI09 → AI11 逐项说明与孔位叠图](hardware/r5-ai11-review/CHANGES.md) · [电源计算与反例](hardware/r5-ai11-review/06_供电与功耗/AI11_供电复核.md)
+- **复验工程**　[接手步骤及图页索引](hardware/r5-ai11-review/HANDOVER.md) · [检查方法、文件名及预期结果](hardware/r5-ai11-review/CHECKS.md)
+- **给出审图意见**　[电源、装配和工艺风险](hardware/r5-ai11-review/RISKS.md) · [30 项验收要求](hardware/r5-ai11-review/ACCEPTANCE.md) · [反馈表](hardware/r5-ai11-review/review.csv)
+
+R116 改为 33 kΩ，C56 改为 8.2 nF，底座电源局部加宽，U5 和 C222 地孔移离焊接开窗。主板两处地铜重建后保存，关闭并在本机和外盘分别重开，严格 ERC、DRC、飞线均为 0。Link51 沿用只读基线。仍需核实主机许可、热插拔和反灌、六针错位、屏尾与壳体配合。实物验证 0/33。
+
+[进入 AI11 完整审图目录](hardware/r5-ai11-review/)
+
+---
+
+## 历史版本
+
+以下保留 AI09 和更早的记录，版本、料号和复核状态仅对应各自的工程。
+
 # 智能吧唧 Pro 2.1 · R5 双板工程审图版
 
 **2027-01-01 · AI09 主板 + Link51 · HOLD，禁止投产与上电。** [审图重点与双面预览](hardware/r5-ai09-review/) · [嘉立创专业版原生工程与检查证据](hardware/r5-ai09-review/R5-AI09-review-HOLD.zip) · [49 页审图 PDF](hardware/r5-ai09-review/R5-AI09-review.pdf) · [反馈表](hardware/r5-ai09-review/review.csv)
