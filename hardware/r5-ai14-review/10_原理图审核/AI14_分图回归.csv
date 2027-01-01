@@ -1,0 +1,19 @@
+﻿页,分图归档内名称,SHA256,变动区域px,新版页眉,复核内容
+1,P01.pdf,a5bb65beff070c72b915d368836b6406b5dda1138805f4a95dde1daeb21bcc14,"(237, 49, 240, 54)",PRO 2.1   /   R5     •     12A   USB / DOCK   •   input protection     |     revAI14     ENGINEERING DRAFT   /   HOLD,页眉
+2,P02.pdf,d72a28b66927b992c09de68b3c4183d785baeae40c947aa7937965d80bec7305,"(200, 49, 204, 54)",PRO 2.1   /   R5     •     12B   Power OR / eFuse     |     revAI14     ENGINEERING DRAFT   /   HOLD,页眉
+3,P03.pdf,f28b70428b1a642fc95223daaa4fdd41cf594e60cfc1d03a8e8900047962c6a1,"(224, 49, 227, 54)",PRO 2.1   /   R5     •     13A   Cell charging / battery gauge     |     revAI14     ENGINEERING DRAFT   /   HOLD,页眉
+4,P04.pdf,199fbb28f9493955580559f2b39805b1a186ad531fe3c0f4c8527e612fa57676,"(223, 49, 674, 425)",PRO 2.1   /   R5     •     13B   Charge inhibit / NTC window     |     revAI14     ENGINEERING DRAFT   /   HOLD,R15 47k，R85 120k
+5,P05.pdf,afdf67a320e48bff6ddf06f3bbd2fe9ca5ca6ebbfb9efce0743be14069280979,"(229, 49, 704, 375)",PRO 2.1   /   R5     •     14   Buck-boost / LCD IO / bridge rail     |     revAI14     ENGINEERING DRAFT   /   HOLD,C105 1µF
+6,P06.pdf,dee40e0b2fb7fbeed37e46263603ba1bb964fcdb7a365293fa8c4cfebca82d5b,"(244, 49, 247, 54)",PRO 2.1   /   R5     •     15   ESP32-WROVER-E   /   boot and radio     |     revAI14     ENGINEERING DRAFT   /   HOLD,页眉
+7,P07.pdf,678c13cbd136e0ec078e4e6a1bb45659c7c8ca1dd0047d4f0aea8f33b8923430,"(221, 49, 224, 54)",PRO 2.1   /   R5     •     16A   Type-C data / serial service     |     revAI14     ENGINEERING DRAFT   /   HOLD,页眉
+8,P08.pdf,0aa8e3d6577b74cc3aae2de6d9155b715b92db77db5b35920b062fc049a1efd8,"(132, 49, 238, 209)",PRO 2.1   /   R5     •     16B   Level translation / automatic reset     |     revAI14     ENGINEERING DRAFT   /   HOLD,R87 56.2k，R88 45.3k
+9,P09.pdf,2e39c78d0a4d185a0748404dfb48d774bbaf88c2c3dc0cfe0af7660d34386a6c,"(229, 49, 232, 54)",PRO 2.1   /   R5     •     17A   LCD QSPI / unidirectional write     |     revAI14     ENGINEERING DRAFT   /   HOLD,页眉
+10,P10.pdf,0d9ab25acc6352208cd7f673a555ca66e8cb3a1a3d01f4fd95f24d769e8a883e,"(236, 49, 240, 54)",PRO 2.1   /   R5     •     17B / 18   Backlight and microSD supply     |     revAI14     ENGINEERING DRAFT   /   HOLD,页眉
+11,P11.pdf,89aed5272807ba9f4f1d7572caecb4c74e5bb28490fb82aa0be17af70004b256,"(240, 49, 243, 54)",PRO 2.1   /   R5     •     19   Right-hand controls / motion / haptics     |     revAI14     ENGINEERING DRAFT   /   HOLD,页眉
+12,P12.pdf,6267abf912034d27f3ffcb15092b21f67d9d36db1b98857baf1774d7686ed6ca,"(218, 49, 222, 54)",PRO 2.1   /   R5     •     20   PDM capture / I2S playback     |     revAI14     ENGINEERING DRAFT   /   HOLD,页眉
+13,P13.pdf,fd843fcd1508099de8fbad1b03a658aa95847f99d6b4082c495c68f8690064af,"(236, 49, 240, 54)","PRO 2.1  /  R5    •    Main   /   harness, cell alternative and service   |   revAI14    HOLD",页眉
+14,P14.pdf,a88bebc3c339615b6566b0f25727d76bb1ca6f960a3cfe5c17dcc3e07e7620ae,"(246, 49, 250, 54)",PRO 2.1  /  R5    •    Main   /   probe access    •    no stencil apertures   |   revAI14    HOLD,页眉
+15,P15.pdf,6fc6d73859aa37cc7dcdce5d39b355669c65e60ea25abd22153b56410344f07e,"(274, 49, 278, 54)",PRO 2.1  /  R5    •    Main   /   display and hinged storage    •    verify contact face   |   revAI14    HOLD,页眉
+16,P16.pdf,cc4561c1462591b4c4405e041fd20ae56370595b894e98de7e30741bbdf5bec5,"(263, 49, 266, 54)","PRO 2.1  /  R5    •    Main   /   Type-C, ESD and boost inductor   |   draft lands   |   revAI14    HOLD",页眉
+17,P17.pdf,3db4e4070b736016556459b1067d105c9a1f5247c0bd0f15e5a21a369afb52cb,"(84, 49, 661, 558)",PRO 2.1   /   R5     •     13C    Charge qualification     |     revAI14     ENGINEERING DRAFT   /   HOLD,独立USB_PROOF检测和放电限流
+18,P18.pdf,c7c1c338f64079a21e681d18f641c313fdd69a6bddee658b20d81ca6eac98e72,"(244, 49, 796, 442)",PRO 2.1   /   R5     •     13D   Type-C current and dual-CC interlock     |     revAI14     ENGINEERING DRAFT   /   HOLD,Q11控制及D10说明

@@ -1,3 +1,19 @@
+# 智能吧唧 Pro 2.1 · R5 AI14 双板审图
+
+**HOLD，存在阻塞，须整改。** 当前主板为 revAI14，Link51 只读。仅供工程检查。未放行投产、采购、上电或烧录。
+
+[下载双板原生工程与检查包](hardware/r5-ai14-review/R5-AI14-review-HOLD.zip) · [49 页审图 PDF](hardware/r5-ai14-review/R5-AI14-review.pdf) · [SHA256](hardware/r5-ai14-review/SHA256SUMS) · [审图目录](hardware/r5-ai14-review/)
+
+- [改动清单](hardware/r5-ai14-review/CHANGES.md) 与 [电源风险](hardware/r5-ai14-review/RISKS.md) 说明 D10 检测隔离、桥启动、挂起、双源切换以及 R125 的筛选条件。原有 VDD 三组回流已恢复。快启动、弱源回灌、R91 封窗及六针错位仍须复核。
+- [接手步骤](hardware/r5-ai14-review/HANDOVER.md) 与 [检查证据](hardware/r5-ai14-review/CHECKS.md) 包含保存、重铺、两地复开和数字实铜核查。严格 ERC、DRC 和飞线均为 0，单文件格式另有 19 警告和 19 信息。
+- [698 项双证据表](hardware/r5-ai14-review/19_最终验收/AI14_698项逐行证据定位.csv) 和 [范围说明](hardware/r5-ai14-review/REVIEW.md) 记录新增 7 项限定核符及剩余 691 项缺口。按 [30 项验收](hardware/r5-ai14-review/ACCEPTANCE.md) 填写 [反馈表](hardware/r5-ai14-review/review.csv)，实测 0/33。
+
+---
+
+## 历史版本
+
+以下保留 AI13 和更早的记录，结论和文件仅适用于各自版本。
+
 # 智能吧唧 Pro 2.1 · R5 AI13 双板审图
 
 **主板 AI13 + Link51　·　HOLD，存在阻塞，须整改。** 当前只供审图，未授权投产、上电或烧录。

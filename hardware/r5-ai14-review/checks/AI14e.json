@@ -1,0 +1,124 @@
+{
+ "check": [
+  [
+   "R15",
+   -269.685,
+   -665.3543,
+   90,
+   36,
+   true
+  ],
+  [
+   "R85",
+   -238.189,
+   -944.8819000000001,
+   0,
+   36,
+   true
+  ],
+  [
+   "C109",
+   -712.2441228346456,
+   308.4645700787405,
+   0,
+   36,
+   true
+  ],
+  [
+   "R90",
+   -1054.527549606299,
+   428.5629590551184,
+   90,
+   36,
+   true
+  ],
+  [
+   "R116",
+   -822.8346,
+   -637.7953,
+   0,
+   36,
+   true
+  ],
+  [
+   "C105",
+   -793.3071,
+   228.3465,
+   0,
+   36,
+   true
+  ],
+  [
+   "R87",
+   -778.7894,
+   397.5886,
+   0,
+   36,
+   true
+  ],
+  [
+   "R88",
+   -718.307052755905,
+   511.2401590551184,
+   90,
+   36,
+   true
+  ],
+  [
+   "Q11",
+   -917.6968503937005,
+   595.4724409448824,
+   0,
+   36,
+   true
+  ],
+  [
+   "R123",
+   -1066.3385826771653,
+   145.70866141732307,
+   90,
+   36,
+   true
+  ],
+  [
+   "R124",
+   -911.0629921259839,
+   237.59842519685066,
+   0,
+   36,
+   true
+  ],
+  [
+   "R125",
+   -948.2283401574798,
+   300.8267842519688,
+   90,
+   36,
+   true
+  ]
+ ],
+ "saved": true,
+ "strict": false,
+ "detail": {
+  "state": "failed",
+  "totalCount": 1,
+  "failedItems": 0,
+  "violations": [
+   {
+    "ruleName": "Import Changes",
+    "errorType": "Netlist Error",
+    "layerIds": [],
+    "position": {
+     "x": 0,
+     "y": 0
+    },
+    "obj1": "",
+    "obj1Type": "Schematic Netlist",
+    "obj2Type": "PCB Netlist",
+    "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+    "globalIndex": "err117"
+   }
+  ],
+  "checkedAt": 1798811301898
+ }
+}

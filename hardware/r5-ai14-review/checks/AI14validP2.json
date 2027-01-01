@@ -1,0 +1,336 @@
+{
+ "ok": true,
+ "input": {
+  "kind": "file",
+  "bytes": 467774,
+  "records": 1532,
+  "bom": false,
+  "crlf": false,
+  "path": "09_嘉立创原生工程/revAI14/R5-Main-1229B/sch/Schematic1/P2.esch2"
+ },
+ "docs": [
+  {
+   "index": 0,
+   "uuid": "315f6a096e318aa5",
+   "docType": "SYMBOL",
+   "records": 29,
+   "atoms": 23,
+   "deleted": false,
+   "startLine": 1
+  },
+  {
+   "index": 1,
+   "uuid": "7cce7c7c3144345d",
+   "docType": "SYMBOL",
+   "records": 23,
+   "atoms": 22,
+   "deleted": false,
+   "startLine": 30
+  },
+  {
+   "index": 2,
+   "uuid": "beaf6e545ad967ac",
+   "docType": "SYMBOL",
+   "records": 18,
+   "atoms": 17,
+   "deleted": false,
+   "startLine": 53
+  },
+  {
+   "index": 3,
+   "uuid": "0ec3ecd210d37791",
+   "docType": "SYMBOL",
+   "records": 22,
+   "atoms": 21,
+   "deleted": false,
+   "startLine": 71
+  },
+  {
+   "index": 4,
+   "uuid": "57cfe1e7a3bc430f",
+   "docType": "SYMBOL",
+   "records": 50,
+   "atoms": 49,
+   "deleted": false,
+   "startLine": 93
+  },
+  {
+   "index": 5,
+   "uuid": "b537cc8e2bbdd495",
+   "docType": "SYMBOL",
+   "records": 50,
+   "atoms": 49,
+   "deleted": false,
+   "startLine": 143
+  },
+  {
+   "index": 6,
+   "uuid": "f753c7efe0573604",
+   "docType": "SYMBOL",
+   "records": 18,
+   "atoms": 17,
+   "deleted": false,
+   "startLine": 193
+  },
+  {
+   "index": 7,
+   "uuid": "750902e22fd7563b",
+   "docType": "SYMBOL",
+   "records": 18,
+   "atoms": 17,
+   "deleted": false,
+   "startLine": 211
+  },
+  {
+   "index": 8,
+   "uuid": "ed8f91740f123592",
+   "docType": "SYMBOL",
+   "records": 23,
+   "atoms": 22,
+   "deleted": false,
+   "startLine": 229
+  },
+  {
+   "index": 9,
+   "uuid": "882e3d7b7c707dea",
+   "docType": "SYMBOL",
+   "records": 18,
+   "atoms": 17,
+   "deleted": false,
+   "startLine": 252
+  },
+  {
+   "index": 10,
+   "uuid": "29324db569d5454d",
+   "docType": "SYMBOL",
+   "records": 23,
+   "atoms": 22,
+   "deleted": false,
+   "startLine": 270
+  },
+  {
+   "index": 11,
+   "uuid": "02edb70baa1a3d6c",
+   "docType": "SYMBOL",
+   "records": 23,
+   "atoms": 22,
+   "deleted": false,
+   "startLine": 293
+  },
+  {
+   "index": 12,
+   "uuid": "618ac9e67f979386",
+   "docType": "FOOTPRINT",
+   "records": 46,
+   "atoms": 45,
+   "deleted": false,
+   "startLine": 316
+  },
+  {
+   "index": 13,
+   "uuid": "6629023d2c05969a",
+   "docType": "FOOTPRINT",
+   "records": 125,
+   "atoms": 124,
+   "deleted": false,
+   "startLine": 362
+  },
+  {
+   "index": 14,
+   "uuid": "40afd0c370f364c9",
+   "docType": "FOOTPRINT",
+   "records": 45,
+   "atoms": 44,
+   "deleted": false,
+   "startLine": 487
+  },
+  {
+   "index": 15,
+   "uuid": "d6e2b6cc76fd8b5f",
+   "docType": "FOOTPRINT",
+   "records": 63,
+   "atoms": 62,
+   "deleted": false,
+   "startLine": 532
+  },
+  {
+   "index": 16,
+   "uuid": "aa961131625cd68e",
+   "docType": "FOOTPRINT",
+   "records": 156,
+   "atoms": 155,
+   "deleted": false,
+   "startLine": 595
+  },
+  {
+   "index": 17,
+   "uuid": "704511c50f559c2b",
+   "docType": "FOOTPRINT",
+   "records": 48,
+   "atoms": 47,
+   "deleted": false,
+   "startLine": 751
+  },
+  {
+   "index": 18,
+   "uuid": "93b6940742885d3b",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 799
+  },
+  {
+   "index": 19,
+   "uuid": "ebae9b0defc1639e",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 801
+  },
+  {
+   "index": 20,
+   "uuid": "d6d8f4aafff1bcbd",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 803
+  },
+  {
+   "index": 21,
+   "uuid": "6996d841852cbfd7",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 805
+  },
+  {
+   "index": 22,
+   "uuid": "25235e20c7fc50ad",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 807
+  },
+  {
+   "index": 23,
+   "uuid": "944790a318611933",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 809
+  },
+  {
+   "index": 24,
+   "uuid": "7bf22209f8d8b50c",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 811
+  },
+  {
+   "index": 25,
+   "uuid": "54ddca7094b261aa",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 813
+  },
+  {
+   "index": 26,
+   "uuid": "cc35c75238fcf3b1",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 815
+  },
+  {
+   "index": 27,
+   "uuid": "d8a8a197bf9b311f",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 817
+  },
+  {
+   "index": 28,
+   "uuid": "c59c98687d4b22ac",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 819
+  },
+  {
+   "index": 29,
+   "uuid": "53591ba1cdce1cbd",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 821
+  },
+  {
+   "index": 30,
+   "uuid": "BLOB",
+   "docType": "BLOB",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 823
+  },
+  {
+   "index": 31,
+   "uuid": "caf5bf9f02784662",
+   "docType": "SCH_PAGE",
+   "records": 708,
+   "atoms": 534,
+   "deleted": false,
+   "startLine": 825
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "warning": 1,
+  "info": 1,
+  "byCode": {
+   "COMPANION_MISSING": 1,
+   "REF_UNVERIFIABLE": 1
+  }
+ },
+ "problems": [
+  {
+   "severity": "warning",
+   "code": "COMPANION_MISSING",
+   "message": "SCH_PAGE 文档段缺少 CANVAS",
+   "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+   "docIndex": 31,
+   "docUuid": "caf5bf9f02784662",
+   "docType": "SCH_PAGE"
+  },
+  {
+   "severity": "info",
+   "code": "REF_UNVERIFIABLE",
+   "message": "META.schematic=\"925adaebd034e7f1\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+   "field": "schematic",
+   "value": "925adaebd034e7f1",
+   "docIndex": 31,
+   "docUuid": "caf5bf9f02784662",
+   "docType": "SCH_PAGE",
+   "recordIndex": 825,
+   "fileLine": 826,
+   "offset": 278152,
+   "type": "META",
+   "id": "META"
+  }
+ ]
+}

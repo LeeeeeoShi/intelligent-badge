@@ -1,0 +1,169 @@
+{
+ "ss": [
+  [
+   "P1",
+   true
+  ],
+  [
+   "P2",
+   true
+  ],
+  [
+   "P3",
+   true
+  ],
+  [
+   "P4",
+   true
+  ],
+  [
+   "P5",
+   true
+  ],
+  [
+   "P6",
+   true
+  ],
+  [
+   "P7",
+   true
+  ],
+  [
+   "P8",
+   true
+  ],
+  [
+   "P9",
+   true
+  ],
+  [
+   "P10",
+   true
+  ],
+  [
+   "P11",
+   true
+  ],
+  [
+   "P12",
+   true
+  ],
+  [
+   "P13",
+   true
+  ],
+  [
+   "P14",
+   true
+  ],
+  [
+   "P15",
+   true
+  ],
+  [
+   "P16",
+   true
+  ],
+  [
+   "P17",
+   true
+  ],
+  [
+   "P18",
+   true
+  ]
+ ],
+ "before": {
+  "state": "passed",
+  "totalCount": 0,
+  "failedItems": 0,
+  "violations": [],
+  "checkedAt": 1798811399377,
+  "groups": [
+   {
+    "name": "Clearance Error",
+    "count": 0
+   },
+   {
+    "name": "Clearance Error in the same footprint",
+    "count": 0
+   },
+   {
+    "name": "Physical Error",
+    "count": 0
+   },
+   {
+    "name": "Differential Pair Error",
+    "count": 0
+   },
+   {
+    "name": "Connection Error",
+    "count": 0
+   },
+   {
+    "name": "Netlist Error",
+    "count": 0
+   },
+   {
+    "name": "Panel Interference",
+    "count": 0
+   },
+   {
+    "name": "Creepage Error",
+    "count": 0
+   }
+  ]
+ },
+ "preStrict": true,
+ "rebuilt": 2,
+ "saved": true,
+ "detail": {
+  "state": "passed",
+  "totalCount": 0,
+  "failedItems": 0,
+  "violations": [],
+  "checkedAt": 1798811401577,
+  "groups": [
+   {
+    "name": "Clearance Error",
+    "count": 0
+   },
+   {
+    "name": "Clearance Error in the same footprint",
+    "count": 0
+   },
+   {
+    "name": "Physical Error",
+    "count": 0
+   },
+   {
+    "name": "Differential Pair Error",
+    "count": 0
+   },
+   {
+    "name": "Connection Error",
+    "count": 0
+   },
+   {
+    "name": "Netlist Error",
+    "count": 0
+   },
+   {
+    "name": "Panel Interference",
+    "count": 0
+   },
+   {
+    "name": "Creepage Error",
+    "count": 0
+   }
+  ]
+ },
+ "strict": true,
+ "counts": [
+  225,
+  3632,
+  458,
+  2
+ ],
+ "calc": "active"
+}

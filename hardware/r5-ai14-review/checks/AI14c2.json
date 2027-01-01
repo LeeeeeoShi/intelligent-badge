@@ -1,0 +1,346 @@
+{
+ "before": [
+  225,
+  3598,
+  455,
+  2
+ ],
+ "added": [
+  "7bb785b92f973fd5",
+  "fa56b28eed8dffc1",
+  "864637fd6a746209",
+  "970d70de323307c5",
+  "762750edf1e290bc",
+  "d81fc3132d7494f3",
+  "e32116727f467761",
+  "496ffb14e183652d",
+  "56f08f1382f7e4ee",
+  "85282f10dfa65353",
+  "91ac31a829f8708a",
+  "e0b1f327e8c4bcf3",
+  "3e1c0aff46fe38d4",
+  "df12bc074a899d08",
+  "484e1e3cb05c7a7d",
+  "7f338bdc7c7ec02a",
+  "c2c3a1181ee3bc4e",
+  "634f51a28d1d5968",
+  "666c27d0cdaa42cb",
+  "0e02a90bfe0e2963",
+  "2f496f824fd90be2",
+  "4f9e5aacd6892044",
+  "041abdd048b5504b",
+  "211314f3b0d5da4c",
+  "765002f499668c25",
+  "6a75bd9325b7c99c",
+  "4fef8956c580534a",
+  "83480840f41d8cb6",
+  "f72c1a659c4cbd58",
+  "bc3d8ea0269f2bf8",
+  "77ffef2592211ddb",
+  "408bfcd12ed79f55",
+  "e854dbcdfecb675b",
+  "07d92a8af62401e8",
+  "bcfa057fa507e727",
+  "33c29bd9b82214b2",
+  "5d1a5935bd6b368e",
+  "9381afadd74eb422",
+  "dc026c2259a639a7",
+  "448f1870a5ac7518",
+  "6c554735c446dbb9"
+ ],
+ "moved": [],
+ "pre": {
+  "state": "failed",
+  "totalCount": 9,
+  "failedItems": 0,
+  "violations": [
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -874.4601,
+     "y": 488.99389999999994
+    },
+    "obj1": "e72c483dc2a3ec97",
+    "obj1Type": "Device",
+    "obj2": "81102be0a7ce8111",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0,
+    "clearance": 0.3937,
+    "globalIndex": "err75"
+   },
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -924.3919000000001,
+     "y": 278.4667
+    },
+    "obj1": "b07e294b08cc94bc",
+    "obj1Type": "Device",
+    "obj2": "285b40a4f14c6fbb",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0,
+    "clearance": 0.3937,
+    "globalIndex": "err76"
+   },
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -1003.1321,
+     "y": 241.1495
+    },
+    "obj1": "fb26bd734681db3a",
+    "obj1Type": "Device",
+    "obj2": "b07e294b08cc94bc",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0,
+    "clearance": 0.3937,
+    "globalIndex": "err77"
+   },
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -897.1933999999999,
+     "y": 488.99389999999994
+    },
+    "obj1": "81102be0a7ce8111",
+    "obj1Type": "Device",
+    "obj2": "2171d53768bd81d3",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0,
+    "clearance": 0.3937,
+    "globalIndex": "err78"
+   },
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -908.4568000000002,
+     "y": 407.61030000000005
+    },
+    "obj1": "81102be0a7ce8111",
+    "obj1Type": "Device",
+    "obj2": "285b40a4f14c6fbb",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0.20671999999999713,
+    "clearance": 0.3937,
+    "globalIndex": "err79"
+   },
+   {
+    "ruleName": "copperThickness1oz",
+    "errorType": "Safe Spacing",
+    "layerIds": [
+     15
+    ],
+    "position": {
+     "x": -972.6849179193642,
+     "y": 295.22866546094104
+    },
+    "obj1": "0c970da47f7f2ecf",
+    "obj1Type": "Copper Region(Filled)",
+    "obj2": "762750edf1e290bc",
+    "obj2Type": "Via",
+    "explanation": "copperThickness1oz",
+    "minDistance": 0,
+    "clearance": 1,
+    "globalIndex": "err80"
+   },
+   {
+    "ruleName": "copperThickness1oz",
+    "errorType": "Safe Spacing",
+    "layerIds": [
+     15,
+     12
+    ],
+    "position": {
+     "x": -974.0397832556908,
+     "y": 293.7189585966333
+    },
+    "obj1": "0c970da47f7f2ecf",
+    "obj1Type": "Copper Region(Filled)",
+    "obj2": "762750edf1e290bc",
+    "obj2Type": "Hole",
+    "explanation": "copperThickness1oz",
+    "minDistance": 0,
+    "clearance": 1,
+    "globalIndex": "err81"
+   },
+   {
+    "ruleName": "copperThickness1oz",
+    "errorType": "Safe Spacing",
+    "layerIds": [
+     16
+    ],
+    "position": {
+     "x": -972.6849179193641,
+     "y": 295.2286654609412
+    },
+    "obj1": "02e986f7ee66ec27",
+    "obj1Type": "Copper Region(Filled)",
+    "obj2": "762750edf1e290bc",
+    "obj2Type": "Via",
+    "explanation": "copperThickness1oz",
+    "minDistance": 0,
+    "clearance": 1,
+    "globalIndex": "err82"
+   },
+   {
+    "ruleName": "copperThickness1oz",
+    "errorType": "Safe Spacing",
+    "layerIds": [
+     16,
+     12
+    ],
+    "position": {
+     "x": -974.0397832556908,
+     "y": 293.7189585966333
+    },
+    "obj1": "02e986f7ee66ec27",
+    "obj1Type": "Copper Region(Filled)",
+    "obj2": "762750edf1e290bc",
+    "obj2Type": "Hole",
+    "explanation": "copperThickness1oz",
+    "minDistance": 0,
+    "clearance": 1,
+    "globalIndex": "err83"
+   }
+  ],
+  "checkedAt": 1798811096184
+ },
+ "strict": false,
+ "areas": 2,
+ "saved": true,
+ "post": [
+  225,
+  3630,
+  459,
+  2
+ ],
+ "detail": {
+  "state": "failed",
+  "totalCount": 5,
+  "failedItems": 0,
+  "violations": [
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -874.4601,
+     "y": 488.99389999999994
+    },
+    "obj1": "e72c483dc2a3ec97",
+    "obj1Type": "Device",
+    "obj2": "81102be0a7ce8111",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0,
+    "clearance": 0.3937,
+    "globalIndex": "err93"
+   },
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -924.3919000000001,
+     "y": 278.4667
+    },
+    "obj1": "b07e294b08cc94bc",
+    "obj1Type": "Device",
+    "obj2": "285b40a4f14c6fbb",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0,
+    "clearance": 0.3937,
+    "globalIndex": "err94"
+   },
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -1003.1321,
+     "y": 241.1495
+    },
+    "obj1": "fb26bd734681db3a",
+    "obj1Type": "Device",
+    "obj2": "b07e294b08cc94bc",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0,
+    "clearance": 0.3937,
+    "globalIndex": "err95"
+   },
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -897.1933999999999,
+     "y": 488.99389999999994
+    },
+    "obj1": "81102be0a7ce8111",
+    "obj1Type": "Device",
+    "obj2": "2171d53768bd81d3",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0,
+    "clearance": 0.3937,
+    "globalIndex": "err96"
+   },
+   {
+    "ruleName": "otherClearance",
+    "errorType": "Other Spacing",
+    "layerIds": [
+     2
+    ],
+    "position": {
+     "x": -908.4568000000002,
+     "y": 407.61030000000005
+    },
+    "obj1": "81102be0a7ce8111",
+    "obj1Type": "Device",
+    "obj2": "285b40a4f14c6fbb",
+    "obj2Type": "Device",
+    "explanation": "otherClearance",
+    "minDistance": 0.20671999999999713,
+    "clearance": 0.3937,
+    "globalIndex": "err97"
+   }
+  ],
+  "checkedAt": 1798811098382
+ },
+ "after": false
+}
