@@ -1,0 +1,219 @@
+{
+ "ok": true,
+ "input": {
+  "kind": "file",
+  "bytes": 191665,
+  "records": 454,
+  "bom": false,
+  "crlf": false,
+  "path": "09_嘉立创原生工程/revAI12/R5-Main-1229B/sch/Schematic1/P13.esch2"
+ },
+ "docs": [
+  {
+   "index": 0,
+   "uuid": "315f6a096e318aa5",
+   "docType": "SYMBOL",
+   "records": 29,
+   "atoms": 23,
+   "deleted": false,
+   "startLine": 1
+  },
+  {
+   "index": 1,
+   "uuid": "da22eb1f89b03898",
+   "docType": "SYMBOL",
+   "records": 31,
+   "atoms": 30,
+   "deleted": false,
+   "startLine": 30
+  },
+  {
+   "index": 2,
+   "uuid": "7b9c1a7a93bed70c",
+   "docType": "SYMBOL",
+   "records": 15,
+   "atoms": 14,
+   "deleted": false,
+   "startLine": 61
+  },
+  {
+   "index": 3,
+   "uuid": "93f093fdcfdf84ca",
+   "docType": "SYMBOL",
+   "records": 19,
+   "atoms": 18,
+   "deleted": false,
+   "startLine": 76
+  },
+  {
+   "index": 4,
+   "uuid": "360f8abaf296c3c0",
+   "docType": "SYMBOL",
+   "records": 31,
+   "atoms": 30,
+   "deleted": false,
+   "startLine": 95
+  },
+  {
+   "index": 5,
+   "uuid": "c37ea0169049ea9f",
+   "docType": "SYMBOL",
+   "records": 31,
+   "atoms": 30,
+   "deleted": false,
+   "startLine": 126
+  },
+  {
+   "index": 6,
+   "uuid": "f681833fa2a87104",
+   "docType": "FOOTPRINT",
+   "records": 29,
+   "atoms": 28,
+   "deleted": false,
+   "startLine": 157
+  },
+  {
+   "index": 7,
+   "uuid": "232babce4ffe3075",
+   "docType": "FOOTPRINT",
+   "records": 25,
+   "atoms": 24,
+   "deleted": false,
+   "startLine": 186
+  },
+  {
+   "index": 8,
+   "uuid": "6a3683e86d730605",
+   "docType": "FOOTPRINT",
+   "records": 26,
+   "atoms": 25,
+   "deleted": false,
+   "startLine": 211
+  },
+  {
+   "index": 9,
+   "uuid": "bbf20cf2e8879d8c",
+   "docType": "FOOTPRINT",
+   "records": 29,
+   "atoms": 28,
+   "deleted": false,
+   "startLine": 237
+  },
+  {
+   "index": 10,
+   "uuid": "d0a7b472502bba13",
+   "docType": "FOOTPRINT",
+   "records": 29,
+   "atoms": 28,
+   "deleted": false,
+   "startLine": 266
+  },
+  {
+   "index": 11,
+   "uuid": "93b6940742885d3b",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 295
+  },
+  {
+   "index": 12,
+   "uuid": "b14faed00db80807",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 297
+  },
+  {
+   "index": 13,
+   "uuid": "891f1af1316f64b4",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 299
+  },
+  {
+   "index": 14,
+   "uuid": "bb7e9c91cf43249b",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 301
+  },
+  {
+   "index": 15,
+   "uuid": "d9e28866126605ff",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 303
+  },
+  {
+   "index": 16,
+   "uuid": "906dcc259e8ac995",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 305
+  },
+  {
+   "index": 17,
+   "uuid": "BLOB",
+   "docType": "BLOB",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 307
+  },
+  {
+   "index": 18,
+   "uuid": "a128b24c4b1812cc",
+   "docType": "SCH_PAGE",
+   "records": 146,
+   "atoms": 139,
+   "deleted": false,
+   "startLine": 309
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "warning": 1,
+  "info": 1,
+  "byCode": {
+   "COMPANION_MISSING": 1,
+   "REF_UNVERIFIABLE": 1
+  }
+ },
+ "problems": [
+  {
+   "severity": "warning",
+   "code": "COMPANION_MISSING",
+   "message": "SCH_PAGE 文档段缺少 CANVAS",
+   "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+   "docIndex": 18,
+   "docUuid": "a128b24c4b1812cc",
+   "docType": "SCH_PAGE"
+  },
+  {
+   "severity": "info",
+   "code": "REF_UNVERIFIABLE",
+   "message": "META.schematic=\"925adaebd034e7f1\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+   "field": "schematic",
+   "value": "925adaebd034e7f1",
+   "docIndex": 18,
+   "docUuid": "a128b24c4b1812cc",
+   "docType": "SCH_PAGE",
+   "recordIndex": 309,
+   "fileLine": 310,
+   "offset": 148663,
+   "type": "META",
+   "id": "META"
+  }
+ ]
+}

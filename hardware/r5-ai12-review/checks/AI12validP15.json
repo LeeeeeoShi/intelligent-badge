@@ -1,0 +1,138 @@
+{
+ "ok": true,
+ "input": {
+  "kind": "file",
+  "bytes": 174893,
+  "records": 369,
+  "bom": false,
+  "crlf": false,
+  "path": "09_嘉立创原生工程/revAI12/R5-Main-1229B/sch/Schematic1/P15.esch2"
+ },
+ "docs": [
+  {
+   "index": 0,
+   "uuid": "315f6a096e318aa5",
+   "docType": "SYMBOL",
+   "records": 29,
+   "atoms": 23,
+   "deleted": false,
+   "startLine": 1
+  },
+  {
+   "index": 1,
+   "uuid": "802f12bb3fd63fd6",
+   "docType": "SYMBOL",
+   "records": 83,
+   "atoms": 82,
+   "deleted": false,
+   "startLine": 30
+  },
+  {
+   "index": 2,
+   "uuid": "4bd97bffe8590ce7",
+   "docType": "SYMBOL",
+   "records": 43,
+   "atoms": 42,
+   "deleted": false,
+   "startLine": 113
+  },
+  {
+   "index": 3,
+   "uuid": "83d3961fe27225da",
+   "docType": "FOOTPRINT",
+   "records": 43,
+   "atoms": 42,
+   "deleted": false,
+   "startLine": 156
+  },
+  {
+   "index": 4,
+   "uuid": "840c67dd21dd6e2a",
+   "docType": "FOOTPRINT",
+   "records": 35,
+   "atoms": 34,
+   "deleted": false,
+   "startLine": 199
+  },
+  {
+   "index": 5,
+   "uuid": "93b6940742885d3b",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 234
+  },
+  {
+   "index": 6,
+   "uuid": "7bcd4458d0261178",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 236
+  },
+  {
+   "index": 7,
+   "uuid": "7536862678695a65",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 238
+  },
+  {
+   "index": 8,
+   "uuid": "BLOB",
+   "docType": "BLOB",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 240
+  },
+  {
+   "index": 9,
+   "uuid": "88f32d43f39bcb23",
+   "docType": "SCH_PAGE",
+   "records": 128,
+   "atoms": 121,
+   "deleted": false,
+   "startLine": 242
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "warning": 1,
+  "info": 1,
+  "byCode": {
+   "COMPANION_MISSING": 1,
+   "REF_UNVERIFIABLE": 1
+  }
+ },
+ "problems": [
+  {
+   "severity": "warning",
+   "code": "COMPANION_MISSING",
+   "message": "SCH_PAGE 文档段缺少 CANVAS",
+   "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+   "docIndex": 9,
+   "docUuid": "88f32d43f39bcb23",
+   "docType": "SCH_PAGE"
+  },
+  {
+   "severity": "info",
+   "code": "REF_UNVERIFIABLE",
+   "message": "META.schematic=\"925adaebd034e7f1\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+   "field": "schematic",
+   "value": "925adaebd034e7f1",
+   "docIndex": 9,
+   "docUuid": "88f32d43f39bcb23",
+   "docType": "SCH_PAGE",
+   "recordIndex": 242,
+   "fileLine": 243,
+   "offset": 137802,
+   "type": "META",
+   "id": "META"
+  }
+ ]
+}

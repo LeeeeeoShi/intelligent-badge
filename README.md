@@ -1,3 +1,25 @@
+# 智能吧唧 Pro 2.1 · R5 AI12 双板审图
+
+**主板 AI12 + Link51　·　HOLD，存在阻塞，须整改。** 当前只供审图，未授权投产、上电或烧录。
+
+[下载嘉立创专业版原生工程和检查包](hardware/r5-ai12-review/R5-AI12-review-HOLD.zip) · [49 页审图 PDF](hardware/r5-ai12-review/R5-AI12-review.pdf) · [文件校验值](hardware/r5-ai12-review/SHA256SUMS)
+
+- **先看改动**　[AI11 → AI12 换料与取舍](hardware/r5-ai12-review/CHANGES.md) · [电源计算与反例](hardware/r5-ai12-review/06_供电与功耗/AI12_供电复核.md)
+- **复验工程**　[接手步骤及图页索引](hardware/r5-ai12-review/HANDOVER.md) · [检查方法、文件名及预期结果](hardware/r5-ai12-review/CHECKS.md)
+- **给出审图意见**　[电源、装配和工艺风险](hardware/r5-ai12-review/RISKS.md) · [30 项验收要求](hardware/r5-ai12-review/ACCEPTANCE.md) · [反馈表](hardware/r5-ai12-review/review.csv)
+
+[824 项复核说明](hardware/r5-ai12-review/REVIEW.md) · [逐条证据和缺口](hardware/r5-ai12-review/19_最终验收/AI12_824项逐条复核.csv) · [A4 双面定位图](hardware/r5-ai12-review/15_机械干涉检查/AI12_A4双面定位_HOLD.pdf)
+
+AI12 更换 R87、R88 和 C56，保留主机取电限制及 R91 禁贴。150 µA 回灌模型中无法越阈由 648/1728 降为 0/1728。弱底座和高回灌仍有反例，桥轨快速启动时仍可能超出预算。两处 GND 重铺，保存、关闭并在本机和外盘分别重开，严格 ERC、DRC、飞线均为 0。Link51 原件未改。实物验证 0/33。
+
+[进入 AI12 完整审图目录](hardware/r5-ai12-review/)
+
+---
+
+## 历史版本
+
+以下保留 AI11 和更早的记录，版本、料号和复核状态仅对应各自的工程。
+
 # 智能吧唧 Pro 2.1 · R5 AI11 双板审图
 
 **主板 AI11 + Link51　·　HOLD，存在阻塞，须整改。** 当前只供审图，未授权投产、上电或烧录。
