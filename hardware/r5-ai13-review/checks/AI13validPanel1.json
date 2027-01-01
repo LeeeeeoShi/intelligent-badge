@@ -1,0 +1,41 @@
+{
+ "ok": true,
+ "input": {
+  "kind": "file",
+  "bytes": 294,
+  "records": 2,
+  "bom": false,
+  "crlf": false,
+  "path": "09_嘉立创原生工程/revAI13/R5-Main-1229B/panel/Panel1.epan2"
+ },
+ "docs": [
+  {
+   "index": 0,
+   "uuid": "718c465e44424663",
+   "docType": "PANEL",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 1
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "warning": 1,
+  "info": 0,
+  "byCode": {
+   "COMPANION_MISSING": 1
+  }
+ },
+ "problems": [
+  {
+   "severity": "warning",
+   "code": "COMPANION_MISSING",
+   "message": "PANEL 文档段缺少 CANVAS",
+   "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+   "docIndex": 0,
+   "docUuid": "718c465e44424663",
+   "docType": "PANEL"
+  }
+ ]
+}

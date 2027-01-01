@@ -1,0 +1,40 @@
+{
+ "before": [
+  221,
+  3608,
+  454,
+  2
+ ],
+ "added": [
+  "86651008aab6e4eb",
+  "9c6e696188a52529",
+  "4cf173a0e2311be4",
+  "90effbebb448ba95",
+  "6b711089b3f66382"
+ ],
+ "moved": [],
+ "pre": {
+  "state": "passed",
+  "totalCount": 0,
+  "failedItems": 0,
+  "violations": [],
+  "checkedAt": 1798806414498
+ },
+ "strict": true,
+ "areas": 2,
+ "saved": true,
+ "post": [
+  221,
+  3608,
+  459,
+  2
+ ],
+ "detail": {
+  "state": "passed",
+  "totalCount": 0,
+  "failedItems": 0,
+  "violations": [],
+  "checkedAt": 1798806417106
+ },
+ "after": true
+}

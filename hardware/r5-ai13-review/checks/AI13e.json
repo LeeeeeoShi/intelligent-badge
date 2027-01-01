@@ -1,0 +1,78 @@
+{
+ "before": [
+  221,
+  3606,
+  454,
+  2
+ ],
+ "added": [
+  "a8da2f6566500ca9",
+  "2ce5ec037ea72b6e",
+  "f03ef7c3921743d7",
+  "dd6651eba672cd81"
+ ],
+ "moved": [],
+ "pre": {
+  "state": "failed",
+  "totalCount": 2,
+  "failedItems": 0,
+  "violations": [
+   {
+    "ruleName": "copperThickness1oz",
+    "errorType": "Safe Spacing",
+    "layerIds": [
+     16
+    ],
+    "position": {
+     "x": -542.5160149612791,
+     "y": -291.6375839975313
+    },
+    "obj1": "83b4a3eb2953c65d",
+    "obj1Type": "Copper Region(Filled)",
+    "obj2": "2ce5ec037ea72b6e",
+    "obj2Type": "Track",
+    "explanation": "copperThickness1oz",
+    "minDistance": 0.3140261669178681,
+    "clearance": 1,
+    "globalIndex": "err0"
+   },
+   {
+    "ruleName": "copperThickness1oz",
+    "errorType": "Safe Spacing",
+    "layerIds": [
+     16
+    ],
+    "position": {
+     "x": -542.5160149612791,
+     "y": -291.6375839975313
+    },
+    "obj1": "83b4a3eb2953c65d",
+    "obj1Type": "Copper Region(Filled)",
+    "obj2": "f03ef7c3921743d7",
+    "obj2Type": "Track",
+    "explanation": "copperThickness1oz",
+    "minDistance": 0.3140261669178681,
+    "clearance": 1,
+    "globalIndex": "err1"
+   }
+  ],
+  "checkedAt": 1798806347805
+ },
+ "strict": false,
+ "areas": 2,
+ "saved": true,
+ "post": [
+  221,
+  3608,
+  454,
+  2
+ ],
+ "detail": {
+  "state": "passed",
+  "totalCount": 0,
+  "failedItems": 0,
+  "violations": [],
+  "checkedAt": 1798806350545
+ },
+ "after": true
+}

@@ -1,3 +1,27 @@
+# 智能吧唧 Pro 2.1 · R5 AI13 双板审图
+
+**主板 AI13 + Link51　·　HOLD，存在阻塞，须整改。** 当前只供审图，未授权投产、上电或烧录。
+
+[下载嘉立创专业版原生工程和检查包](hardware/r5-ai13-review/R5-AI13-review-HOLD.zip) · [49 页审图 PDF](hardware/r5-ai13-review/R5-AI13-review.pdf) · [文件校验值](hardware/r5-ai13-review/SHA256SUMS)
+
+- **先看改动**　[AI12 → AI13 换料与取舍](hardware/r5-ai13-review/CHANGES.md) · [电源计算与反例](hardware/r5-ai13-review/06_供电与功耗/AI13_供电复核.md)
+- **复验工程**　[接手步骤及图页索引](hardware/r5-ai13-review/HANDOVER.md) · [检查方法、文件名及预期结果](hardware/r5-ai13-review/CHECKS.md)
+- **给出审图意见**　[电源、装配和工艺风险](hardware/r5-ai13-review/RISKS.md) · [30 项验收要求](hardware/r5-ai13-review/ACCEPTANCE.md) · [反馈表](hardware/r5-ai13-review/review.csv)
+
+[824 项复核说明](hardware/r5-ai13-review/REVIEW.md) · [逐条证据和缺口](hardware/r5-ai13-review/19_最终验收/AI13_824项逐条复核.csv) · [A4 双面定位图](hardware/r5-ai13-review/15_机械干涉检查/AI13_A4双面定位_HOLD.pdf)
+
+[143 项风险处置](hardware/r5-ai13-review/19_最终验收/AI13_143项风险处置.csv) · [572 项补证复查](hardware/r5-ai13-review/19_最终验收/AI13_572项补证复查.csv)
+
+AI13 调整 R15、R85、C105、R87 和 R88，修改 UART_TX，增加 5 个地孔。弱底座 4 V、内下拉开路、200 µA 注入的 576 组计算均可交越，210 µA 仍有 72 组无法恢复。快启动、D10 短路、挂起和主机权限仍需复核。两处 GND 重铺，保存并关闭后本机和外盘分别重开，严格 ERC、DRC、飞线均为 0。独立格式检查 19 警告、19 信息另列。Link51 原件未改。715 个原行新增 17 项限定核符，698 行保留缺口。实测 0/33。
+
+[进入 AI13 完整审图目录](hardware/r5-ai13-review/)
+
+---
+
+## 历史版本
+
+以下保留 AI12 和更早的记录，版本、料号和复核状态仅对应各自的工程。
+
 # 智能吧唧 Pro 2.1 · R5 AI12 双板审图
 
 **主板 AI12 + Link51　·　HOLD，存在阻塞，须整改。** 当前只供审图，未授权投产、上电或烧录。
