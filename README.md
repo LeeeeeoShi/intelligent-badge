@@ -1,3 +1,11 @@
+# 智能吧唧 Pro 2.1 · R5 双板工程审图版
+
+**2027-01-01 · AI09 主板 + Link51 · HOLD，禁止投产与上电。** [审图重点与双面预览](hardware/r5-ai09-review/) · [嘉立创专业版原生工程与检查证据](hardware/r5-ai09-review/R5-AI09-review-HOLD.zip) · [49 页审图 PDF](hardware/r5-ai09-review/R5-AI09-review.pdf) · [反馈表](hardware/r5-ai09-review/review.csv)
+
+当前主板为四层，已重铺、保存、关闭并重开，严格 ERC、DRC 和飞线均为 0。请优先审查充电准入、启动浪涌、双源反灌、六针错位与整机干涉。以下保留历史版本记录。
+
+---
+
 # 智能吧唧 Pro 2.1 · R42E 硬件试排
 
 **2026-12-29 · HOLD，未放行。** [工程与复跑方法](hardware/r42e-review/README.md) · [复验和问题](hardware/r42e-review/复验记录.md) · [后续计划](hardware/r42e-review/下一步.csv) · [四层 D 版](hardware/r42d-review/README.md)
