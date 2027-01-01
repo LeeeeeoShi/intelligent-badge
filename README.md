@@ -2,7 +2,11 @@
 
 **2027-01-01 · AI09 主板 + Link51 · HOLD，禁止投产与上电。** [审图重点与双面预览](hardware/r5-ai09-review/) · [嘉立创专业版原生工程与检查证据](hardware/r5-ai09-review/R5-AI09-review-HOLD.zip) · [49 页审图 PDF](hardware/r5-ai09-review/R5-AI09-review.pdf) · [反馈表](hardware/r5-ai09-review/review.csv)
 
-当前主板为四层，已重铺、保存、关闭并重开，严格 ERC、DRC 和飞线均为 0。请优先审查充电准入、启动浪涌、双源反灌、六针错位与整机干涉。以下保留历史版本记录。
+当前主板为四层，已重铺、保存、关闭并重开，严格 ERC、DRC 和飞线均为 0。请优先审查充电准入、启动浪涌、双源反灌、六针错位与整机干涉。
+
+**AI09 交接 D01**　[工程入口与图页导航](hardware/r5-ai09-review/HANDOVER.md) · [检查步骤与复验判据](hardware/r5-ai09-review/CHECKS.md) · [充电、切换与结构风险](hardware/r5-ai09-review/RISKS.md) · [30 项验收与证据](hardware/r5-ai09-review/ACCEPTANCE.md)
+
+审图请使用同一提交的 ZIP 和校验清单。配套板只读，实物验证 0/33。以下保留历史版本记录。
 
 ---
 

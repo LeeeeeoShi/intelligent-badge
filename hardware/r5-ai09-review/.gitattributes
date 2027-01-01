@@ -1,0 +1,3 @@
+# Preserve original evidence bytes for SHA256 on every platform.
+* -text
+*.csv whitespace=cr-at-eol
