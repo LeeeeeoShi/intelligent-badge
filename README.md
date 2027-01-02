@@ -1,4 +1,16 @@
-# 智能吧唧 PRO 2.1 · R5 AI16B 双板审图
+# 智能吧唧 PRO 2.1 · R5 AI17 双板审图
+
+**最新工程为 AI17，限审图，投产 HOLD。** 主板 14 处换料、6 处位置微调，已修复中间版本的连线和间距错误。重铺保存、本机和外盘复开后严格 ERC、DRC、飞线均为 0。Link51 七个原生文件只读核对未变。
+
+[原生工程与全套证据 ZIP](hardware/r5-ai17-review/R5-AI17-review-HOLD.zip) · [详细交接与接线](hardware/r5-ai17-review/README.md) · [电源风险和复验条件](hardware/r5-ai17-review/POWER.md) · [逐件 BOM](hardware/r5-ai17-review/AI17_双板逐件核对.xlsx) · [30 项检查](hardware/r5-ai17-review/30项全板检查.csv) · [检查单追溯](hardware/r5-ai17-review/清单追溯)
+
+D10 短路、弱源、热插拔、挂起和温保仍有失效条件。J3、R91 禁贴，电池只接 J8。原生贴装表含禁贴位，禁止直接投线。旧版仅保留作追溯。
+
+![AI17 顶面与背面](hardware/r5-ai17-review/preview.png)
+
+---
+
+## 智能吧唧 PRO 2.1 · R5 AI16B 双板审图
 
 **D03 全板复审已更新，仍为 HOLD。** 主板、Link51 与逐件 BOM 沿用 D01。两板 248 个位号、814 个盘及 606 组回流已核。阻焊桥归属以 D03 更正表为准。供电切换、温保、上电状态和装配有未关闭风险。
 
