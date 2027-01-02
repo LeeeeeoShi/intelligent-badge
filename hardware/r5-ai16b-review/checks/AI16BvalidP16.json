@@ -1,0 +1,154 @@
+{
+ "ok": true,
+ "input": {
+  "kind": "file",
+  "bytes": 167384,
+  "records": 364,
+  "bom": false,
+  "crlf": false
+ },
+ "docs": [
+  {
+   "index": 0,
+   "uuid": "315f6a096e318aa5",
+   "docType": "SYMBOL",
+   "records": 29,
+   "atoms": 23,
+   "deleted": false,
+   "startLine": 1
+  },
+  {
+   "index": 1,
+   "uuid": "838b2620069c3e03",
+   "docType": "SYMBOL",
+   "records": 59,
+   "atoms": 58,
+   "deleted": false,
+   "startLine": 30
+  },
+  {
+   "index": 2,
+   "uuid": "1594096baeb47c6e",
+   "docType": "SYMBOL",
+   "records": 31,
+   "atoms": 30,
+   "deleted": false,
+   "startLine": 89
+  },
+  {
+   "index": 3,
+   "uuid": "35ac65262edaa4bb",
+   "docType": "SYMBOL",
+   "records": 15,
+   "atoms": 14,
+   "deleted": false,
+   "startLine": 120
+  },
+  {
+   "index": 4,
+   "uuid": "6d34b104555e3079",
+   "docType": "FOOTPRINT",
+   "records": 41,
+   "atoms": 40,
+   "deleted": false,
+   "startLine": 135
+  },
+  {
+   "index": 5,
+   "uuid": "4313a09b0015a946",
+   "docType": "FOOTPRINT",
+   "records": 29,
+   "atoms": 28,
+   "deleted": false,
+   "startLine": 176
+  },
+  {
+   "index": 6,
+   "uuid": "73e0ff0bb6a0e5b7",
+   "docType": "FOOTPRINT",
+   "records": 25,
+   "atoms": 24,
+   "deleted": false,
+   "startLine": 205
+  },
+  {
+   "index": 7,
+   "uuid": "93b6940742885d3b",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 230
+  },
+  {
+   "index": 8,
+   "uuid": "5c558c8e1c42ca5a",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 232
+  },
+  {
+   "index": 9,
+   "uuid": "a754f1bb01bafcfa",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 234
+  },
+  {
+   "index": 10,
+   "uuid": "6e0c99f7f35b14d4",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 236
+  },
+  {
+   "index": 11,
+   "uuid": "BLOB",
+   "docType": "BLOB",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 238
+  },
+  {
+   "index": 12,
+   "uuid": "bc1338c4836b2777",
+   "docType": "SCH_PAGE",
+   "records": 125,
+   "atoms": 114,
+   "deleted": false,
+   "startLine": 240
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "warning": 0,
+  "info": 1,
+  "byCode": {
+   "REF_UNVERIFIABLE": 1
+  }
+ },
+ "problems": [
+  {
+   "severity": "info",
+   "code": "REF_UNVERIFIABLE",
+   "message": "META.schematic=\"925adaebd034e7f1\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+   "field": "schematic",
+   "value": "925adaebd034e7f1",
+   "docIndex": 12,
+   "docUuid": "bc1338c4836b2777",
+   "docType": "SCH_PAGE",
+   "recordIndex": 241,
+   "fileLine": 242,
+   "offset": 131728,
+   "type": "META",
+   "id": "META"
+  }
+ ]
+}

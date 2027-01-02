@@ -1,0 +1,127 @@
+{
+ "ok": true,
+ "input": {
+  "kind": "file",
+  "bytes": 184138,
+  "records": 394,
+  "bom": false,
+  "crlf": false
+ },
+ "docs": [
+  {
+   "index": 0,
+   "uuid": "315f6a096e318aa5",
+   "docType": "SYMBOL",
+   "records": 29,
+   "atoms": 23,
+   "deleted": false,
+   "startLine": 1
+  },
+  {
+   "index": 1,
+   "uuid": "802f12bb3fd63fd6",
+   "docType": "SYMBOL",
+   "records": 83,
+   "atoms": 82,
+   "deleted": false,
+   "startLine": 30
+  },
+  {
+   "index": 2,
+   "uuid": "4bd97bffe8590ce7",
+   "docType": "SYMBOL",
+   "records": 43,
+   "atoms": 42,
+   "deleted": false,
+   "startLine": 113
+  },
+  {
+   "index": 3,
+   "uuid": "83d3961fe27225da",
+   "docType": "FOOTPRINT",
+   "records": 63,
+   "atoms": 62,
+   "deleted": false,
+   "startLine": 156
+  },
+  {
+   "index": 4,
+   "uuid": "840c67dd21dd6e2a",
+   "docType": "FOOTPRINT",
+   "records": 35,
+   "atoms": 34,
+   "deleted": false,
+   "startLine": 219
+  },
+  {
+   "index": 5,
+   "uuid": "93b6940742885d3b",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 254
+  },
+  {
+   "index": 6,
+   "uuid": "7bcd4458d0261178",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 256
+  },
+  {
+   "index": 7,
+   "uuid": "7536862678695a65",
+   "docType": "DEVICE",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 258
+  },
+  {
+   "index": 8,
+   "uuid": "BLOB",
+   "docType": "BLOB",
+   "records": 2,
+   "atoms": 1,
+   "deleted": false,
+   "startLine": 260
+  },
+  {
+   "index": 9,
+   "uuid": "88f32d43f39bcb23",
+   "docType": "SCH_PAGE",
+   "records": 133,
+   "atoms": 122,
+   "deleted": false,
+   "startLine": 262
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "warning": 0,
+  "info": 1,
+  "byCode": {
+   "REF_UNVERIFIABLE": 1
+  }
+ },
+ "problems": [
+  {
+   "severity": "info",
+   "code": "REF_UNVERIFIABLE",
+   "message": "META.schematic=\"925adaebd034e7f1\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+   "field": "schematic",
+   "value": "925adaebd034e7f1",
+   "docIndex": 9,
+   "docUuid": "88f32d43f39bcb23",
+   "docType": "SCH_PAGE",
+   "recordIndex": 263,
+   "fileLine": 264,
+   "offset": 146814,
+   "type": "META",
+   "id": "META"
+  }
+ ]
+}

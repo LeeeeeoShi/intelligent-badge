@@ -1,0 +1,21 @@
+﻿文件,错误,警告,信息,问题码,回执
+Panel1.epan2,0,0,0,{},AI16BvalidPanel1.json
+PCB1.epcb2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidPCB1.json
+P1.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP1.json
+P10.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP10.json
+P11.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP11.json
+P12.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP12.json
+P13.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP13.json
+P14.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP14.json
+P15.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP15.json
+P16.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP16.json
+P17.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP17.json
+P18.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP18.json
+P2.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP2.json
+P3.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP3.json
+P4.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP4.json
+P5.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP5.json
+P6.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP6.json
+P7.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP7.json
+P8.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP8.json
+P9.esch2,0,0,1,{'REF_UNVERIFIABLE': 1},AI16BvalidP9.json

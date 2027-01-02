@@ -1,3 +1,17 @@
+# 智能吧唧 PRO 2.1 · R5 AI16B 双板审图
+
+**HOLD，限工程复核。** 禁止据此投板、采购、上电或烧录。主板严格 ERC、DRC、飞线均为 0，实物试验仍为 0/33。Link51 原生 7 个文件保持原样。
+
+[原生工程与证据包](hardware/r5-ai16b-review/R5-AI16B-review-HOLD.zip) · [双板逐件核对 Excel](hardware/r5-ai16b-review/AI16B_双板逐件核对.xlsx) · [49 页图册](hardware/r5-ai16b-review/R5-AI16B-review.pdf) · [接口与接手步骤](hardware/r5-ai16b-review/HANDOVER.md) · [两本检查单和复验](hardware/r5-ai16b-review/CHECKS.md) · [风险和反例](hardware/r5-ai16b-review/RISKS.md)
+
+补齐屏幕五路复位下拉，改善稳压器输出去耦，调整功放选声道电阻。电池改以 J8 三线直焊为候选，J3 和 R91 禁贴。修订 J5 膏窗及全板位号，原理图第 9 页避开标题栏。详见 [本版入口](hardware/r5-ai16b-review/README.md)。
+
+---
+
+## 历史版本
+
+下方 AI15 及更早内容只适用于各自版本。
+
 # 智能吧唧 Pro 2.1 · R5 AI15 双板审图
 
 **当前交付为 HOLD。** 本版用于工程复核，未放行投板、采购、上电或烧录。Link51 保持受保护的原版。

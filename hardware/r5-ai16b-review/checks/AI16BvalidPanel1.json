@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "input": {
+  "kind": "file",
+  "bytes": 559,
+  "records": 3,
+  "bom": false,
+  "crlf": false
+ },
+ "docs": [
+  {
+   "index": 0,
+   "uuid": "718c465e44424663",
+   "docType": "PANEL",
+   "records": 3,
+   "atoms": 2,
+   "deleted": false,
+   "startLine": 1
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "warning": 0,
+  "info": 0,
+  "byCode": {}
+ },
+ "problems": []
+}
