@@ -1,0 +1,12 @@
+﻿回执,器件,线段,过孔,铺铜,飞线页,飞线,违规,分类,严格DRC,关联ERC,严格ERC,ERC明细数,回执SHA256
+pcbBase.json,230,3652,458,2,1,0,0,{},True,schBase,True,0,4bd8fbb11c60d14cdd5755e2426b8e5567b9b4ccd0a40b19abd2ac91afbac7f0
+pcbCheck.json,230,3652,458,2,1,0,0,{},True,schCheck,True,0,1bcf87d9649c0579ee32bb2e41e26ea3b2536bfb7f9c2634fa38d0838e99770c
+pcb19b.json,230,3652,458,2,1,4,7,{'No Connection': 7},False,,,,c1e5eb5f3cb325caf739fff2a94415264aa9b03fd4c170cd6b37ef683272747c
+pcbAI19c.json,230,3652,458,2,1,0,0,{},True,,,,4fbdd774c3243bc02e6b4da5ccfeb0b01e4051d0379facb120a3b07dcb84d929
+pcbAI19hin.json,230,3652,458,2,1,0,0,{},True,schAI19h,True,0,d59e1dd868ebfd5dc0aa0b08b6e855a18137fe555a5003e46c6c44649564a94e
+pcbAI19h.json,230,3652,458,2,1,0,0,{},True,schAI19h,True,0,6a64759f98efb5d07779480b9d976a3ae97a7f090422c356c1e812708b46dd25
+pcbAI19in.json,230,3652,458,2,1,0,0,{},True,schAI19,True,0,4dc63aeeb269f353b199f8ad658ffa0acd249d38def8b5a864df53f663969714
+pcbAI19.json,230,3652,458,2,1,0,0,{},True,schAI19,True,0,bab346b2b3f392b5c08e66d63c4140d8ff63c0da95f24d5d0d197272e803b9f6
+pcbproof19in.json,230,3652,458,2,1,0,0,{},True,schproof19,True,0,7d4f5c7e54f63a096f5ca68a0a30c25d5c8e3323919b06001dba0228ff20b68f
+pcbproof19.json,230,3652,458,2,1,0,0,{},True,schproof19,True,0,84c18a0c813cc877b1a64e78f4c66668a019fdbd15bbd1b823bae5a021e43325
+pcbExt19.json,230,3652,458,2,1,0,0,{},True,schExt19,True,0,abbe8d28150d1267b3ca6b70ef0d1cb831b6d102efd2b744fd8af42bc0210ef8
