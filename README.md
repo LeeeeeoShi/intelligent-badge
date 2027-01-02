@@ -1,5 +1,9 @@
 # 智能吧唧 PRO 2.1 · R5 AI16B 双板审图
 
+**D02 电源补审已更新，主板及 BOM 沿用 D01。** 补算双 CC 挂起电流、D10 硬短与残压释放，分别审核冷启动和底座已供电时的 USB 插入。异常分支存在超限反例，维持 HOLD。
+
+[电源补审](hardware/r5-ai16b-d02/README.md) · [30 项后续处理表](hardware/r5-ai16b-d02/未完项与复验入口.csv) · [补审附件与复算脚本 ZIP](hardware/r5-ai16b-d02/R5-AI16B-D02-review.zip)
+
 **HOLD，限工程复核。** 禁止据此投板、采购、上电或烧录。主板严格 ERC、DRC、飞线均为 0，实物试验仍为 0/33。Link51 原生 7 个文件保持原样。
 
 [原生工程与证据包](hardware/r5-ai16b-review/R5-AI16B-review-HOLD.zip) · [双板逐件核对 Excel](hardware/r5-ai16b-review/AI16B_双板逐件核对.xlsx) · [49 页图册](hardware/r5-ai16b-review/R5-AI16B-review.pdf) · [接口与接手步骤](hardware/r5-ai16b-review/HANDOVER.md) · [两本检查单和复验](hardware/r5-ai16b-review/CHECKS.md) · [风险和反例](hardware/r5-ai16b-review/RISKS.md)
