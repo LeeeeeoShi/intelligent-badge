@@ -1,5 +1,9 @@
 # 智能吧唧 PRO 2.1 · R5 AI16B 双板审图
 
+**D03 全板复审已更新，仍为 HOLD。** 主板、Link51 与逐件 BOM 沿用 D01。两板 248 个位号、814 个盘及 606 组回流已核。阻焊桥归属以 D03 更正表为准。供电切换、温保、上电状态和装配有未关闭风险。
+
+[全板交接和复验](hardware/r5-ai16b-d03/README.md) · [30 项验收表](hardware/r5-ai16b-d03/30项全板检查.csv) · [双板接线及装配](hardware/r5-ai16b-d03/两板互连/README.md) · [D03 复审 ZIP](hardware/r5-ai16b-d03/R5-AI16B-D03-review.zip)
+
 **D02 电源补审已更新，主板及 BOM 沿用 D01。** 补算双 CC 挂起电流、D10 硬短与残压释放，分别审核冷启动和底座已供电时的 USB 插入。异常分支存在超限反例，维持 HOLD。
 
 [电源补审](hardware/r5-ai16b-d02/README.md) · [30 项后续处理表](hardware/r5-ai16b-d02/未完项与复验入口.csv) · [补审附件与复算脚本 ZIP](hardware/r5-ai16b-d02/R5-AI16B-D02-review.zip)
