@@ -1,0 +1,8 @@
+﻿阶段,主板18页,ERC,DRC,飞线,器件,线段,过孔,铜区,盘,引脚键,原理图回执,PCB回执
+换料后重铺保存,18,0,0,0,230,3652,458,2,757,740,checks/schAI18h.json,checks/pcbAI18h.json
+首次复开,18,0,0,0,230,3652,458,2,757,740,checks/schAI18.json,checks/pcbAI18.json
+二次复开,18,0,0,0,230,3652,458,2,757,740,checks/schproof18.json,checks/pcbproof18.json
+外盘复开,18,0,0,0,230,3652,458,2,757,740,checks/schExt18.json,checks/pcbExt18.json
+标注修订后重铺保存,18,0,0,0,230,3652,458,2,757,740,checks/schR1h.json,checks/pcbR1h.json
+标注修订后本机复开,18,0,0,0,230,3652,458,2,757,740,checks/schR1.json,checks/pcbR1.json
+标注修订后外盘复开,18,0,0,0,230,3652,458,2,757,740,checks/schR1ext.json,checks/pcbR1ext.json

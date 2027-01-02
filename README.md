@@ -1,4 +1,16 @@
-# 智能吧唧 PRO 2.1 · R5 AI17 双板审图
+# 智能吧唧 PRO 2.1 · R5 AI18.1 双板审图
+
+**最新原生目录为 revAI18R1，限审图，投产 HOLD。** 主板 10 处阻值调整，修正 5 个图纸标注。本机与外盘复开后严格 ERC、DRC、飞线均为 0。Link51 七个原件未改。请勿混用下方历史版本的 BOM 与电气结论。
+
+[下载原生包与复验材料](hardware/r5-ai18-review/R5-AI18-review-HOLD.zip) · [交接与接线](hardware/r5-ai18-review/README.md) · [电源代价和未关闭风险](hardware/r5-ai18-review/POWER.md) · [逐件 BOM](hardware/r5-ai18-review/AI18_双板逐件核对.xlsx) · [30 项全板检查](hardware/r5-ai18-review/30项全板检查.csv) · [原检查单追溯](hardware/r5-ai18-review/清单追溯)
+
+旧版指定的 U24 闭锁、拔出释放和 ACT_N 低态预算反例已有改善。D10 短路会损害桥检测，弱源、高回灌、挂起静耗、热插与温保仍有未关闭条件。J3、R91 禁贴。电池只接 J8。原生坐标含禁贴位，禁止直接投线。
+
+![AI18 主板顶面和背面](hardware/r5-ai18-review/preview.png)
+
+---
+
+## 智能吧唧 PRO 2.1 · R5 AI17 双板审图
 
 **最新工程为 AI17，限审图，投产 HOLD。** 主板 14 处换料、6 处位置微调，已修复中间版本的连线和间距错误。重铺保存、本机和外盘复开后严格 ERC、DRC、飞线均为 0。Link51 七个原生文件只读核对未变。
 
