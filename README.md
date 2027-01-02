@@ -1,3 +1,19 @@
+# 智能吧唧 Pro 2.1 · R5 AI15 双板审图
+
+**当前交付为 HOLD。** 本版用于工程复核，未放行投板、采购、上电或烧录。Link51 保持受保护的原版。
+
+[下载原生审图包](hardware/r5-ai15-review/R5-AI15-review-HOLD.zip) · [49 页双板图册](hardware/r5-ai15-review/R5-AI15-review.pdf) · [交接步骤](hardware/r5-ai15-review/HANDOVER.md) · [逐层复验](hardware/r5-ai15-review/CHECKS.md) · [风险与反例](hardware/r5-ai15-review/RISKS.md)
+
+主板 13 处换料，改善启动、弱底座切换和挂起余量。原生 R91 去膏，十处固定轮廓避开阻焊开窗。两处重铺及本机、外盘各自复开后严格 ERC、DRC、飞线均为 0。实测仍缺失。
+
+[691 项双证据](hardware/r5-ai15-review/19_最终验收/AI15_691项逐行证据定位.csv) · [30 项验收和反馈要求](hardware/r5-ai15-review/ACCEPTANCE.md) · [审图入口](hardware/r5-ai15-review/README.md)
+
+---
+
+## 历史版本
+
+下方 AI14 及更早内容只适用于对应版本。
+
 # 智能吧唧 Pro 2.1 · R5 AI14 双板审图
 
 **HOLD，存在阻塞，须整改。** 当前主板为 revAI14，Link51 只读。仅供工程检查。未放行投产、采购、上电或烧录。

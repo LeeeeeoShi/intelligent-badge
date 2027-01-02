@@ -1,0 +1,15 @@
+﻿接口,脚号,主板,Link51同名接口,连接限制
+J10,1,SDA,SDA,逻辑同网，须另核镜像、实装及供电顺序
+J10,2,SCL,SCL,逻辑同网，须另核镜像、实装及供电顺序
+J2,1,DOCK_RETURN_RAW,,外部磁吸，禁止按序接到内部J9
+J2,2,ACC_WAKE_LED,,外部磁吸，禁止按序接到内部J9
+J2,3,ACC_TX,,外部磁吸，禁止按序接到内部J9
+J2,4,ACC_RX_LED,,外部磁吸，禁止按序接到内部J9
+J2,5,ACC_KEY,,外部磁吸，禁止按序接到内部J9
+J2,6,DOCK_RAW,,外部磁吸，禁止按序接到内部J9
+J9,1,VDD_3V17,VDD_3V17,逻辑同网，须另核镜像、实装及供电顺序
+J9,2,GND,GND,逻辑同网，须另核镜像、实装及供电顺序
+J9,3,DOCK_RETURN_RAW,DOCK_RETURN_RAW,逻辑同网，须另核镜像、实装及供电顺序
+J9,4,ACC_TX,ACC_TX,逻辑同网，须另核镜像、实装及供电顺序
+J9,5,ACC_RX_LED,ACC_RX_LED,逻辑同网，须另核镜像、实装及供电顺序
+J9,6,ACC_WAKE_LED,ACC_WAKE_LED,逻辑同网，须另核镜像、实装及供电顺序

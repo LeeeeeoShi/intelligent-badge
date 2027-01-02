@@ -1,0 +1,7 @@
+﻿位号,库封装名,基线UUID,派生UUID,原厂器件相同,上游出处相同,原盘孔模型一致,本地派生说明
+R91,R0402,26782e7802cde468,fa7a3ddc47d457e1,True,True,True,R5 AI15 local derivative. Original footprint R0402. DNP. No solder paste.
+J3,CONN-SMD-3P-P1.00_BM03B-SRSS-TB-LF-SN,3feae0420ed2a1f5,278c2bd47ba35721,True,True,True,R5 AI15 local derivative. Original footprint CONN-SMD-3P-P1.00_BM03B-SRSS-TB-LF-SN. Silk clearance only.
+J6,CONN-SMD-2P-P1.20_BM02B-ACHSS-GAN-TF-LF-SN,4c4ab67be851c2d1,d892bd2be9095f78,True,True,True,R5 AI15 local derivative. Original footprint CONN-SMD-2P-P1.20_BM02B-ACHSS-GAN-TF-LF-SN. Silk clearance only.
+J7,CONN-SMD-2P-P1.20_BM02B-ACHSS-GAN-TF-LF-SN,4c4ab67be851c2d1,d892bd2be9095f78,True,True,True,R5 AI15 local derivative. Original footprint CONN-SMD-2P-P1.20_BM02B-ACHSS-GAN-TF-LF-SN. Silk clearance only.
+SW1,SW-SMD_EVQP7J01P,5a8648388d582e13,12ddca2e99895339,True,True,True,R5 AI15 local derivative. Original footprint SW-SMD_EVQP7J01P. Silk clearance only.
+ENC1,SW-SMD_EC05E1220401,52ecb0990a1f4b42,069c1d4f9f4f5a37,True,True,True,R5 AI15 local derivative. Original footprint SW-SMD_EC05E1220401. Silk clearance only.

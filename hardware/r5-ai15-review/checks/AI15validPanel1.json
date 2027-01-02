@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "input": {
+  "kind": "file",
+  "bytes": 559,
+  "records": 3,
+  "bom": false,
+  "crlf": false,
+  "path": "09_嘉立创原生工程/revAI15/R5-Main-1229B/panel/Panel1.epan2"
+ },
+ "docs": [
+  {
+   "index": 0,
+   "uuid": "718c465e44424663",
+   "docType": "PANEL",
+   "records": 3,
+   "atoms": 2,
+   "deleted": false,
+   "startLine": 1
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "warning": 0,
+  "info": 0,
+  "byCode": {}
+ },
+ "problems": []
+}
